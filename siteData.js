@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════
-   OK OTOMASYON — Site İçerik Verisi
-   Güncelleme: 17.12.2026
+   OK OTOMASYON — Site İçerik Verisi (6 Dil: TR, EN, RU, AR, FA, AZ)
+   Güncelleme: 18.12.2026
    ═══════════════════════════════════════════ */
 
 const SITE = {
@@ -48,6 +48,28 @@ const SITE = {
             "solutions": "الحلول",
             "contact": "اتصل بنا",
             "cta": "طلب عرض"
+        },
+        "fa": {
+            "about": "درباره ما",
+            "products": "محصولات",
+            "grovia": "GROVIA",
+            "sensors": "سنسور و اندازه‌گیری",
+            "agrinexus": "AgriNexus",
+            "climate": "کنترل اقلیم",
+            "solutions": "راهکارها",
+            "contact": "تماس با ما",
+            "cta": "درخواست پیش‌فاکتور"
+        },
+        "az": {
+            "about": "Haqqımızda",
+            "products": "Məhsullar",
+            "grovia": "GROVIA",
+            "sensors": "Sensor və Ölçmə",
+            "agrinexus": "AgriNexus",
+            "climate": "İqlim Nəzarəti",
+            "solutions": "Həllər",
+            "contact": "Əlaqə",
+            "cta": "Təklif Al"
         }
     },
     "hero": {
@@ -82,6 +104,22 @@ const SITE = {
             "btn1": "استكشف الآلات",
             "btn2": "اكتشف GROVIA",
             "btn3": "← اطلب عرض سعر"
+        },
+        "fa": {
+            "eyebrow": "از سال ۲۰۰۰ — فناوری‌های هوشمند گلخانه مستقیم از سازنده",
+            "h1": "فناوری جهانی.<br><span class=\"text-accent\">قیمت تولیدکننده.</span>",
+            "desc": "از دستگاه‌های آبیاری و کوددهی تا سلول اتوماسیون GROVIA و سیستم‌های کنترل اقلیم، تمام سخت‌افزار و نرم‌افزار را در داخل مجموعه خود طراحی و تولید می‌کنیم. PID Auto-Tune، آبیاری بر پایه تابش خورشید، VPD، DLI و کنترل از طریق ویندوز و APK اندروید — بدون حق اشتراک ماهانه و مستقیم از کارخانه.",
+            "btn1": "بررسی دستگاه‌ها",
+            "btn2": "آشنایی با GROVIA",
+            "btn3": "درخواست پیشنهاد پروژه ←"
+        },
+        "az": {
+            "eyebrow": "2000-ci İldən Bəri — Birbaşa İstehsalçıdan Ağıllı İstixana Texnologiyaları",
+            "h1": "Qlobal Texnologiya.<br><span class=\"text-accent\">İstehsalçı Qiyməti.</span>",
+            "desc": "Suvarma-gübrələmə aparatlarından GROVIA avtomatlaşdırma hüceyrəsinə və iqlim nəzarəti sistemlərinə qədər bütün avadanlıq və proqram təminatını öz daxilimizdə hazırlayırıq. Dünya nəhəngləri ilə rəqabət aparan PID Auto-Tune, Radiasiya, VPD, DLI, PC və Android APK idarəetməsi — abunə haqqı olmadan, birbaşa istehsalçı qiyməti ilə.",
+            "btn1": "Aparatları İncələ",
+            "btn2": "GROVIA-nı Kəşf Et",
+            "btn3": "Layihə Təklifi Al →"
         }
     },
     "stats": {
@@ -171,6 +209,50 @@ const SITE = {
                 "val": 7,
                 "suffix": "",
                 "label": "دول الخدمة"
+            }
+        ],
+        "fa": [
+            {
+                "val": 25,
+                "suffix": "+",
+                "label": "سال تجربه مهندسی"
+            },
+            {
+                "val": 500,
+                "suffix": "+",
+                "label": "پروژه تکمیل‌شده"
+            },
+            {
+                "val": 120,
+                "suffix": "+",
+                "label": "مشتری فعال"
+            },
+            {
+                "val": 7,
+                "suffix": "",
+                "label": "کشور تحت پوشش"
+            }
+        ],
+        "az": [
+            {
+                "val": 25,
+                "suffix": "+",
+                "label": "İllik Təcrübə"
+            },
+            {
+                "val": 500,
+                "suffix": "+",
+                "label": "Tamamlanmış Layihə"
+            },
+            {
+                "val": 120,
+                "suffix": "+",
+                "label": "Aktiv Müştəri"
+            },
+            {
+                "val": 7,
+                "suffix": "",
+                "label": "Ölkədə Xidmət"
             }
         ]
     },
@@ -264,6 +346,52 @@ const SITE = {
                     "icon": "🌍",
                     "title": "خبرة دولية",
                     "desc": "مشاريع أتمتة دفيئات مكتملة بنجاح في 7 دول"
+                }
+            ]
+        },
+        "fa": {
+            "eyebrow": "درباره شرکت",
+            "h2": "شریک مهندسی شما<br><span class=\"text-accent\">در اتوماسیون گلخانه</span>",
+            "p1": "از سال ۲۰۰۰ پروژه‌های کلیدتحویل در حوزه اتوماسیون کشاورزی و صنعتی اجرا می‌کنیم. تمامی سیستم‌های آبیاری، کوددهی، کنترل اقلیم و اسکادا توسط تیم تحقیق و توسعه خودمان طراحی و تولید می‌شوند.",
+            "p2": "بدون وابستگی به راه‌حل‌های آماده بازار، هر پروژه را متناسب با ساختار گلخانه و شرایط تولید مشتری مهندسی می‌کنیم. از کارخانه مرکزی خود در آنتالیا به ترکیه و ۷ کشور دیگر خدمات ارائه می‌دهیم.",
+            "features": [
+                {
+                    "icon": "🔬",
+                    "title": "تحقیق و توسعه و تولید اختصاصی",
+                    "desc": "تمامی سخت‌افزارها و نرم‌افزارها در داخل مجموعه خودمان طراحی و ساخته می‌شوند"
+                },
+                {
+                    "icon": "⚡",
+                    "title": "اجرای کلیدتحویل پروژه",
+                    "desc": "خدمات کامل از طراحی و نصب تا نرم‌افزار و پشتیبانی فنی"
+                },
+                {
+                    "icon": "🌍",
+                    "title": "تجربه بین‌المللی",
+                    "desc": "صدها پروژه موفق اتوماسیون گلخانه در ۷ کشور"
+                }
+            ]
+        },
+        "az": {
+            "eyebrow": "Korporativ",
+            "h2": "Mühəndisliyə Əsaslanan<br><span class=\"text-accent\">Həll Tərəfdaşınız</span>",
+            "p1": "2000-ci ildən etibarən kənd təsərrüfatı və sənaye avtomatlaşdırılması sahəsində açar təslim layihələr həyata keçiririk. Suvarma, gübrələmə, iqlim nəzarəti və SCADA sistemlərinin hamısı öz Ar-Ge komandamız tərəfindən layihələndirilir və istehsal olunur.",
+            "p2": "Bazardakı hazır həllərdən asılı qalmadan, hər layihəni müştərimizin istixanasına və istehsal şərtlərinə uyğun fərdi mühəndisliklə qururuq. Antalya mərkəzli istehsalatımızdan Türkiyəyə və 7 müxtəlif ölkəyə xidmət göstəririk.",
+            "features": [
+                {
+                    "icon": "🔬",
+                    "title": "Öz Ar-Ge və İstehsalımız",
+                    "desc": "Bütün avadanlıq və proqram təminatı öz daxilimizdə hazırlanır və istehsal olunur"
+                },
+                {
+                    "icon": "⚡",
+                    "title": "Açar Təslim Layihə",
+                    "desc": "Layihələndirmədən quraşdırmaya, proqramdan texniki xidmətə qədər tam xidmət"
+                },
+                {
+                    "icon": "🌍",
+                    "title": "Beynəlxalq Təcrübə",
+                    "desc": "7 ölkədə uğurla tamamlanmış istixana avtomatlaşdırma layihələri"
                 }
             ]
         }
@@ -374,6 +502,60 @@ const SITE = {
                     "icon": "🏭",
                     "title": "26 عاماً من التصنيع والدعم الميداني",
                     "desc": "سعر المصنع المباشر، دعم هندسي مباشر، قطع غيار متوفرة، وأكثر من 500 مشروع منجز في 7 دول."
+                }
+            ]
+        },
+        "fa": {
+            "eyebrow": "چرا OK Otomasyon؟",
+            "h2": "قدرت برابر با سیستم‌های وارداتی.<br><span class=\"text-accent\">سرمایه‌گذاری بسیار مقرون‌به‌صرفه‌تر.</span>",
+            "desc": "مهندسی پیشرفته برندهای بزرگ بین‌المللی اتوماسیون را با مزیت تولید داخلی و قیمت‌گذاری شفاف مستقیم از کارخانه ارائه می‌دهیم.",
+            "items": [
+                {
+                    "icon": "🧠",
+                    "title": "یک نرم‌افزار کامل در همه مدل‌ها",
+                    "desc": "از مدل اقتصادی MİNİMİX تا پرچم‌دار ALP 2017 و GROVIA، هیچ قابلیتی از نرم‌افزار حذف نمی‌شود. حتی با تغییر ظرفیت هیدرولیکی، همان هوش کنترلی کامل در اختیار شماست."
+                },
+                {
+                    "icon": "🧾",
+                    "title": "استاندارد شفاف و آپشن‌های دقیقاً مطابق نیاز",
+                    "desc": "تجهیزات استاندارد در قیمت لیست کاملاً مشخص است. آپشن‌هایی مانند تابش، DLI، VPD، زهکشی یا مخازن متعدد را فقط در حد نیاز خود انتخاب می‌کنید."
+                },
+                {
+                    "icon": "📱",
+                    "title": "کنترل HMI VNC + PC + Android APK",
+                    "desc": "علاوه بر اتصال لمسی HMI VNC، گلخانه خود را مستقیماً با نرم‌افزار ویندوز، رابط وب داخلی و اپلیکیشن APK اندروید بدون حق اشتراک مدیریت کنید."
+                },
+                {
+                    "icon": "🏭",
+                    "title": "۲۶ سال تولید در آنتالیا و پشتیبانی میدانی",
+                    "desc": "قیمت مستقیم کارخانه بدون واسطه، دسترسی ۲۴/۷ به مهندسان، موجودی کامل قطعات یدکی و پشتوانه بیش از ۵۰۰ پروژه فعال در ۷ کشور."
+                }
+            ]
+        },
+        "az": {
+            "eyebrow": "Niyə OK Otomasyon?",
+            "h2": "İdxal Sistemlərlə Eyni Güc.<br><span class=\"text-accent\">Çox Daha Əlverişli İnvestisiya.</span>",
+            "desc": "Böyük beynəlxalq avtomatlaşdırma markalarının təqdim etdiyi qabaqcıl mühəndisliyi yerli istehsal üstünlüyü və şəffaf qiymət siyasəti ilə birbaşa istehsalçıdan təklif edirik.",
+            "items": [
+                {
+                    "icon": "🧠",
+                    "title": "Hər Aparatda Eyni Tam Proqram Təminatı",
+                    "desc": "Başlanğıc səviyyəli MİNİMİX-dən flaqman ALP 2017 və GROVIA-ya qədər proqram qabiliyyəti heç vaxt azaldılmır. Hidravlik tutum dəyişsə də eyni ağıllı idarəetmə gücü sizinlədir."
+                },
+                {
+                    "icon": "🧾",
+                    "title": "Şəffaf Standart və Ehtiyaca Görə Opsionlar",
+                    "desc": "Siyahı qiymətinə daxil olan standart avadanlıq dəqiqdir. Radiasiya, DLI, VPD, drenaj və ya çoxlu çən kimi opsionları yalnız ehtiyacınız qədər seçir, artıq ödəniş etmirsiniz."
+                },
+                {
+                    "icon": "📱",
+                    "title": "HMI VNC + PC + Android APK İdarəetməsi",
+                    "desc": "Sensorlu HMI VNC bağlantısına əlavə olaraq birbaşa Windows PC proqramı, daxili Veb interfeysi və Android APK ilə istixananızı abunə haqqı olmadan idarə edin."
+                },
+                {
+                    "icon": "🏭",
+                    "title": "26 İllik Antalya İstehsalı və Sahə Dəstəyi",
+                    "desc": "Vasitəçisiz istehsalçı qiyməti, 7/24 əlçatan mühəndis heyəti, hazır ehtiyat hissə anbarı və 7 ölkədə 500+ işləyən layihə zəmanəti."
                 }
             ]
         }
@@ -514,6 +696,74 @@ const SITE = {
             "modalStdBadge": "التجهيز القياسي المشمول",
             "modalOptBadge": "اختياري — يُسعر حسب المشروع",
             "modalClose": "إغلاق"
+        },
+        "fa": {
+            "eyebrow": "خانواده محصولات",
+            "h2": "دستگاه‌های آبیاری<br><span class=\"text-accent\">و کوددهی</span>",
+            "desc": "اگرچه ساختار هیدرولیکی و ظرفیت در مدل‌های مختلف متفاوت است، اما همه دستگاه‌ها دارای همان هسته نرم‌افزاری پیشرفته هستند: PID + Auto-Tune، HMI VNC، نرم‌افزار PC و کنترل Android APK در تمام مدل‌ها استاندارد است.",
+            "capacity": "ظرفیت",
+            "channel": "کانال کود",
+            "pumpValve": "پمپ و شیربرقی",
+            "pressure": "فشار کاری",
+            "body": "بدنه",
+            "connection": "اتصال",
+            "software": "نرم‌افزار مشترک",
+            "control": "نرم‌افزار مشترک",
+            "standardTitle": "پکیج استاندارد (شامل قیمت لیست)",
+            "optionalTitle": "قابلیت‌های پیشرفته اتوماسیون و ماژول‌های اختیاری",
+            "optionalShort": "➕ مشاهده جزئیات آپشن‌های تابش، VPD، DLI، زهکشی، ۱۶ مخزن و گروه‌بندی پویا ↓",
+            "optionalNote": "تجهیزات استاندارد دستگاه‌ها در قیمت لیست بالا گنجانده شده است. ماژول‌های اختیاری زیر با توجه به سنسورها و تجهیزات انتخابی شما برای افزایش راندمان گلخانه طراحی و به‌صورت جداگانه قیمت‌گذاری می‌شوند.",
+            "optWhatLabel": "چیست و چه کار می‌کند؟",
+            "optBenefitLabel": "سود برای گلخانه شما",
+            "optStdTag": "✓ نرم‌افزار استاندارد در همه دستگاه‌ها",
+            "optOptTag": "➕ اختیاری — قیمت‌گذاری بر اساس پروژه",
+            "optCtaTitle": "آپشن‌های مورد نیاز گلخانه شما را با هم انتخاب کنیم",
+            "optCtaDesc": "بدون پرداخت هزینه برای تجهیزات غیرضروری، فقط ماژول‌های سنسور و مخزنی را اضافه کنید که مستقیماً بهره‌وری شما را افزایش می‌دهند.",
+            "optCtaBtn": "درخواست پیش‌فاکتور با آپشن",
+            "softwareBannerTitle": "با تغییر ساختار هیدرولیک، قدرت نرم‌افزار در همه مدل‌ها یکسان باقی می‌ماند",
+            "softwareBannerDesc": "تمام مدل‌های MİNİMİX، PROMİX، PROMAX، ALP 2017 و GROVIA از یک هسته کنترلی پیشرفته استفاده می‌کنند. حتی با خرید مدل پایه هم هیچ ویژگی نرم‌افزاری را از دست نمی‌دهید.",
+            "detailBtn": "مشخصات فنی",
+            "projectBtn": "مشخصات فنی",
+            "whatsappBtn": "مشاوره با مهندس",
+            "addCart": "🛒 افزودن به سبد",
+            "exVat": "با مالیات",
+            "modalStdBadge": "سخت‌افزار و نرم‌افزار استاندارد",
+            "modalOptBadge": "اختیاری — قیمت‌گذاری بر اساس پروژه",
+            "modalClose": "بستن"
+        },
+        "az": {
+            "eyebrow": "Məhsul Ailəmiz",
+            "h2": "Suvarma və Gübrələmə<br><span class=\"text-accent\">Aparatları</span>",
+            "desc": "Bütün aparatlarımızda hidravlik quruluş və tutum dəyişsə də proqram təminatı eyni yüksək qabiliyyətə malikdir: PID + Auto-Tune, HMI VNC, PC proqramı və Android APK idarəetməsi hər modeldə standartdır.",
+            "capacity": "Tutum",
+            "channel": "Gübrə Kanalı",
+            "pumpValve": "Nasos və Klapan",
+            "pressure": "Təzyiq",
+            "body": "Gövdə",
+            "connection": "Bağlantı",
+            "software": "Ortaq Proqram",
+            "control": "Ortaq Proqram",
+            "standardTitle": "Standart Paket (Siyahı Qiymətinə Daxil)",
+            "optionalTitle": "Qabaqcıl Avtomatlaşdırma İmkanları və Opsional Modullar",
+            "optionalShort": "➕ Radiasiya, VPD, DLI, Drenaj, 16 Çən və Dinamik Nasos/Klapan opsionlarını ətraflı incələ ↓",
+            "optionalNote": "Aparatların standart avadanlığı yuxarıdakı siyahı qiymətinə daxildir. Aşağıdakı opsional modullar isə istixananızın məhsuldarlığını və avtomatlaşdırma gücünü artırmaq üçün seçdiyiniz sensor və avadanlığa uyğun layihələndirilərək ayrıca qiymətləndirilir.",
+            "optWhatLabel": "Nədir və Nə Edir?",
+            "optBenefitLabel": "İstixananıza Qazancı",
+            "optStdTag": "✓ Bütün Aparatlarda Standart Proqram",
+            "optOptTag": "➕ Opsional — Layihəyə Görə Qiymətləndirilir",
+            "optCtaTitle": "İstixananız Üçün Lazım Olan Opsionları Birlikdə Seçək",
+            "optCtaDesc": "Lazımsız avadanlığa pul ödəmədən yalnız məhsuldarlığınızı birbaşa artıracaq sensor və çən modullarını əlavə edək.",
+            "optCtaBtn": "Opsionlu Təklif İstə",
+            "softwareBannerTitle": "Hidravlik Quruluş Dəyişsə də Proqram Hamısında Eyni Qabiliyyətdədir",
+            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 və GROVIA modellərinin hamısı eyni qabaqcıl idarəetmə nüvəsindən istifadə edir. Başlanğıc model aldıqda belə proqramdan güzəştə getmirsiniz.",
+            "detailBtn": "Texniki Detallar",
+            "projectBtn": "Texniki Detallar",
+            "whatsappBtn": "Mühəndislə Danış",
+            "addCart": "🛒 Səbətə Əlavə Et",
+            "exVat": "ƏDV Daxil",
+            "modalStdBadge": "Standart Avadanlıq və Proqram",
+            "modalOptBadge": "Opsional — Layihəyə Görə Qiymətləndirilir",
+            "modalClose": "Bağla"
         }
     },
     "optionalModules": {
@@ -812,6 +1062,154 @@ const SITE = {
                 "what": "إضافة صمامات إضافية أو مضخات مساعدة أو قنوات تسميد إضافية حسب توسع مشروعك.",
                 "benefit": "ابدأ بالنظام القياسي وتوسع بسهولة مع نمو مزرعتك."
             }
+        ],
+        "fa": [
+            {
+                "icon": "🎯",
+                "isStandard": true,
+                "title": "PID + Auto-Tune (تنظیم خودکار)",
+                "fullName": "کنترل تناسبی-انتگرالی-مشتقی + شناسایی خودکار سیستم با یک لمس",
+                "what": "شیرهای باز/بسته معمولی کود را یا کم تزریق می‌کنند یا بیش از حد بالا می‌برند و نوسان ایجاد می‌کنند. PID هنگام نزدیک شدن به EC (شوری) و pH هدف، سرعت تزریق را با دقت میلی‌متری کاهش می‌دهد و حتی تأخیر رسیدن آب از لوله تا سنسور را محاسبه می‌کند. Auto-Tune هنگام راه‌اندازی با یک لمس واکنش لوله‌کشی شما را اندازه گرفته و بهترین ضرایب را خودکار استخراج می‌کند.",
+                "benefit": "از سوختگی ریشه در اثر اسید و کود بیش از حد جلوگیری می‌شود و بدون روزها تنظیم دستی تکنسین، در هر نوبت آبیاری دقیقاً همان فرمول غذایی تزریق می‌گردد."
+            },
+            {
+                "icon": "☀️",
+                "isStandard": false,
+                "title": "آبیاری بر پایه تابش خورشید",
+                "fullName": "تحریک هوشمند آبیاری بر اساس انرژی تابش خورشید (J/cm²)",
+                "what": "آبیاری با ساعت ثابت در روز ابری گلخانه را باتلاقی می‌کند و در آفتاب شدید گیاه را تشنه می‌گذارد. سنسور تابش انرژی واقعی خورشید ورودی به گلخانه را لحظه‌به‌لحظه جمع می‌بندد؛ در تابش شدید آبیاری را خودکار فشرده‌تر و در هوای ابری صبر می‌کند.",
+                "benefit": "گیاه دقیقاً زمانی آبیاری می‌شود که تعرق و مصرف آب دارد؛ پوسیدگی ریشه از بین می‌رود، اسراف آب و کود متوقف شده و کیفیت و تناژ محصول به‌طور محسوس افزایش می‌یابد."
+            },
+            {
+                "icon": "💨",
+                "isStandard": false,
+                "title": "تحلیل و کنترل VPD",
+                "fullName": "کمبود فشار بخار — تعادل تعرق برگ و بازشدن روزنه‌ها",
+                "what": "شاخص VPD کشش واقعی رطوبت و دما بر برگ گیاه را محاسبه می‌کند. حتی اگر دما عادی به نظر برسد، در VPD نامناسب گیاه روزنه‌های برگ (استوماتا) را می‌بندد و جذب کلسیم و عناصر از ریشه متوقف می‌شود. سیستم مه‌پاشی، تهویه و رطوبت را بر اساس هدف VPD تنظیم می‌کند.",
+                "benefit": "پوسیدگی گلگاه، سوختگی حاشیه برگ و بیماری‌های قارچی کاهش می‌یابد و گیاه با فتوسنتز پیوسته سریع‌تر و سالم‌تر رشد می‌کند."
+            },
+            {
+                "icon": "💡",
+                "isStandard": false,
+                "title": "پایش و مدیریت DLI",
+                "fullName": "انتگرال نور روزانه (mol/m²) — بودجه نوری روزانه گیاه",
+                "what": "DLI مجموع نور مفید دریافتی گیاه از طلوع تا غروب آفتاب است. سیستم نور طبیعی خورشید را لحظه‌ای جمع می‌زند؛ با تکمیل نور هدف، لامپ‌های رشد مصنوعی را خاموش و در آفتاب شدید پرده سایه‌بان را وارد مدار می‌کند.",
+                "benefit": "هزینه برق روشنایی غیرضروری را به‌شدت کاهش می‌دهد و در ماه‌های زمستان با جبران کمبود نور، تولید پایدار چهارفصل فراهم می‌کند."
+            },
+            {
+                "icon": "♻️",
+                "isStandard": false,
+                "title": "اندازه‌گیری زهکشی و بازیافت آب",
+                "fullName": "پایش آب خروجی پای ریشه و بازگردانی با حفاظت EC",
+                "what": "مقدار و EC آب کوددار اضافی خارج‌شده از پای گیاه را می‌سنجد. در صورت افت درصد زهکشی، آستانه آبیاری تابشی بعدی را خودکار نزدیک‌تر می‌کند و آب زهکش را بدون عبور از حد ایمنی EC با آب تازه مخلوط کرده به سیستم برمی‌گرداند.",
+                "benefit": "تا ۳۰٪ در مصرف آب و کود صرفه‌جویی ایجاد می‌کند و با جلوگیری از تجمع نمک در ناحیه ریشه، گیاه را در فصول طولانی سرحال نگه می‌دارد."
+            },
+            {
+                "icon": "🛢️",
+                "isStandard": false,
+                "title": "مدیریت مخازن محلول (حداکثر ۱۶ مخزن)",
+                "fullName": "آلارم پر/خالی و پرکردن نوبتی خودکار چند مخزن محلول غذایی",
+                "what": "در یک مجموعه می‌تواند تا ۱۶ مخزن جداگانه محلول آماده برای نشاء، سبزیجات، گل یا مراحل مختلف رشد مدیریت کند. سطح پر/خالی هر مخزن را پایش کرده، مخازن کم‌شده را بدون تداخل در نوبت قرار می‌دهد و با EC و pH دقیق به‌صورت خودکار پر و میکس می‌کند.",
+                "benefit": "به‌صورت ۲۴/۷ بدون خطای انسانی مخازن آماده اختصاصی برای گروه‌های مختلف گیاهی می‌سازد و حتی در شیفت شب هیچ مخزنی خالی نمی‌ماند."
+            },
+            {
+                "icon": "⚙️",
+                "isStandard": false,
+                "title": "گروه پمپ و شیر پویا به ازای هر مخزن + فرمول مستقل",
+                "fullName": "تخصیص منعطف هیدرولیک و مدیریت خط آب تمیز مستقل",
+                "what": "برای هر مخزن محلول متصل به دستگاه می‌توان پمپ آبیاری و گروه‌های شیربرقی مجزا را به‌صورت پویا تعریف کرد. همچنین خطوط شست‌وشوی آب تمیز بدون کود و فرمول‌های آبیاری مستقل می‌توانند هم‌زمان یا نوبتی اجرا شوند.",
+                "benefit": "شما را از خرید دستگاه دوم و سوم برای گلخانه‌ها یا محصولات مختلف بی‌نیاز می‌کند و از یک مرکز برای هر بخش خط و فرمول اختصاصی اجرا می‌شود."
+            },
+            {
+                "icon": "🚨",
+                "isStandard": false,
+                "title": "آلارم خالی شدن مخزن کود و آب خام",
+                "fullName": "پایش لحظه‌ای موجودی و قفل ایمنی کارکرد خشک پمپ",
+                "what": "سنسورهای سطح مخزن آب خام اصلی و مخازن کود A/B/C و اسید را پیوسته زیر نظر دارد. هنگام رو به اتمام بودن آب یا کود به گوشی و نمایشگر اپراتور هشدار می‌دهد؛ با اتمام آب خام از پمپ محافظت می‌کند و با اتمام کود مانع برهم خوردن تغذیه گیاه می‌شود.",
+                "benefit": "از خرابی‌های پرهزینه مانند سوختن پمپ و افت پنهان محصول بر اثر خالی ماندن بشکه کود پیشگیری می‌کند."
+            },
+            {
+                "icon": "➕",
+                "isStandard": false,
+                "title": "توسعه ظرفیت، شیر، پمپ و کانال کود",
+                "fullName": "مقیاس‌پذیری اختصاصی پروژه بر بستر تجهیزات استاندارد",
+                "what": "علاوه بر ۸ شیر آبیاری، ۱ پمپ آبیاری (دو پمپ در ALP 2017) و ۲+۱ / ۴+۱ کانال کود استاندارد، بر اساس نیاز پروژه خروجی شیرهای بیشتر، پمپ‌های کمکی و کانال‌های کود/ریزمغذی اضافه می‌شود.",
+                "benefit": "امروز با دستگاه استاندارد متناسب نیاز خود شروع می‌کنید و هم‌زمان با توسعه گلخانه روی همان سیستم کنترلی شیر و کانال اضافه می‌نمایید."
+            }
+        ],
+        "az": [
+            {
+                "icon": "🎯",
+                "isStandard": true,
+                "title": "PID + Auto-Tune (Avtomatik Tənzimləmə)",
+                "fullName": "Proporsional–İnteqral–Diferensial Nəzarət + Tək Düymə ilə Sistem Tanıma",
+                "what": "Klassik aç-bağla klapanlar gübrəni ya əskik verir, ya da həddindən artıq yüksəldərək dalğalanma yaradır. PID hədəf EC (duzluluq) və pH dəyərinə yaxınlaşdıqca dozaj sürətini millimetrik yavaşladır; borudakı suyun sensora çatma gecikməsini belə hesablayır. Auto-Tune isə aparat quraşdırıldıqda tək düymə ilə sisteminizin reaksiyasını ölçüb ideal parametrləri avtomatik çıxarır.",
+                "benefit": "Turşu və gübrə artıqlığı yaşanmır, bitki kökləri yanmır; texnikin günlərlə incə tənzimləmə aparmasına ehtiyac qalmadan hər suvarmada eyni qida resepti verilir."
+            },
+            {
+                "icon": "☀️",
+                "isStandard": false,
+                "title": "Radiasiya Əsaslı Suvarma",
+                "fullName": "Günəş Şüalanmasına (J/cm²) Görə Ağıllı Suvarma Başlatma",
+                "what": "Sabit saatla suvarma buludlu gündə istixananı palçığa çevirir, qızmar günəşdə isə bitkini susuz qoyur. Radiasiya sensoru istixanaya düşən real günəş enerjisini anlıq toplayır; günəş güclü olduqda suvarmanı avtomatik sıxlaşdırır, hava tutqun olduqda gözləyir.",
+                "benefit": "Bitki məhz tərləyib su sərf etdiyi anda suvarılır; kök çürüməsi bitir, su və gübrə israfı aradan qalxır, meyvə keyfiyyəti və tonnaj nəzərəçarpacaq dərəcədə artır."
+            },
+            {
+                "icon": "💨",
+                "isStandard": false,
+                "title": "VPD Analizi və İdarəetməsi",
+                "fullName": "Buxar Təzyiqi Çatışmazlığı — Yarpaq Tərləmə və Stoma Balansı",
+                "what": "VPD (Vapor Pressure Deficit) istixana daxilindəki temperatur və nisbi rütubətin bitki üzərindəki real çəkim gücünü hesablayır. Temperatur normal görünsə belə VPD pozularsa, bitki yarpaq məsamələrini (stoma) bağlayır və kökdən kalsium/qida çəkə bilmir. Sistem dumanlama, havalandırma və rütubəti VPD hədəfinə görə tarazlayır.",
+                "benefit": "Çiçək burnu çürüməsi, yarpaq kənarı yanığı və göbələk xəstəlikləri azalır; bitki fasiləsiz fotosintez edərək daha sürətli və sağlam böyüyür."
+            },
+            {
+                "icon": "💡",
+                "isStandard": false,
+                "title": "DLI İzləmə və İdarəetmə",
+                "fullName": "Gündəlik İşıq İnteqralı (mol/m²) — Bitkinin Gündəlik İşıq Büdcəsi",
+                "what": "DLI (Daily Light Integral) bitkinin gün doğuşundan batışına qədər aldığı ümumi faydalı işıq miqdarıdır. Sistem təbii günəş işığını anlıq toplayır; hədəf işıq tamamlandıqda süni bitki lampalarını söndürür, həddindən artıq günəşdə kölgə pərdəsini işə salır.",
+                "benefit": "Lazımsız yerə yanan lampaların elektrik xərcini ciddi şəkildə azaldır; qış aylarında isə əskik işığı tamamlayaraq ilboyu sabit məhsuldarlıq təmin edir."
+            },
+            {
+                "icon": "♻️",
+                "isStandard": false,
+                "title": "Drenaj Ölçümü və Geri Dönüş",
+                "fullName": "Kök Altı Süzülmə İzləmə və EC Qorumalı Su Geri Qazanımı",
+                "what": "Bitki altından süzülən artıq gübrəli suyun miqdarını və EC dəyərini ölçür. Drenaj nisbəti azalarsa növbəti radiasiya suvarma həddini avtomatik sıxlaşdırır; süzülən suyu isə EC təhlükəsizlik sərhədini aşmayacaq şəkildə təmiz su ilə qarışdırıb sistemə qaytarır.",
+                "benefit": "Gübrə və su sərfiyyatında 30%-ə qədər qənaət yaradır; kök zonasında duz yığılmasının qarşısını alaraq uzun mövsümlərdə bitkini canlı saxlayır."
+            },
+            {
+                "icon": "🛢️",
+                "isStandard": false,
+                "title": "Məhlul Çəni İdarəetməsi (Maks. 16 Çən)",
+                "fullName": "Çoxlu Qida Məhlulu Çəni Dolu/Boş Siqnalı və Ardıcıl Avtomatik Dolum",
+                "what": "Eyni təsərrüfatda şitil, tərəvəz, gül və ya fərqli dövrlər üçün 16 ədədə qədər ayrı hazır məhlul çənini idarə edir. Hər çənin dolu/boş səviyyəsini izləyir; azalan çənləri tək aparat üzərindən toqquşmasız növbəyə qoyub gübrəli və pH balanslı şəkildə avtomatik doldurur və qarışdırır.",
+                "benefit": "7/24 insan xətasına yer qoymadan müxtəlif bitki qrupları üçün xüsusi hazır qida çənləri yaradır; gecə növbəsində belə çən boş qalmır."
+            },
+            {
+                "icon": "⚙️",
+                "isStandard": false,
+                "title": "Dinamik Çən Başına Nasos & Klapan Qrupu + Müstəqil Resept",
+                "fullName": "Çevik Hidravlik Uyğunlaşdırma və Müstəqil Təmiz Su Xətti İdarəetməsi",
+                "what": "Aparata qoşulu hər məhlul çəni üçün ayrı suvarma nasosu və ayrı klapan qrupları dinamik olaraq təyin edilə bilər. Həmçinin gübrəsiz müstəqil təmiz su yuma xətləri və bir-birindən asılı olmayan suvarma reseptləri eyni anda və ya ardıcıl işlədilə bilər.",
+                "benefit": "Fərqli istixanalar və ya fərqli bitkilər üçün ikinci-üçüncü aparat alma xərcindən xilas edir; tək mərkəzdən hər zonaya xüsusi hidravlik xətt və resept işlədilir."
+            },
+            {
+                "icon": "🚨",
+                "isStandard": false,
+                "title": "Gübrə və Xam Su Çəni Boş Siqnalları",
+                "fullName": "Anlıq Ehtiyat Səviyyəsi İzləmə və Quru İşləmə Təhlükəsizlik Kilidi",
+                "what": "Əsas xam su anbarı ilə A/B/C gübrə və turşu çənlərindəki səviyyə sensorlarını daim izləyir. Su və ya gübrə bitmək üzrə olduqda operatora telefon/ekran xəbərdarlığı göndərir; xam su bitərsə nasosu qoruyur, gübrə bitərsə əskik dozajla bitki balansının pozulmasının qarşısını alır.",
+                "benefit": "Nasos yanması kimi bahalı mexaniki nasazlıqları və fərq edilməyən boş gübrə çəni səbəbindən yaranan gizli məhsul itkilərini önləyir."
+            },
+            {
+                "icon": "➕",
+                "isStandard": false,
+                "title": "Tutum, Klapan, Nasos və Kanal Genişləndirmələri",
+                "fullName": "Standart Avadanlıq Üzərinə Layihəyə Xüsusi Miqyaslandırma",
+                "what": "Standart paketdəki 8 suvarma klapanı, 1 suvarma nasosu (ALP 2017-də qoşa nasos) və 2+1 / 4+1 gübrə kanalı üzərinə ehtiyacınıza görə əlavə klapan çıxışları, köməkçi nasoslar və əlavə gübrə/iz element kanalları əlavə olunur.",
+                "benefit": "Bu gün ehtiyacınız olan standart aparatla başlayıb, istixananız böyüdükcə eyni idarəetmə sistemi üzərindən əlavə klapan və kanallarla asanlıqla genişlənə bilərsiniz."
+            }
         ]
     },
     "products": [
@@ -825,13 +1223,17 @@ const SITE = {
                 "tr": "Giriş Seviye",
                 "en": "Entry Level",
                 "ru": "Начальный",
-                "ar": "المستوى الأساسي"
+                "ar": "المستوى الأساسي",
+                "fa": "سطح پایه",
+                "az": "Başlanğıc Səviyyə"
             },
             "tagline": {
                 "tr": "Kompakt Sulama & Gübreleme Makinesi — Tam Yazılım Standart",
                 "en": "Compact Irrigation & Fertilization Machine — Full Software Standard",
                 "ru": "Компактная система полива и удобрений — Полное ПО в стандарте",
-                "ar": "آلة ري وتسميد مدمجة — البرمجيات الكاملة قياسياً"
+                "ar": "آلة ري وتسميد مدمجة — البرمجيات الكاملة قياسياً",
+                "fa": "دستگاه جمع‌وجور آبیاری و کوددهی — نرم‌افزار کامل استاندارد",
+                "az": "Kompakt Suvarma və Gübrələmə Aparatı — Tam Proqram Standart"
             },
             "specs": {
                 "tr": [
@@ -869,6 +1271,24 @@ const SITE = {
                     "مضخة وهيكل كروم",
                     "نظام توصيل bypass",
                     "PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK"
+                ],
+                "fa": [
+                    "۳۰ مترمکعب در ساعت در فشار ۲ بار",
+                    "دوزینگ استاندارد ۲+۱ کاناله",
+                    "۸ شیربرقی + ۱ پمپ آبیاری + ۱ پمپ دوزینگ استاندارد",
+                    "محدوده کاری تا ۴ بار",
+                    "پمپ کروم، بدنه تمام کروم",
+                    "سیستم اتصال بای‌پس",
+                    "PID Auto-Tune، HMI VNC + ویندوز و APK اندروید"
+                ],
+                "az": [
+                    "Saatda 2 barda 30m³ suvarma",
+                    "2+1 kanallı standart dozajlama",
+                    "8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart",
+                    "4 bara qədər işləmə aralığı",
+                    "Xrom nasos, xrom gövdə",
+                    "Baypas bağlantı sistemi",
+                    "PID Auto-Tune, HMI VNC + PC və Android APK"
                 ]
             },
             "specLabels": [
@@ -892,13 +1312,17 @@ const SITE = {
                 "tr": "Çok Tercih Edilen",
                 "en": "Most Popular",
                 "ru": "Популярный",
-                "ar": "الأكثر شعبية"
+                "ar": "الأكثر شعبية",
+                "fa": "پرفروش‌ترین",
+                "az": "Ən Çox Seçilən"
             },
             "tagline": {
                 "tr": "Profesyonel Sulama & Gübreleme Makinesi — Mix Tanklı",
                 "en": "Professional Irrigation & Fertilization Machine — With Mix Tank",
                 "ru": "Профессиональная система полива и удобрений — с миксером",
-                "ar": "آلة ري وتسميد احترافية — مع خزان خلط"
+                "ar": "آلة ري وتسميد احترافية — مع خزان خلط",
+                "fa": "دستگاه حرفه‌ای آبیاری و کوددهی — با مخزن میکس",
+                "az": "Peşəkar Suvarma və Gübrələmə Aparatı — Miks Çənli"
             },
             "specs": {
                 "tr": [
@@ -936,6 +1360,24 @@ const SITE = {
                     "هيكل كروم كامل",
                     "Bypass + خزان خلط",
                     "PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK"
+                ],
+                "fa": [
+                    "۸۵ مترمکعب در ساعت در فشار ۲ بار",
+                    "دوزینگ استاندارد ۲+۱ کاناله",
+                    "۸ شیربرقی + ۱ پمپ آبیاری + ۱ پمپ دوزینگ استاندارد",
+                    "محدوده کاری تا ۵ بار",
+                    "پمپ کروم، بدنه تمام استیل/کروم",
+                    "اتصال بای‌پس + مخزن میکس",
+                    "PID Auto-Tune، HMI VNC + ویندوز و APK اندروید"
+                ],
+                "az": [
+                    "Saatda 2 barda 85m³ suvarma",
+                    "2+1 kanallı standart dozajlama",
+                    "8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart",
+                    "5 bara qədər işləmə aralığı",
+                    "Xrom nasos, tam xrom gövdə",
+                    "Baypas bağlantı + Miks çənli",
+                    "PID Auto-Tune, HMI VNC + PC və Android APK"
                 ]
             },
             "specLabels": [
@@ -959,13 +1401,17 @@ const SITE = {
                 "tr": "Yüksek Kapasite",
                 "en": "High Capacity",
                 "ru": "Высокая мощность",
-                "ar": "سعة عالية"
+                "ar": "سعة عالية",
+                "fa": "ظرفیت بالا",
+                "az": "Yüksək Tutum"
             },
             "tagline": {
                 "tr": "Yüksek Kapasiteli Endüstriyel 4+1 Makine",
                 "en": "High Capacity Industrial 4+1 Machine",
                 "ru": "Промышленная система 4+1 высокой мощности",
-                "ar": "آلة صناعية 4+1 عالية السعة"
+                "ar": "آلة صناعية 4+1 عالية السعة",
+                "fa": "دستگاه صنعتی ظرفیت بالا ۴+۱",
+                "az": "Yüksək Tutumlu Sənaye 4+1 Aparatı"
             },
             "specs": {
                 "tr": [
@@ -1003,6 +1449,24 @@ const SITE = {
                     "هيكل صناعي كروم كامل",
                     "Bypass + خلط + متعدد الخطوط",
                     "PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK"
+                ],
+                "fa": [
+                    "دبی بالای صنعتی",
+                    "دوزینگ استاندارد ۴+۱ کاناله",
+                    "۸ شیربرقی + ۱ پمپ آبیاری + ۱ پمپ دوزینگ استاندارد",
+                    "کارکرد پیوسته با فشار بالا",
+                    "ساختار صنعتی تمام کروم",
+                    "بای‌پس + میکس + چندخطه",
+                    "PID Auto-Tune، HMI VNC + ویندوز و APK اندروید"
+                ],
+                "az": [
+                    "Sənaye miqyaslı yüksək sərfiyyat",
+                    "4+1 kanallı standart dozajlama",
+                    "8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart",
+                    "Yüksək təzyiqli fasiləsiz işləmə",
+                    "Tam xrom sənaye konstruksiyası",
+                    "Baypas + Miks + Çoxlu xətt",
+                    "PID Auto-Tune, HMI VNC + PC və Android APK"
                 ]
             },
             "specLabels": [
@@ -1026,14 +1490,18 @@ const SITE = {
                 "tr": "Amiral Gemisi — Inline",
                 "en": "Flagship — Inline",
                 "ru": "Флагман — Inline",
-                "ar": "الرائد — Inline"
+                "ar": "الرائد — Inline",
+                "fa": "پرچم‌دار — این‌لاین",
+                "az": "Flaqman — Inline"
             },
             "wide": true,
             "tagline": {
                 "tr": "Inline Çift Pompalı Endüstriyel Sulama & Gübreleme Sistemi",
                 "en": "Inline Dual-Pump Industrial Irrigation & Fertilization System",
                 "ru": "Промышленная система Inline с двойным насосом",
-                "ar": "نظام ري وتسميد صناعي Inline بمضختين قياسيتين"
+                "ar": "نظام ري وتسميد صناعي Inline بمضختين قياسيتين",
+                "fa": "سیستم آبیاری و کوددهی صنعتی دوقلوی این‌لاین",
+                "az": "Inline Qoşa Nasoslu Sənaye Suvarma və Gübrələmə Sistemi"
             },
             "specs": {
                 "tr": [
@@ -1063,6 +1531,20 @@ const SITE = {
                     "Inline مضختا ري (2 مضخة) + 1 مضخة تسميد + 8 صمامات قياسياً",
                     "بنية كروم صناعية متكاملة",
                     "PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK + SCADA"
+                ],
+                "fa": [
+                    "حداکثر دبی صنعتی، ویژه پروژه‌های بزرگ گلخانه‌ای",
+                    "سیستم دوزینگ تمام‌خودکار ۴+۱ کاناله استاندارد",
+                    "دو پمپ آبیاری این‌لاین + ۱ پمپ دوزینگ + ۸ شیربرقی استاندارد",
+                    "متریال صنعتی تمام کروم",
+                    "PID Auto-Tune، HMI VNC + ویندوز، APK اندروید و اسکادای یکپارچه"
+                ],
+                "az": [
+                    "Maksimum sənaye sərfi, irimiqyaslı istixana layihələri üçün",
+                    "4+1 kanallı standart tam avtomatik dozajlama sistemi",
+                    "Inline qoşa suvarma nasosu (2 nasos) + 1 dozaj nasosu + 8 klapan standart",
+                    "Tam xrom sənaye sinifli material",
+                    "PID Auto-Tune, HMI VNC + PC və Android APK + SCADA tam inteqrasiyalı"
                 ]
             },
             "specLabels": [
@@ -1431,16 +1913,56 @@ const SITE = {
             "unitsTitle": "Инженерная глубина всех узлов теплицы",
             "unitsDesc": "GROVIA координирует работу всех климатических, тепловых и гидропонных подсистем:",
             "unitCapabilities": [
-                { "icon": "🪟", "title": "Форточки, ветер и дождь", "desc": "Восток/Запад с приоритетом подветренной стороны, матрица ветер/дождь, штормовая защита, точка росы и импульсное проветривание в мороз." },
-                { "icon": "🎭", "title": "Шторы (тепловая и затеняющая)", "desc": "Раздельные или комбинированные шторы, пропорциональное затенение по радиации, зазор от конденсата и синхронизация с морозом." },
-                { "icon": "🌫️", "title": "Туман высокого давления", "desc": "Режимы по температуре/влажности, дефициту влаги и VPD; блокировка по точке росы, клапан сброса давления и связь с вентиляторами." },
-                { "icon": "🌀", "title": "Циркуляционные вентиляторы", "desc": "Плавный 0–10 В контроль скорости по рампе, устранение расслоения воздуха и форсирование при тумане." },
-                { "icon": "❄️", "title": "C-Pad и вытяжные вентиляторы", "desc": "Многоступенчатые вентиляторы + 0–10 В, блокировка по энтальпии мокрого термометра и пред-открытие заслонки от вакуума." },
-                { "icon": "🫧", "title": "Дозация CO2 и защита по дыму", "desc": "Баллонный/жидкий CO2, дымовые газы котла и ГПУ; датчики CO/этилена, сброс тепла в буфер и аварийное проветривание." },
-                { "icon": "🔥", "title": "Котлы, геотермия и теплоаккумулятор", "desc": "Газ, жидкотопливный, твердотопливный, теплообменник и приводная геотермия; динамическая температура котла, разгрузка и буферный бак." },
-                { "icon": "🌡️", "title": "Контуры обогрева и коллекторы", "desc": "Рельсовый, прикорневой обогрев и снеготаяние; 3-ходовой смеситель, 2-ходовой клапан и прямой насос, взаимопомощь контуров." },
-                { "icon": "💧", "title": "Полив, дозация, баки и гидропоника", "desc": "Время, объём и радиация; обучаемый EC/pH PID Auto-Tune, до 16 баков с группами насосов/клапанов, возврат дренажа, УФ, аэропоника и прилив-отлив." },
-                { "icon": "💡", "title": "Досветка DLI, метео и причины", "desc": "Контроль DLI с защитой от перегрева, усреднение метеодатчиков, 8 периодов в сутки и единые понятные причины каждого действия." }
+                {
+                    "icon": "🪟",
+                    "title": "Форточки, ветер и дождь",
+                    "desc": "Восток/Запад с приоритетом подветренной стороны, матрица ветер/дождь, штормовая защита, точка росы и импульсное проветривание в мороз."
+                },
+                {
+                    "icon": "🎭",
+                    "title": "Шторы (тепловая и затеняющая)",
+                    "desc": "Раздельные или комбинированные шторы, пропорциональное затенение по радиации, зазор от конденсата и синхронизация с морозом."
+                },
+                {
+                    "icon": "🌫️",
+                    "title": "Туман высокого давления",
+                    "desc": "Режимы по температуре/влажности, дефициту влаги и VPD; блокировка по точке росы, клапан сброса давления и связь с вентиляторами."
+                },
+                {
+                    "icon": "🌀",
+                    "title": "Циркуляционные вентиляторы",
+                    "desc": "Плавный 0–10 В контроль скорости по рампе, устранение расслоения воздуха и форсирование при тумане."
+                },
+                {
+                    "icon": "❄️",
+                    "title": "C-Pad и вытяжные вентиляторы",
+                    "desc": "Многоступенчатые вентиляторы + 0–10 В, блокировка по энтальпии мокрого термометра и пред-открытие заслонки от вакуума."
+                },
+                {
+                    "icon": "🫧",
+                    "title": "Дозация CO2 и защита по дыму",
+                    "desc": "Баллонный/жидкий CO2, дымовые газы котла и ГПУ; датчики CO/этилена, сброс тепла в буфер и аварийное проветривание."
+                },
+                {
+                    "icon": "🔥",
+                    "title": "Котлы, геотермия и теплоаккумулятор",
+                    "desc": "Газ, жидкотопливный, твердотопливный, теплообменник и приводная геотермия; динамическая температура котла, разгрузка и буферный бак."
+                },
+                {
+                    "icon": "🌡️",
+                    "title": "Контуры обогрева и коллекторы",
+                    "desc": "Рельсовый, прикорневой обогрев и снеготаяние; 3-ходовой смеситель, 2-ходовой клапан и прямой насос, взаимопомощь контуров."
+                },
+                {
+                    "icon": "💧",
+                    "title": "Полив, дозация, баки и гидропоника",
+                    "desc": "Время, объём и радиация; обучаемый EC/pH PID Auto-Tune, до 16 баков с группами насосов/клапанов, возврат дренажа, УФ, аэропоника и прилив-отлив."
+                },
+                {
+                    "icon": "💡",
+                    "title": "Досветка DLI, метео и причины",
+                    "desc": "Контроль DLI с защитой от перегрева, усреднение метеодатчиков, 8 периодов в сутки и единые понятные причины каждого действия."
+                }
             ],
             "diagram": {
                 "top": "Windows  •  Linux  •  Встроенный Web SCADA  •  Android APK",
@@ -1531,16 +2053,56 @@ const SITE = {
             "unitsTitle": "العمق الهندسي لجميع وحدات الدفيئة",
             "unitsDesc": "يدير GROVIA جميع الوحدات الميكانيكية والهيدروليكية بتناغم هندسي كامل:",
             "unitCapabilities": [
-                { "icon": "🪟", "title": "النوافذ والرياح والأمطار", "desc": "تحكم نسبي شرقي/غربي بأولوية الجهة المعاكسة للريح، مصفوفة رياح ومطر، قفل العواصف، نقطة الندى وتهوية الصقيع النبضية." },
-                { "icon": "🎭", "title": "أنظمة الستائر وأنواعها", "desc": "ستائر حرارية وتظليل مستقلة أو مدمجة، تظليل نسبي بالإشعاع، وفجوة رطوبة لمنع التكثف." },
-                { "icon": "🌫️", "title": "الضباب عالي الضغط (Sisleme)", "desc": "أوضاع الحرارة/الرطوبة وعجز الرطوبة وVPD مع قفل نقطة الندى وصمام تفريغ لمنع التنقيط." },
-                { "icon": "🌀", "title": "مراوح التدوير", "desc": "تحكم سرعة نسبي 0–10V متدرج لكسر تدرج الحرارة والرطوبة والتنسيق التلقائي مع الضباب." },
-                { "icon": "❄️", "title": "الباد الرطب ومراوح الشفط (C-Pad)", "desc": "مراوح متعددة المراحل مع سرعة 0–10V، قفل المحتوى الحراري (الإنثالبي)، وفتح مسبق للغطاء لمنع الشفط الفراغي." },
-                { "icon": "🫧", "title": "جرعات CO2 وأمان غازات المداخن", "desc": "دعم الأسطوانات وغاز المداخن والمولدات، أهداف ديناميكية بالإشعاع، قفل CO/الإيثيلين، وتهوية الطوارئ." },
-                { "icon": "🔥", "title": "المراجل ومصادر الحرارة والخزان الحراري", "desc": "غاز ووقود سائل وصلب وطاقة حرارية أرضية؛ حرارة مرجل ديناميكية، تخفيف الأحمال بالأولوية، وشحن/تفريغ الخزان الحراري." },
-                { "icon": "🌡️", "title": "دوائر التدفئة وأنواع المجمعات", "desc": "دوائر السكك والجذور وإذابة الثلوج؛ صمام خلط ثلاثي، صمام ثنائي، ومضخة مباشرة مع حماية المضخة والمساعدة المتبادلة." },
-                { "icon": "💧", "title": "الري والتسميد والخزانات والصرف والزراعة المائية", "desc": "وصفات بالوقت والحجم والإشعاع، PID Auto-Tune، تشخيص الانسداد والانفجار، حتى 16 خزاناً، إعادة تدوير الصرف، UV والزراعة الهوائية والمد والجزر." },
-                { "icon": "💡", "title": "إضاءة DLI والأرصاد ومحرك الأسباب", "desc": "هدف الإضاءة اليومي DLI مع حماية الحرارة، محطة أرصاد بمتوسط المستشعرات، 8 فترات متدرجة، وشرح واضح لكل قرار." }
+                {
+                    "icon": "🪟",
+                    "title": "النوافذ والرياح والأمطار",
+                    "desc": "تحكم نسبي شرقي/غربي بأولوية الجهة المعاكسة للريح، مصفوفة رياح ومطر، قفل العواصف، نقطة الندى وتهوية الصقيع النبضية."
+                },
+                {
+                    "icon": "🎭",
+                    "title": "أنظمة الستائر وأنواعها",
+                    "desc": "ستائر حرارية وتظليل مستقلة أو مدمجة، تظليل نسبي بالإشعاع، وفجوة رطوبة لمنع التكثف."
+                },
+                {
+                    "icon": "🌫️",
+                    "title": "الضباب عالي الضغط (Sisleme)",
+                    "desc": "أوضاع الحرارة/الرطوبة وعجز الرطوبة وVPD مع قفل نقطة الندى وصمام تفريغ لمنع التنقيط."
+                },
+                {
+                    "icon": "🌀",
+                    "title": "مراوح التدوير",
+                    "desc": "تحكم سرعة نسبي 0–10V متدرج لكسر تدرج الحرارة والرطوبة والتنسيق التلقائي مع الضباب."
+                },
+                {
+                    "icon": "❄️",
+                    "title": "الباد الرطب ومراوح الشفط (C-Pad)",
+                    "desc": "مراوح متعددة المراحل مع سرعة 0–10V، قفل المحتوى الحراري (الإنثالبي)، وفتح مسبق للغطاء لمنع الشفط الفراغي."
+                },
+                {
+                    "icon": "🫧",
+                    "title": "جرعات CO2 وأمان غازات المداخن",
+                    "desc": "دعم الأسطوانات وغاز المداخن والمولدات، أهداف ديناميكية بالإشعاع، قفل CO/الإيثيلين، وتهوية الطوارئ."
+                },
+                {
+                    "icon": "🔥",
+                    "title": "المراجل ومصادر الحرارة والخزان الحراري",
+                    "desc": "غاز ووقود سائل وصلب وطاقة حرارية أرضية؛ حرارة مرجل ديناميكية، تخفيف الأحمال بالأولوية، وشحن/تفريغ الخزان الحراري."
+                },
+                {
+                    "icon": "🌡️",
+                    "title": "دوائر التدفئة وأنواع المجمعات",
+                    "desc": "دوائر السكك والجذور وإذابة الثلوج؛ صمام خلط ثلاثي، صمام ثنائي، ومضخة مباشرة مع حماية المضخة والمساعدة المتبادلة."
+                },
+                {
+                    "icon": "💧",
+                    "title": "الري والتسميد والخزانات والصرف والزراعة المائية",
+                    "desc": "وصفات بالوقت والحجم والإشعاع، PID Auto-Tune، تشخيص الانسداد والانفجار، حتى 16 خزاناً، إعادة تدوير الصرف، UV والزراعة الهوائية والمد والجزر."
+                },
+                {
+                    "icon": "💡",
+                    "title": "إضاءة DLI والأرصاد ومحرك الأسباب",
+                    "desc": "هدف الإضاءة اليومي DLI مع حماية الحرارة، محطة أرصاد بمتوسط المستشعرات، 8 فترات متدرجة، وشرح واضح لكل قرار."
+                }
             ],
             "diagram": {
                 "top": "Windows  •  Linux  •  واجهة ويب مدمجة  •  Android APK",
@@ -1555,6 +2117,286 @@ const SITE = {
             "detailBtn": "← عرض كافة المواصفات الهندسية لـ GROVIA",
             "quoteBtn": "اطلب عرض مشروع GROVIA",
             "whatsappBtn": "استشر مهندساً"
+        },
+        "fa": {
+            "eyebrow": "سلول اتوماسیون نسل جدید",
+            "h2": "GROVIA<br><span class=\"text-light\">آبیاری، اقلیم و چند گلخانه در یک هسته</span>",
+            "desc": "GROVIA یک دستگاه ثابت تک‌کاره نیست؛ یک سلول اتوماسیون هوشمند است که تمام واحدهای میدانی مورد نیاز مهندس گلخانه را مدیریت می‌کند. پردازنده صنعتی ARM و پردازنده شبکه روی یک مادربرد یکپارچه قرار دارند. می‌تواند درون دستگاه‌های آبیاری فعلی نصب شود، به‌تنهایی اقلیم را کنترل کند یا روی یک برد ۱ آبیاری + ۱ اقلیم را هم‌زمان اجرا کند.",
+            "priceBadge": "قیمت‌گذاری متناسب با پروژه و پیکربندی",
+            "platformsTitle": "نمای سه‌بعدی واقعی و نمودار زنده در تمام پلتفرم‌ها",
+            "platforms": [
+                "🪟 ویندوز دسکتاپ",
+                "🐧 لینوکس",
+                "🌐 مرورگر وب (بدون نصب)",
+                "📱 اندروید (موبایل، تبلت و تلویزیون)",
+                "📊 پایش سه‌بعدی و ترند زنده"
+            ],
+            "modes": [
+                {
+                    "icon": "💧",
+                    "title": "کنترلر دستگاه آبیاری",
+                    "desc": "به‌عنوان مغز متفکر درون دستگاه‌های آبیاری-کوددهی جدید یا موجود نصب می‌شود. تا ۱۰+۱ کانال PID Auto-Tune هوشمند EC/pH و مدیریت ۳۲ شیر ارائه می‌دهد."
+                },
+                {
+                    "icon": "🌡️",
+                    "title": "سلول مستقل کنترل اقلیم",
+                    "desc": "به‌عنوان کنترلر مستقل اقلیم گلخانه کار می‌کند. دریچه، پرده، مه‌پاشی، فن سیرکوله، پد-فن، CO2، بویلر، مخزن حرارتی و تمام مدارهای گرمایش را می‌چرخاند."
+                },
+                {
+                    "icon": "🔗",
+                    "title": "دربرداری هم‌زمان + ترکیب چند CPU",
+                    "desc": "روی یک برد ۱ آبیاری + ۱ اقلیم را نصب می‌کنید و برای چند گلخانه یا چند بخش با افزودن CPUهای ARM و ماژول‌های I/O توزیع‌شده، همه را در یک مرکز واحد ادغام می‌کنید."
+                }
+            ],
+            "features": [
+                {
+                    "icon": "⚡",
+                    "title": "معماری یکپارچه ARM + پردازنده شبکه",
+                    "desc": "هسته صنعتی بی‌درنگ ARM تمام تصمیمات اتوماسیون را مستقل اجرا می‌کند و پردازنده شبکه وب‌اسکادای بدون نیاز به نصب و ثبت تاریخچه داخلی را فراهم می‌سازد."
+                },
+                {
+                    "icon": "🔌",
+                    "title": "شبکه I/O توزیع‌شده (۲۶ مدل ماژول)",
+                    "desc": "ماژول‌های دیجیتال نزدیک به محل، دوزینگ سریع، آنالوگ (4–20 mA / 0–10 V) و PT100 با خط افزونه RS485 ایزوله و اترنت جهت کاهش شدید هزینه کابل‌کشی."
+                },
+                {
+                    "icon": "🧩",
+                    "title": "افزودن CPU برای چند گلخانه / زون",
+                    "desc": "برای هر گلخانه یا زون جدید یک CPU اضافه می‌شود. تجهیزات مشترک مانند بویلر، ایستگاه هواشناسی، تانک حرارتی و مرکز آبیاری از یک مرکز به‌اشتراک گذاشته می‌شوند."
+                },
+                {
+                    "icon": "🧪",
+                    "title": "EC/pH PID یادگیرنده + Auto-Tune تک‌کلید",
+                    "desc": "تأخیر انتقال در لوله را محاسبه می‌کند، خود را با بافر pH تطبیق می‌دهد، نسبت کود را در سقف ظرفیت کانال حفظ می‌کند و دبی شروع بهینه را در حافظه می‌آموزد."
+                },
+                {
+                    "icon": "🔍",
+                    "title": "عیب‌یابی فعال و موتور تشریح دلیل",
+                    "desc": "خط مسدود، لوله ترکیده، مخزن خالی، سنسور قفل‌شده و شیر گرم‌نشونده را تشخیص می‌دهد و در تمام نمایشگرها به زبان ساده دلیل هر عملکرد را توضیح می‌دهد."
+                },
+                {
+                    "icon": "🛡️",
+                    "title": "پایداری ۲۴/۷ حتی با قطع PC و اینترنت",
+                    "desc": "هسته نهفته بدون هنگ و نشت حافظه، ساعت باتری‌دار، حافظه ماندگار محافظت‌شده، رفتار پشتیبان هنگام قطع سنسور و ایمنی کامل در قطع برق."
+                },
+                {
+                    "icon": "🖥️",
+                    "title": "چندنمایشگری در ویندوز، لینوکس، وب و اندروید",
+                    "desc": "پشتیبانی از چند مانیتور، تقسیم صفحه، صحنه سه‌بعدی گلخانه/دستگاه/بویلر، نمودارهای زنده و دسترسی از راه دور رمزگذاری‌شده بدون حق اشتراک."
+                },
+                {
+                    "icon": "🔒",
+                    "title": "به‌روزرسانی امضاشده و امن از راه دور",
+                    "desc": "به‌روزرسانی نرم‌افزار با امضای رمزنگاری‌شده، قفل ایمنی هنگام جریان آبیاری و بازگشت خودکار به نسخه تاییدشده قبلی در شرایط غیرمنتظره."
+                }
+            ],
+            "unitsTitle": "تمام واحدهای گلخانه — عمق مهندسی اتوماسیون",
+            "unitsDesc": "GROVIA تمامی واحدهای مکانیکی و هیدرولیکی مورد نیاز یک مهندس گلخانه در میدان عمل را در هماهنگی کامل با هم مدیریت می‌کند:",
+            "unitCapabilities": [
+                {
+                    "icon": "🪟",
+                    "title": "مدیریت دریچه، باد و باران",
+                    "desc": "کنترل تناسبی دولنگه شرق/غرب؛ اولویت دریچه پشت به باد، ماتریس چندمرحله‌ای حفاظت باد و باران، قفل طوفان، رطوبت‌زدایی نقطه شبنم و تهویه پالسی کنترل‌شده در یخبندان و رطوبت بالا."
+                },
+                {
+                    "icon": "🎭",
+                    "title": "سیستم‌ها و انواع پرده",
+                    "desc": "پشتیبانی از پرده حرارتی مستقل، پرده سایه‌بان یا پرده ترکیبی. سایه‌اندازی تناسبی بر اساس تابش، فاصله هوشمند ضد میعان در پرده بسته و همگام‌سازی سرمایش/یخ‌زدگی."
+                },
+                {
+                    "icon": "🌫️",
+                    "title": "مه‌پاشی فشارقوی (رطوبت و سرمایش)",
+                    "desc": "حالت‌های تحریک بر اساس دما/رطوبت، کمبود رطوبت مطلق و VPD. قفل ایمنی خیسی برگ و نقطه شبنم ضد قارچ، شیر تخلیه خط ضد چکه‌کردن و هماهنگی با فن‌ها."
+                },
+                {
+                    "icon": "🌀",
+                    "title": "فن‌های سیرکولاسیون",
+                    "desc": "کنترل دور تناسبی 0–10 V با رمپ نرم برای شکستن لایه‌بندی دما و رطوبت داخل گلخانه. افزایش دور خودکار هنگام مه‌پاشی، رطوبت‌زدایی و شرایط اضطراری."
+                },
+                {
+                    "icon": "❄️",
+                    "title": "پد خیس (C-Pad) و فن مکنده (Pad-Fan)",
+                    "desc": "فن‌های مکنده چندمرحله‌ای و کنترل دور 0–10 V. حفاظت آنتالپی برای عدم روشن‌شدن بی‌مورد پمپ پد در هوای مرطوب و بازشدن پیش‌هنگام دمپر جهت جلوگیری از آسیب خلاء."
+                },
+                {
+                    "icon": "🫧",
+                    "title": "تزریق CO2 و ایمنی گاز دودکش",
+                    "desc": "پشتیبانی از CO2 کپسولی/مایع، گاز دودکش بویلر و ژنراتور. هدف پویا بر اساس تابش، شیر تناسبی یا پالسی، قفل سنسور CO/اتیلن دودکش، روشن‌کردن بویلر با ذخیره حرارت و تخلیه اضطراری."
+                },
+                {
+                    "icon": "🔥",
+                    "title": "بویلر، منابع حرارتی و تانک ذخیره گرما",
+                    "desc": "پشتیبانی از مشعل گاز، گازوئیل، سوخت جامد، زمین‌گرمایی با مبدل و پمپ مستقیم زمین‌گرمایی با اینورتر. دمای پویا طبق تقاضای مدار، حذف بار اولویت‌بندی‌شده و شارژ/دشارژ تانک حرارت."
+                },
+                {
+                    "icon": "🌡️",
+                    "title": "مدارهای گرمایش و انواع کلکتور",
+                    "desc": "مدارهای ریل، ناحیه ریشه/گیاه و ذوب برف؛ کلکتورهای شیر سه‌راهه میکس، شیر دوراهه و پمپ مستقیم. حفاظت پمپ در برابر شیر بسته و پشتیبانی مدار کمکی."
+                },
+                {
+                    "icon": "💧",
+                    "title": "آبیاری، کوددهی، مخازن، زهکشی و هیدروپونیک",
+                    "desc": "فرمول‌های زمانی، حجمی و تابشی؛ PID Auto-Tune هوشمند EC/pH، تشخیص گرفتگی/ترکیدگی خط، مدیریت چند مخزن محلول و گروه پمپ/شیر پویا، بازیافت زهکشی، UV، آئروپونیک و جزرومد."
+                },
+                {
+                    "icon": "💡",
+                    "title": "روشنایی DLI، هواشناسی و موتور تشریح دلیل",
+                    "desc": "کنترل لامپ با هدف DLI، ایستگاه هواشناسی با میانگین‌گیری چندسنسوری، انتقال رمپ ۸ بازه‌ای، حفاظت پشتیبان بدون سنسور و موتور شفاف تشریح علت در همه صفحات."
+                }
+            ],
+            "diagram": {
+                "top": "Windows  •  Linux  •  وب اسکادای داخلی  •  Android APK",
+                "coreTitle": "سلول اتوماسیون GROVIA",
+                "coreSub": "مادربرد یکپارچه: پردازنده صنعتی بی‌درنگ ARM + پردازنده شبکه و وب",
+                "mode1": "کاربرد ۱: مغز دستگاه آبیاری",
+                "mode2": "کاربرد ۲: کنترلر مستقل اقلیم",
+                "mode3": "کاربرد ۳: ۱ آبیاری + ۱ اقلیم",
+                "io": "شبکه I/O توزیع‌شده (۲۶ مدل • افزونگی RS485 و اترنت)",
+                "multi": "چند گلخانه / زون: یکپارچه‌سازی با ماژول‌های CPU اضافه در یک مرکز"
+            },
+            "detailBtn": "مشاهده تمام مشخصات فنی GROVIA ←",
+            "quoteBtn": "درخواست پیش‌فاکتور GROVIA",
+            "whatsappBtn": "مشاوره با مهندس"
+        },
+        "az": {
+            "eyebrow": "Yeni Nəsil Avtomatlaşdırma Hüceyrəsi",
+            "h2": "GROVIA<br><span class=\"text-light\">Tək Nüvədə Suvarma, İqlim və Çoxlu İstixana</span>",
+            "desc": "GROVIA sabit tək bir aparat deyil; bir istixana və avtomatlaşdırma mühəndisinin tələb etdiyi bütün sahə bölmələrini idarə edən ağıllı avtomatlaşdırma hüceyrəsidir. Sənaye ARM və şəbəkə prosessoru vahid ana plata üzərində birləşdirilib. Mövcud aparatların içinə kontroller kimi quraşdırıla, təkbaşına iqlimi idarə edə və ya tək platada 1 suvarma + 1 iqlim nəzarətini eyni anda işlədə bilər.",
+            "priceBadge": "Layihə və Konfiqurasiyaya Görə Təklif Verilir",
+            "platformsTitle": "Bütün Platformalarda Real 3D Görüntü və Canlı Qrafik İzləmə",
+            "platforms": [
+                "🪟 Windows Masaüstü",
+                "🐧 Linux",
+                "🌐 Veb Brauzer (Quraşdırmasız)",
+                "📱 Android (Telefon, Planşet və TV)",
+                "📊 Real 3D və Canlı Trend İzləmə"
+            ],
+            "modes": [
+                {
+                    "icon": "💧",
+                    "title": "Suvarma Aparatı Kontrolleri",
+                    "desc": "Yeni və ya mövcud suvarma-gübrələmə aparatlarının içinə beyin kimi yerləşir. 10+1 kanala qədər öyrənən EC/pH PID + Auto-Tune və 32 klapan idarəetməsi təmin edir."
+                },
+                {
+                    "icon": "🌡️",
+                    "title": "Müstəqil İqlim Nəzarəti Hüceyrəsi",
+                    "desc": "Təkbaşına istixana iqlim kontrolleri kimi işləyir. Pəncərə, pərdə, dumanlama, sirkulyasiya, pad-fan, CO2, qazanxana, istilik anbarı və bütün istilik dövrələrini idarə edir."
+                },
+                {
+                    "icon": "🔗",
+                    "title": "İkisi Bir Arada + Çoxlu CPU Birləşdirmə",
+                    "desc": "Tək platada 1 suvarma + 1 iqlim qura bilər; birdən çox istixana və ya sektor üçün əlavə ARM CPU artıraraq dağınıq I/O modulları ilə tək mərkəzdə birləşdirərsiniz."
+                }
+            ],
+            "features": [
+                {
+                    "icon": "⚡",
+                    "title": "Birləşdirilmiş ARM + Şəbəkə Prosessoru Memarlığı",
+                    "desc": "Real vaxtlı sənaye ARM nüvəsi bütün avtomatlaşdırma qərarlarını təkbaşına icra edir; şəbəkə prosessoru isə quraşdırmasız Veb SCADA və daxili tarixçə qeydiyyatı təqdim edir."
+                },
+                {
+                    "icon": "🔌",
+                    "title": "26 Modelli Dağınıq G/Ç (Distributed I/O)",
+                    "desc": "Sahəyə yaxın rəqəmsal, sürətli dozaj, analoq (4–20 mA / 0–10 V) və PT100 modulları. Qalvanik izolyasiyalı RS485 + Ethernet ehtiyat xətti ilə kabelləşmə xərcində böyük qənaət."
+                },
+                {
+                    "icon": "🧩",
+                    "title": "Çoxlu İstixana / Sektor Əlavə CPU Memarlığı",
+                    "desc": "Hər yeni istixana və ya sektor üçün sistemə əlavə CPU qoşulur. Qazanxana, meteorologiya, istilik anbarı və suvarma mərkəzi kimi ortaq bölmələr tək mərkəzdən paylaşılır."
+                },
+                {
+                    "icon": "🧪",
+                    "title": "Öyrənən EC/pH PID + Tək Düymə Auto-Tune",
+                    "desc": "Boru içi daşınma gecikməsini hesablayır, pH bufer reaksiyasına uyğunlaşır, kanal tutumunda gübrə nisbətini qoruyur və ideal başlanğıc sərfini yaddaşında öyrənir."
+                },
+                {
+                    "icon": "🔍",
+                    "title": "Aktiv Nasazlıq Diaqnostikası və Səbəb Mühərriki",
+                    "desc": "Tutulmuş xətt, partlamış boru, boş çən, ilişmiş sensor və qızmayan klapan reaksiyasını yaxalayır. Hər bölmə o an nəyi niyə etdiyini bütün ekranlarda sadə dildə izah edir."
+                },
+                {
+                    "icon": "🛡️",
+                    "title": "PC və İnternet Kəsilsə də 7/24 Müstəqil",
+                    "desc": "Donma və yaddaş sızıntısı olmayan daxili nüvə, batareyalı saat, qorunan daimi yaddaş, sensor qopmasında avtomatik ehtiyat davranış və elektrik kəsintisi təhlükəsizliyi."
+                },
+                {
+                    "icon": "🖥️",
+                    "title": "Windows, Linux, Veb və Android Çoxlu Ekran",
+                    "desc": "Çoxlu monitor, bölünmüş ekran, 3D istixana/aparat/qazanxana səhnəsi, canlı trend qrafikləri və abunə haqqı olmadan şifrəli uzaqdan idarəetmə."
+                },
+                {
+                    "icon": "🔒",
+                    "title": "İmzalı və Təhlükəsiz Uzaqdan Yeniləmə",
+                    "desc": "Kriptoqrafik imzalı uzaqdan proqram yeniləməsi, suvarma gedərkən təhlükəsizlik kilidi və gözlənilməz halda əvvəlki təsdiqli versiyaya avtomatik qayıdış."
+                }
+            ],
+            "unitsTitle": "Bütün İstixana Bölmələri — Mühəndislik Avtomatlaşdırma Dərinliyi",
+            "unitsDesc": "GROVIA bir istixana mühəndisinin sahədə ehtiyac duyacağı bütün mexaniki və hidravlik bölmələri tam koordinasiya ilə idarə edir:",
+            "unitCapabilities": [
+                {
+                    "icon": "🪟",
+                    "title": "Pəncərə, Külək və Yağış İdarəetməsi",
+                    "desc": "Şərq/Qərb qoşa qanad proporsional nəzarət; küləkaltı qanad üstünlüyü, çoxmərhələli külək-yağış qoruma matrisi, fırtına kilidi, şeh nöqtəsi rütubət boşaltması və şaxtada nəzarətli impulslu havalandırma."
+                },
+                {
+                    "icon": "🎭",
+                    "title": "Pərdə Sistemləri və Növləri",
+                    "desc": "Müstəqil Termal (İstilik) Pərdə, Kölgələmə Pərdəsi və ya tək birləşdirilmiş pərdə dəstəyi. Şüalanmaya görə proporsional kölgələmə, qapalı pərdədə kondensasiya əleyhinə ağıllı rütubət aralığı."
+                },
+                {
+                    "icon": "🌫️",
+                    "title": "Yüksək Təzyiqli Dumanlama (Rütubət & Soyutma)",
+                    "desc": "Temperatur/rütubət, mütləq rütubət çatışmazlığı və VPD başlatma rejimləri. Yarpaq islanması və şeh nöqtəsi kilidi ilə göbələk qorunması, damcılama əleyhinə boşaltma klapanı və fan uyğunlaşması."
+                },
+                {
+                    "icon": "🌀",
+                    "title": "Sirkulyasiya Fanları",
+                    "desc": "İstixana daxili temperatur və rütubət təbəqələşməsini qıran 0–10 V proporsional sürət nəzarəti və yumşaq sürətlənmə. Dumanlama, rütubət boşaltması və təcili hallarda avtomatik sürət artımı."
+                },
+                {
+                    "icon": "❄️",
+                    "title": "C-Pad (Yaş Ped) və Sorma Fanı (Pad-Fan)",
+                    "desc": "Çoxmərhələli sorma fanları və 0–10 V sürət nəzarəti. Xarici hava rütubətli olduqda ped nasosunu boş yerə açmayan entalpiya qoruması, fan qalxmadan qapağı ön açaraq vakuum zədəsinin qarşısını alma."
+                },
+                {
+                    "icon": "🫧",
+                    "title": "CO2 Dozajı və Baca Qazı Təhlükəsizliyi",
+                    "desc": "Balon/maye CO2, qazan baca qazı və generator dəstəyi. Şüalanmaya görə dinamik hədəf, proporsional və ya impulslu klapan, baca qazında CO/etilen kilidi, qazanın istiliyini anbara ötürmə və təcili boşaltma."
+                },
+                {
+                    "icon": "🔥",
+                    "title": "Qazanxana, İstilik Mənbələri və İstilik Anbarı",
+                    "desc": "Qaz, maye, bərk yanacaq, istilik dəyişdiricili geotermal və sürücülü birbaşa geotermal dəstəyi. Dövrə tələbinə görə dinamik qazan temperaturu, yük atma ardıcıllığı və istilik anbarı doldurma/boşaltma."
+                },
+                {
+                    "icon": "🌡️",
+                    "title": "İstilik Dövrələri və Kollektor Növləri",
+                    "desc": "Rels, bitki/kök zonası və qar əritmə dövrələri; 3-yollu qarışım klapanı, 2-yollu klapan və birbaşa nasos kollektor növləri. Bağlı klapana qarşı nasos qorunması və köməkçi dövrə dəstəyi."
+                },
+                {
+                    "icon": "💧",
+                    "title": "Suvarma, Gübrələmə, Çən, Drenaj və Hidroponika",
+                    "desc": "Vaxt, həcm və radiasiya reseptləri; öyrənən EC/pH PID Auto-Tune, tutulmuş/partlamış xətt diaqnostikası, çoxlu məhlul çəni və dinamik nasos/klapan qrupu, EC qorumalı drenaj, UV, Aeroponika və Qabarma-çəkilmə."
+                },
+                {
+                    "icon": "💡",
+                    "title": "DLI İşıqlandırma, Meteorologiya və Səbəb Mühərriki",
+                    "desc": "Gündəlik İşıq İnteqralı (DLI) hədəfli lampa nəzarəti, çoxsensorlu xarici meteorologiya stansiyası, 8 dövrlü keçidlər, sensorsuz ehtiyat qoruma və bütün ekranları bəsləyən şəffaf Səbəb Mühərriki."
+                }
+            ],
+            "diagram": {
+                "top": "Windows  •  Linux  •  Daxili Veb SCADA  •  Android APK",
+                "coreTitle": "GROVIA AVTOMATLAŞDIRMA HÜCEYRƏSİ",
+                "coreSub": "Birləşdirilmiş Ana Plata: Real Vaxtlı ARM + Şəbəkə və Veb Prosessoru",
+                "mode1": "İstifadə 1: Suvarma Aparatı Beyni",
+                "mode2": "İstifadə 2: İqlim Nəzarəti Kontrolleri",
+                "mode3": "İstifadə 3: 1 Suvarma + 1 İqlim",
+                "io": "Dağınıq I/O Şəbəkəsi (26 Model • RS485 və Ethernet Ehtiyatlı)",
+                "multi": "Çoxlu İstixana / Sektor: Əlavə CPU Modulları ilə Tək Mərkəzdə Birləşdirmə"
+            },
+            "detailBtn": "GROVIA Bütün Mühəndislik Xüsusiyyətlərini Gör →",
+            "quoteBtn": "GROVIA Layihə Təklifi Al",
+            "whatsappBtn": "Mühəndislə Məsləhətləş"
         }
     },
     "agrinexus": {
@@ -1773,6 +2615,114 @@ const SITE = {
                     "desc": "تجربة موحدة على الكمبيوتر والمتصفح والجوال دون أي رسوم اشتراك شهرية."
                 }
             ]
+        },
+        "fa": {
+            "eyebrow": "چارچوب نرم‌افزاری ماژولار مدیریت گلخانه",
+            "h2": "AgriNexus<br><span class=\"text-light\">تمامی نرم‌افزارهای گلخانه زیر یک سقف</span>",
+            "desc": "AgriNexus تمام قابلیت‌های آبیاری، کوددهی و کنترل اقلیم GROVIA را با معماری I/O دورافتاده مبتنی بر PC و قدرت پردازش بالای کامپیوتر ترکیب می‌کند. روی ویندوز، لینوکس، وب و اندروید اجرا می‌شود؛ هر مجموعه تنها ماژول‌های نرم‌افزاری مورد نیاز خود را انتخاب کرده و متناسب با بودجه خود سیستم را می‌سازد.",
+            "modularBadge": "فروش و مقیاس‌پذیری ماژول‌به‌ماژول — سازگار با هر نیاز",
+            "platforms": [
+                "🪟 ویندوز",
+                "🐧 لینوکس",
+                "🌐 وب",
+                "📱 APK اندروید و تلویزیون"
+            ],
+            "features": [
+                {
+                    "icon": "🖥️",
+                    "title": "هسته اتوماسیون I/O توزیع‌شده مبتنی بر PC",
+                    "desc": "تمامی قابلیت‌های اقلیم، بویلر، کلکتور، آبیاری و PID Auto-Tune را با توان پردازشی بالای PC و ماژول‌های I/O از راه دور در تعداد نامحدودی گلخانه و زون مدیریت می‌کند."
+                },
+                {
+                    "icon": "📷",
+                    "title": "پایش رشد گیاه و میوه با دوربین",
+                    "desc": "ماژول تحلیل هوشمند که از طریق دوربین‌های داخل گلخانه روند رشد گیاه و رسیدن میوه (گوجه‌فرنگی و غیره) را به‌طور پیوسته پایش و مستندسازی تصویری می‌کند."
+                },
+                {
+                    "icon": "📍",
+                    "title": "پایش موقعیت لحظه‌ای پرسنل و کار در تونل‌ها",
+                    "desc": "حرکت لحظه‌ای پرسنل، زمان ورود به هر تونل، مدت زمان رسیدن به انتهای تونل و وضعیت کارهای انجام‌شده در هر تونل را خودکار ثبت می‌کند."
+                },
+                {
+                    "icon": "⚖️",
+                    "title": "ثبت برداشت و باسکول به تفکیک تونل",
+                    "desc": "در زمان برداشت، میزان محصول برداشت‌شده توسط هر کارگر در هر تونل را با داده‌های باسکول تطبیق داده و بهره‌وری تونل و نیرو را گزارش می‌دهد."
+                },
+                {
+                    "icon": "💰",
+                    "title": "حسابداری مصرف، انرژی و بهای تمام‌شده گلخانه",
+                    "desc": "مصرف آب، کود، برق، سوخت گرمایش و دستمزد را رصد کرده و ریز مخارج، هزینه واحد و حسابداری گلخانه را در یک پنل یکپارچه نمایش می‌دهد."
+                },
+                {
+                    "icon": "📊",
+                    "title": "نمای سه‌بعدی واقعی و ترند زنده",
+                    "desc": "نمایش زنده و سه‌بعدی دریچه، پرده، فن، شیر و بویلر، نمودارهای دقیق سوابق و پشتیبانی از چند مانیتور."
+                },
+                {
+                    "icon": "🧩",
+                    "title": "نصب ماژولار دقیقاً مطابق نیاز شما",
+                    "desc": "همه نرم‌افزارهای گلخانه یکپارچه زیر یک سقف هستند؛ می‌توانید با اتوماسیون شروع کنید و ماژول‌های رشد، پرسنل-برداشت و حسابداری را اضافه نمایید."
+                },
+                {
+                    "icon": "📱",
+                    "title": "دسترسی ویندوز، لینوکس، وب و اندروید",
+                    "desc": "سازگاری کامل در همه پلتفرم‌های دسکتاپ و موبایل، سرعت بالا در شبکه محلی و کنترل از سراسر جهان بدون حق اشتراک."
+                }
+            ]
+        },
+        "az": {
+            "eyebrow": "Modulyar Korporativ İstixana Proqram Çətiri",
+            "h2": "AgriNexus<br><span class=\"text-light\">Bütün İstixana Proqramları Tək Çətirdə</span>",
+            "desc": "AgriNexus; GROVIA-nın bütün suvarma, gübrələmə və iqlim nəzarəti imkanlarını PC mərkəzli uzaq I/O memarlığı və kompüterin yüksək hesablama gücü ilə birləşdirən korporativ proqram çətiridir. Windows, Linux, Veb və Android-də işləyir; hər təsərrüfat yalnız ehtiyac duyduğu proqram modullarını seçərək öz büdcəsinə uyğun sistemi qurur.",
+            "modularBadge": "Modul-Modul Satılır və Miqyaslanır — Hər Tələbə Uyğun Çevik Çətir",
+            "platforms": [
+                "🪟 Windows",
+                "🐧 Linux",
+                "🌐 Veb",
+                "📱 Android APK & TV"
+            ],
+            "features": [
+                {
+                    "icon": "🖥️",
+                    "title": "PC Mərkəzli Uzaq I/O Avtomatlaşdırma Nüvəsi",
+                    "desc": "GROVIA-nın bütün iqlim, qazanxana, kollektor, suvarma və EC/pH PID Auto-Tune imkanlarını yüksək güclü PC + uzaq I/O memarlığı ilə limitsiz istixana və sektorda idarə edir."
+                },
+                {
+                    "icon": "📷",
+                    "title": "Kamera ilə Bitki və Meyvə Böyümə İzləmə",
+                    "desc": "İstixana daxili kameralar üzərindən bitki inkişafını və meyvə (pomidor və s.) böyümə/yetişmə prosesini müntəzəm izləyib vizual qeydiyyat altında saxlayan ağıllı analiz modulu."
+                },
+                {
+                    "icon": "📍",
+                    "title": "Heyətin Anlıq Mövqe və Tunel İş İzləməsi",
+                    "desc": "Sahə işçilərinin anlıq mövqe hərəkətlərini, hansı tunelə nə vaxt girdiyini, nə qədər müddətə sona çatdığını və tunel içi iş vəziyyətini avtomatik qeyd edir."
+                },
+                {
+                    "icon": "⚖️",
+                    "title": "Tunel Əsaslı Məhsul Yığımı və Tərəzi Qeydiyyatı",
+                    "desc": "Yığım prosesində hansı işçinin hansı tuneldən nə qədər məhsul çıxardığını tərəzi məlumatları ilə uyğunlaşdırıb tunel və işçi məhsuldarlığını hesabatlaşdırır."
+                },
+                {
+                    "icon": "💰",
+                    "title": "İstixana Sərfiyyat, Enerji və Xərc Mühasibatı",
+                    "desc": "Su, gübrə, elektrik, istilik yanacağı və əmək sərfiyyatlarını izləyir; xərc maddələrini, vahid maya dəyərini və istixana xərc mühasibatını tək paneldə təqdim edir."
+                },
+                {
+                    "icon": "📊",
+                    "title": "Real 3D Görüntü və Canlı Qrafik İzləmə",
+                    "desc": "Pəncərə, pərdə, fan, klapan və qazanxanaların real 3D və sinoptik canlı işləmə izlənməsi, ətraflı tarixçə trend qrafikləri və çoxlu monitor dəstəyi."
+                },
+                {
+                    "icon": "🧩",
+                    "title": "Modul-Modul Ehtiyaca Xüsusi Quraşdırma",
+                    "desc": "Bütün istixana proqramları tək çətir altındadır. İstər yalnız avtomatlaşdırma ilə başlayın, istər böyümə izləmə, işçi-yığım və mühasibat modullarını əlavə edin."
+                },
+                {
+                    "icon": "📱",
+                    "title": "Windows, Linux, Veb və Android Çıxışı",
+                    "desc": "Bütün masaüstü və mobil platformalarda tam uyğunluq, yerli şəbəkədə yüksək sürət və abunə haqqı olmadan dünyanın hər yerindən idarəetmə."
+                }
+            ]
         }
     },
     "climateSection": {
@@ -1815,6 +2765,26 @@ const SITE = {
             "quoteBtn": "← طلب عرض",
             "projectBtn": "← اجتماع المشروع",
             "optNote": "اختياري: VPD، DLI، الإشعاع، CO2، الخزان الحراري والطاقة الحرارية الأرضية"
+        },
+        "fa": {
+            "eyebrow": "کنترل اقلیم گلخانه",
+            "h2": "سیستم‌های کنترل<br><span class=\"text-accent\">اقلیم گلخانه</span>",
+            "desc": "سیستم‌های کنترل اقلیم ماژولار قابل توسعه از ۱ تا ۶ زون؛ شامل کنترل استاندارد گرمایش، دریچه تهویه، پرده، رطوبت‌پاشی و پد-فن. متناسب با نیاز با PLC/HMI یا معماری کنترلر GROVIA ARM ارائه می‌شود؛ ماژول‌های اختیاری VPD، DLI، تابش و CO2 قابل افزودن و مدیریت از PC و APK اندروید است.",
+            "addCart": "🛒 افزودن به سبد",
+            "exVat": "با مالیات",
+            "quoteBtn": "درخواست قیمت ←",
+            "projectBtn": "مشاوره پروژه ←",
+            "optNote": "اختیاری: کنترل VPD، DLI، تابش، CO2، تانک حرارتی و زمین‌گرمایی"
+        },
+        "az": {
+            "eyebrow": "İstixana İqlim Nəzarəti",
+            "h2": "İqlim Kontrol<br><span class=\"text-accent\">Sistemləri</span>",
+            "desc": "Modulyar quruluşda 1-dən 6 sektora qədər genişlənən istixana iqlim nəzarəti sistemləri; standart istilik, havalandırma, pərdələmə, rütubətləndirmə və pad-fan idarəetməsini əhatə edir. Ehtiyaca görə PLC/HMI və ya GROVIA ARM kontroller memarlığı ilə təqdim olunur; VPD, DLI, Radiasiya və CO2 modulları opsional əlavə edilə, PC və Android APK üzərindən idarə oluna bilər.",
+            "addCart": "🛒 Səbətə Əlavə Et",
+            "exVat": "ƏDV Daxil",
+            "quoteBtn": "Təklif Al →",
+            "projectBtn": "Layihə Müzakirəsi →",
+            "optNote": "Opsional: VPD, DLI, Radiasiya, CO2, istilik anbarı və geotermal nəzarət"
         }
     },
     "climate": [
@@ -1828,7 +2798,9 @@ const SITE = {
                 "tr": "Giriş Seviye",
                 "en": "Entry Level",
                 "ru": "Начальный",
-                "ar": "أساسي"
+                "ar": "أساسي",
+                "fa": "سطح پایه",
+                "az": "Başlanğıc"
             },
             "featured": false,
             "flagship": false,
@@ -1836,13 +2808,17 @@ const SITE = {
                 "tr": "1 Sektörlü Sistem",
                 "en": "1 Zone System",
                 "ru": "Система 1 зоны",
-                "ar": "نظام منطقة واحدة"
+                "ar": "نظام منطقة واحدة",
+                "fa": "سیستم ۱ زون",
+                "az": "1 Sektorlu Sistem"
             },
             "desc": {
                 "tr": "Küçük ve orta ölçekli seralar için tek bölgeli iklim yönetimi. Isıtma, havalandırma, perdeleme ve nemlendirme kontrolleri tek Flexem dokunmatik panelden yönetilir. Delta AS218 PLC ile güvenilir kontrol.",
                 "en": "Single-zone climate management for small to medium greenhouses. Heating, ventilation, screening and humidification controlled from a single Flexem touchscreen panel. Reliable control with Delta AS218 PLC.",
                 "ru": "Управление климатом одной зоны для малых и средних теплиц. Отопление, вентиляция, затенение и увлажнение с одной панели Flexem. Надёжное управление Delta AS218.",
-                "ar": "إدارة مناخ منطقة واحدة للدفيئات الصغيرة والمتوسطة. تحكم بالتدفئة والتهوية والتظليل والترطيب من لوحة Flexem واحدة."
+                "ar": "إدارة مناخ منطقة واحدة للدفيئات الصغيرة والمتوسطة. تحكم بالتدفئة والتهوية والتظليل والترطيب من لوحة Flexem واحدة.",
+                "fa": "مدیریت اقلیم تک‌منطقه‌ای برای گلخانه‌های کوچک و متوسط. کنترل گرمایش، تهویه، پرده و رطوبت از یک پنل لمسی Flexem همراه با PLC مطمئن Delta AS218.",
+                "az": "Kiçik və orta ölçülü istixanalar üçün tək zonalı iqlim idarəetməsi. İstilik, havalandırma, pərdələmə və rütubət tək Flexem sensor panelindən və Delta AS218 PLC ilə etibarlı idarə olunur."
             },
             "specs": {
                 "tr": [
@@ -1868,6 +2844,18 @@ const SITE = {
                     "لوحة Flexem HMI",
                     "تحكم Delta AS218 PLC",
                     "محطة أرصاد مضمنة"
+                ],
+                "fa": [
+                    "۱ زون اقلیم مستقل",
+                    "پنل لمسی Flexem HMI",
+                    "کنترل Delta AS218 PLC",
+                    "شامل ایستگاه هواشناسی"
+                ],
+                "az": [
+                    "1 müstəqil iqlim sektoru",
+                    "Flexem HMI sensor panel",
+                    "Delta AS218 PLC nəzarət",
+                    "Meteorologiya stansiyası daxil"
                 ]
             }
         },
@@ -1881,7 +2869,9 @@ const SITE = {
                 "tr": "Kompakt",
                 "en": "Compact",
                 "ru": "Компактная",
-                "ar": "مدمج"
+                "ar": "مدمج",
+                "fa": "جمع‌وجور",
+                "az": "Kompakt"
             },
             "featured": false,
             "flagship": false,
@@ -1889,13 +2879,17 @@ const SITE = {
                 "tr": "2 Sektörlü Sistem",
                 "en": "2 Zone System",
                 "ru": "Система 2 зон",
-                "ar": "نظام منطقتين"
+                "ar": "نظام منطقتين",
+                "fa": "سیستم ۲ زون",
+                "az": "2 Sektorlu Sistem"
             },
             "desc": {
                 "tr": "İki farklı sera bölgesini bağımsız iklim profilleriyle yönetin. Aynı serada farklı bitkiler, farklı sıcaklık ve nem gereksinimleri — her sektör kendi optimum koşullarında.",
                 "en": "Manage two separate greenhouse zones with independent climate profiles. Different plants, different temperature and humidity requirements — each zone in its own optimum.",
                 "ru": "Управление двумя отдельными зонами теплицы с независимыми климатическими профилями. Разные растения, разные требования — каждая зона в своём оптимуме.",
-                "ar": "إدارة منطقتين مختلفتين بملفات مناخ مستقلة. نباتات مختلفة ومتطلبات مختلفة — كل منطقة في ظروفها المثالية."
+                "ar": "إدارة منطقتين مختلفتين بملفات مناخ مستقلة. نباتات مختلفة ومتطلبات مختلفة — كل منطقة في ظروفها المثالية.",
+                "fa": "دو سالن یا منطقه گلخانه را با پروفیل‌های اقلیمی مستقل کنترل کنید. محصولات متفاوت در یک مجموعه، هر زون با دما و رطوبت بهینه خود.",
+                "az": "İki fərqli istixana zonasını müstəqil iqlim profilləri ilə idarə edin. Eyni istixanada fərqli bitkilər üçün hər sektor öz optimal şəraitində."
             },
             "specs": {
                 "tr": [
@@ -1921,6 +2915,18 @@ const SITE = {
                     "لوحة Flexem HMI",
                     "تحكم Delta AS218 PLC",
                     "تحكم مستقل بالحرارة/الرطوبة"
+                ],
+                "fa": [
+                    "۲ زون اقلیم مستقل",
+                    "پنل لمسی Flexem HMI",
+                    "کنترل Delta AS218 PLC",
+                    "کنترل مستقل دما و رطوبت"
+                ],
+                "az": [
+                    "2 müstəqil iqlim sektoru",
+                    "Flexem HMI sensor panel",
+                    "Delta AS218 PLC nəzarət",
+                    "Müstəqil temperatur/rütubət nəzarəti"
                 ]
             }
         },
@@ -1934,7 +2940,9 @@ const SITE = {
                 "tr": "Popüler",
                 "en": "Popular",
                 "ru": "Популярная",
-                "ar": "شائع"
+                "ar": "شائع",
+                "fa": "محبوب",
+                "az": "Populyar"
             },
             "featured": true,
             "flagship": false,
@@ -1942,19 +2950,25 @@ const SITE = {
                 "tr": "En Çok Tercih Edilen",
                 "en": "Most Popular",
                 "ru": "Самый популярный",
-                "ar": "الأكثر شعبية"
+                "ar": "الأكثر شعبية",
+                "fa": "پرفروش‌ترین گزینه",
+                "az": "Ən Çox Seçilən"
             },
             "name": {
                 "tr": "3 Sektörlü Sistem",
                 "en": "3 Zone System",
                 "ru": "Система 3 зон",
-                "ar": "نظام 3 مناطق"
+                "ar": "نظام 3 مناطق",
+                "fa": "سیستم ۳ زون",
+                "az": "3 Sektorlu Sistem"
             },
             "desc": {
                 "tr": "Orta-büyük ölçekli tesisler için üç bağımsız bölge yönetimi. Her sektör kendi iklim profiliyle çalışır. Meteoroloji istasyonu, sensör seti ve kontrol panosu dahil komple çözüm.",
                 "en": "Three independent zone management for medium-large facilities. Each zone operates with its own climate profile. Complete solution including weather station, sensor set and control panel.",
                 "ru": "Управление тремя независимыми зонами для средних и крупных объектов. Каждая зона со своим климатическим профилем. Полное решение с метеостанцией и датчиками.",
-                "ar": "إدارة ثلاث مناطق مستقلة للمنشآت المتوسطة والكبيرة. كل منطقة بملف مناخ خاص. حل متكامل مع محطة أرصاد وأجهزة استشعار."
+                "ar": "إدارة ثلاث مناطق مستقلة للمنشآت المتوسطة والكبيرة. كل منطقة بملف مناخ خاص. حل متكامل مع محطة أرصاد وأجهزة استشعار.",
+                "fa": "مدیریت سه منطقه مستقل برای مجموعه‌های متوسط و بزرگ. راه‌حل کامل شامل ایستگاه هواشناسی، ۳ ست سنسور و تابلو کنترل.",
+                "az": "Orta-böyük müəssisələr üçün üç müstəqil zona idarəetməsi. Meteorologiya stansiyası, sensor dəsti və idarəetmə şkafı daxil tam həll."
             },
             "specs": {
                 "tr": [
@@ -1980,6 +2994,18 @@ const SITE = {
                     "لوحة Flexem HMI",
                     "لوحة تحكم موسعة",
                     "3 مجموعات أجهزة استشعار"
+                ],
+                "fa": [
+                    "۳ زون اقلیم مستقل",
+                    "پنل لمسی Flexem HMI",
+                    "تابلو کنترل توسعه‌یافته",
+                    "۳ ست سنسور گلخانه"
+                ],
+                "az": [
+                    "3 müstəqil iqlim sektoru",
+                    "Flexem HMI sensor panel",
+                    "Genişləndirilmiş idarəetmə şkafı",
+                    "3 ədəd istixana sensor dəsti"
                 ]
             }
         },
@@ -1993,7 +3019,9 @@ const SITE = {
                 "tr": "Profesyonel",
                 "en": "Professional",
                 "ru": "Профессиональная",
-                "ar": "احترافي"
+                "ar": "احترافي",
+                "fa": "حرفه‌ای",
+                "az": "Peşəkar"
             },
             "featured": false,
             "flagship": false,
@@ -2001,13 +3029,17 @@ const SITE = {
                 "tr": "4 Sektörlü Sistem",
                 "en": "4 Zone System",
                 "ru": "Система 4 зон",
-                "ar": "نظام 4 مناطق"
+                "ar": "نظام 4 مناطق",
+                "fa": "سیستم ۴ زون",
+                "az": "4 Sektorlu Sistem"
             },
             "desc": {
                 "tr": "Dört bağımsız iklim bölgesi ile büyük ölçekli sera komplekslerini yönetin. Sektörler arası geçiş stratejileri, zamanlı programlar ve alarm senaryoları ile profesyonel seviye kontrol.",
                 "en": "Manage large greenhouse complexes with four independent climate zones. Professional-level control with inter-zone transition strategies, timed programs and alarm scenarios.",
                 "ru": "Управление крупными тепличными комплексами с четырьмя независимыми зонами. Профессиональный контроль с межзонными стратегиями, таймерами и сценариями аварий.",
-                "ar": "إدارة مجمعات دفيئات كبيرة بأربع مناطق مستقلة. تحكم احترافي مع استراتيجيات انتقال وبرامج زمنية وسيناريوهات إنذار."
+                "ar": "إدارة مجمعات دفيئات كبيرة بأربع مناطق مستقلة. تحكم احترافي مع استراتيجيات انتقال وبرامج زمنية وسيناريوهات إنذار.",
+                "fa": "مدیریت مجتمع‌های بزرگ با چهار زون اقلیم مستقل، سناریوهای آلارم، برنامه‌های زمان‌بندی و راهبردهای انتقال بین زون‌ها.",
+                "az": "Dörd müstəqil iqlim zonası ilə iri istixana komplekslərini idarə edin. Sektorlararası keçid strategiyaları və siqnal ssenariləri ilə peşəkar nəzarət."
             },
             "specs": {
                 "tr": [
@@ -2033,6 +3065,18 @@ const SITE = {
                     "لوحة Flexem HMI",
                     "لوحة تحكم موسعة",
                     "4 مجموعات أجهزة استشعار"
+                ],
+                "fa": [
+                    "۴ زون اقلیم مستقل",
+                    "پنل لمسی Flexem HMI",
+                    "تابلو کنترل توسعه‌یافته",
+                    "۴ ست سنسور گلخانه"
+                ],
+                "az": [
+                    "4 müstəqil iqlim sektoru",
+                    "Flexem HMI sensor panel",
+                    "Genişləndirilmiş idarəetmə şkafı",
+                    "4 ədəd istixana sensor dəsti"
                 ]
             }
         },
@@ -2046,7 +3090,9 @@ const SITE = {
                 "tr": "Endüstriyel",
                 "en": "Industrial",
                 "ru": "Промышленная",
-                "ar": "صناعي"
+                "ar": "صناعي",
+                "fa": "صنعتی",
+                "az": "Sənaye"
             },
             "featured": false,
             "flagship": false,
@@ -2054,13 +3100,17 @@ const SITE = {
                 "tr": "5 Sektörlü Sistem",
                 "en": "5 Zone System",
                 "ru": "Система 5 зон",
-                "ar": "نظام 5 مناطق"
+                "ar": "نظام 5 مناطق",
+                "fa": "سیستم ۵ زون",
+                "az": "5 Sektorlu Sistem"
             },
             "desc": {
                 "tr": "Büyük endüstriyel seralar için beş bağımsız iklim bölgesi. AgriNexus SCADA ile tam entegre; uzaktan izleme, alarm yönetimi ve gelişmiş raporlama. Her sektör otonom çalışır.",
                 "en": "Five independent climate zones for large industrial greenhouses. Fully integrated with AgriNexus SCADA; remote monitoring, alarm management and advanced reporting. Each zone operates autonomously.",
                 "ru": "Пять независимых климатических зон для крупных промышленных теплиц. Полная интеграция с AgriNexus SCADA; удалённый мониторинг и отчётность. Каждая зона работает автономно.",
-                "ar": "خمس مناطق مناخ مستقلة للدفيئات الصناعية الكبيرة. تكامل كامل مع AgriNexus SCADA. كل منطقة تعمل بشكل مستقل."
+                "ar": "خمس مناطق مناخ مستقلة للدفيئات الصناعية الكبيرة. تكامل كامل مع AgriNexus SCADA. كل منطقة تعمل بشكل مستقل.",
+                "fa": "پنج منطقه اقلیم مستقل برای گلخانه‌های صنعتی بزرگ با یکپارچه‌سازی کامل AgriNexus SCADA، گزارش‌گیری پیشرفته و پایش از راه دور.",
+                "az": "İri sənaye istixanaları üçün beş müstəqil iqlim zonası. AgriNexus SCADA ilə tam inteqrasiyalı; uzaqdan izləmə və qabaqcıl hesabatlılıq."
             },
             "specs": {
                 "tr": [
@@ -2086,6 +3136,18 @@ const SITE = {
                     "لوحة Flexem HMI",
                     "خزانة تحكم صناعية",
                     "5 مجموعات استشعار + محطة أرصاد"
+                ],
+                "fa": [
+                    "۵ زون اقلیم مستقل",
+                    "پنل لمسی Flexem HMI",
+                    "کابین کنترل صنعتی",
+                    "۵ ست سنسور + ایستگاه هواشناسی"
+                ],
+                "az": [
+                    "5 müstəqil iqlim sektoru",
+                    "Flexem HMI sensor panel",
+                    "Sənaye idarəetmə şkafı",
+                    "5 ədəd sensor dəsti + meteorologiya"
                 ]
             }
         },
@@ -2099,7 +3161,9 @@ const SITE = {
                 "tr": "Amiral Gemisi",
                 "en": "Flagship",
                 "ru": "Флагман",
-                "ar": "الرائد"
+                "ar": "الرائد",
+                "fa": "پرچم‌دار",
+                "az": "Flaqman"
             },
             "featured": false,
             "flagship": true,
@@ -2107,19 +3171,25 @@ const SITE = {
                 "tr": "Maksimum Kapasite",
                 "en": "Maximum Capacity",
                 "ru": "Максимальная мощность",
-                "ar": "السعة القصوى"
+                "ar": "السعة القصوى",
+                "fa": "حداکثر ظرفیت",
+                "az": "Maksimum Tutum"
             },
             "name": {
                 "tr": "6 Sektörlü Sistem",
                 "en": "6 Zone System",
                 "ru": "Система 6 зон",
-                "ar": "نظام 6 مناطق"
+                "ar": "نظام 6 مناطق",
+                "fa": "سیستم ۶ زون",
+                "az": "6 Sektorlu Sistem"
             },
             "desc": {
                 "tr": "Maksimum kapasite — altı bağımsız iklim bölgesinin tam kontrolü. Endüstriyel seviye kontrol kabini, geniş ekran HMI, tam sensör paketi. En büyük sera komplekslerinde bile kusursuz iklim yönetimi.",
                 "en": "Maximum capacity — full control of six independent climate zones. Industrial-grade control cabinet, large screen HMI, complete sensor package. Flawless climate management even in the largest greenhouse complexes.",
                 "ru": "Максимальная мощность — полный контроль шести независимых зон. Промышленный шкаф, большой HMI экран, полный пакет датчиков. Безупречное управление климатом даже в крупнейших комплексах.",
-                "ar": "أقصى سعة — تحكم كامل بست مناطق مناخ مستقلة. خزانة تحكم صناعية وشاشة HMI كبيرة وحزمة أجهزة استشعار كاملة."
+                "ar": "أقصى سعة — تحكم كامل بست مناطق مناخ مستقلة. خزانة تحكم صناعية وشاشة HMI كبيرة وحزمة أجهزة استشعار كاملة.",
+                "fa": "حداکثر ظرفیت — کنترل کامل شش زون مستقل اقلیم با کابین صنعتی، HMI صفحه بزرگ و پکیج کامل سنسورها برای بزرگ‌ترین مجتمع‌های گلخانه‌ای.",
+                "az": "Maksimum tutum — altı müstəqil iqlim zonasının tam idarəetməsi. Sənaye idarəetmə şkafı, geniş ekranlı HMI və tam sensor paketi."
             },
             "specs": {
                 "tr": [
@@ -2145,6 +3215,18 @@ const SITE = {
                     "لوحة Flexem HMI",
                     "خزانة تحكم صناعية",
                     "6 مجموعات استشعار + محطة أرصاد"
+                ],
+                "fa": [
+                    "۶ زون اقلیم مستقل",
+                    "پنل لمسی Flexem HMI",
+                    "کابین کنترل صنعتی",
+                    "۶ ست سنسور + ایستگاه هواشناسی"
+                ],
+                "az": [
+                    "6 müstəqil iqlim sektoru",
+                    "Flexem HMI sensor panel",
+                    "Sənaye idarəetmə şkafı",
+                    "6 ədəd sensor dəsti + meteorologiya"
                 ]
             }
         }
@@ -2181,6 +3263,22 @@ const SITE = {
             "inquiryBtn": "← استفسار",
             "addCart": "🛒 أضف للسلة",
             "partner": "شراكة SANELSİS"
+        },
+        "fa": {
+            "eyebrow": "سنسور و تجهیزات اندازه‌گیری",
+            "h2": "سیستم‌های اندازه‌گیری<br><span class=\"text-accent\">EC / pH</span>",
+            "desc": "تجهیزات دقیق اندازه‌گیری EC و pH، ترانسمیترها، پراب‌ها و محلول‌های کالیبراسیون برای کاربردهای کشاورزی و صنعتی با همکاری SANELSİS.",
+            "inquiryBtn": "دریافت اطلاعات ←",
+            "addCart": "🛒 افزودن به سبد",
+            "partner": "همکاری با SANELSİS"
+        },
+        "az": {
+            "eyebrow": "Sensor və Ölçü Cihazları",
+            "h2": "EC / pH<br><span class=\"text-accent\">Ölçüm Sistemləri</span>",
+            "desc": "Sənaye və kənd təsərrüfatı tətbiqləri üçün yüksək dəqiqlikli EC və pH ölçüm cihazları, transmitterlər, problar və kalibrasiya məhlulları. SANELSİS əməkdaşlığı ilə.",
+            "inquiryBtn": "Məlumat Al →",
+            "addCart": "🛒 Səbətə Əlavə Et",
+            "partner": "SANELSİS Əməkdaşlığı"
         }
     },
     "sensors": [
@@ -2190,7 +3288,9 @@ const SITE = {
                 "tr": "Sulama Gübreleme Makinesi",
                 "en": "Fertigation Machine",
                 "ru": "Машина фертигации",
-                "ar": "آلة التسميد بالري"
+                "ar": "آلة التسميد بالري",
+                "fa": "دستگاه آبیاری و کوددهی",
+                "az": "Suvarma Gübrələmə Aparatı"
             },
             "image": "minimix.png",
             "priceUSD": 3500,
@@ -2200,13 +3300,17 @@ const SITE = {
                 "tr": "Makine",
                 "en": "Machine",
                 "ru": "Машина",
-                "ar": "آلة"
+                "ar": "آلة",
+                "fa": "دستگاه",
+                "az": "Aparat"
             },
             "tagline": {
                 "tr": "Hassas sulama ve gübreleme kontrolü için tasarlanmış otomasyon ünitesidir.",
                 "en": "Automation unit designed for precise irrigation and fertigation control.",
                 "ru": "Блок автоматизации, разработанный для точного управления поливом и фертигацией.",
-                "ar": "وحدة أتمتة مصممة للتحكم الدقيق في الري والتسميد."
+                "ar": "وحدة أتمتة مصممة للتحكم الدقيق في الري والتسميد.",
+                "fa": "واحد اتوماسیون طراحی‌شده برای کنترل دقیق آبیاری و کوددهی.",
+                "az": "Həssas suvarma və gübrələmə nəzarəti üçün hazırlanmış avtomatlaşdırma vahidi."
             },
             "specs": {
                 "tr": [
@@ -2240,6 +3344,22 @@ const SITE = {
                     "شاشة HMI لمسية",
                     "تصميم مدمج",
                     "تكامل سهل"
+                ],
+                "fa": [
+                    "کنترل دقیق آبیاری",
+                    "کنترل دقیق کوددهی",
+                    "واحد اتوماسیون کامل",
+                    "صفحه نمایش لمسی HMI",
+                    "طراحی تابلو فشرده",
+                    "یکپارچه‌سازی آسان"
+                ],
+                "az": [
+                    "Həssas suvarma nəzarəti",
+                    "Həssas gübrələmə nəzarəti",
+                    "Avtomatlaşdırma vahidi",
+                    "Sensorlu HMI ekran",
+                    "Kompakt pano dizaynı",
+                    "Asan inteqrasiya"
                 ]
             }
         },
@@ -2249,7 +3369,9 @@ const SITE = {
                 "tr": "Sulama Gübreleme Kontrol Ünitesi",
                 "en": "Fertigation Control Unit",
                 "ru": "Блок управления фертигацией",
-                "ar": "وحدة تحكم التسميد بالري"
+                "ar": "وحدة تحكم التسميد بالري",
+                "fa": "واحد کنترل آبیاری و کوددهی",
+                "az": "Suvarma Gübrələmə İdarəetmə Vahidi"
             },
             "image": "sensor-kontrol-pano.png",
             "priceUSD": 1500,
@@ -2259,13 +3381,17 @@ const SITE = {
                 "tr": "Kontrol Panosu",
                 "en": "Control Panel",
                 "ru": "Панель управления",
-                "ar": "لوحة تحكم"
+                "ar": "لوحة تحكم",
+                "fa": "تابلو کنترل",
+                "az": "İdarəetmə Panosu"
             },
             "tagline": {
                 "tr": "Hassas sulama ve gübreleme kontrolü için tasarlanmış otomasyon ünitesidir.",
                 "en": "Automation unit designed for precise irrigation and fertigation control.",
                 "ru": "Блок автоматизации, разработанный для точного управления поливом и фертигацией.",
-                "ar": "وحدة أتمتة مصممة للتحكم الدقيق في الري والتسميد."
+                "ar": "وحدة أتمتة مصممة للتحكم الدقيق في الري والتسميد.",
+                "fa": "تابلو و واحد کنترل هوشمند برای مدیریت دقیق آبیاری و تزریق کود.",
+                "az": "Həssas suvarma və gübrələmə nəzarəti üçün hazırlanmış avtomatlaşdırma panosu."
             },
             "specs": {
                 "tr": [
@@ -2299,6 +3425,22 @@ const SITE = {
                     "شاشة HMI لمسية",
                     "تصميم مدمج",
                     "تكامل سهل"
+                ],
+                "fa": [
+                    "کنترل دقیق آبیاری",
+                    "کنترل دقیق کوددهی",
+                    "واحد اتوماسیون",
+                    "نمایشگر لمسی HMI",
+                    "تابلو جمع‌وجور",
+                    "نصب و اتصال سریع"
+                ],
+                "az": [
+                    "Həssas suvarma nəzarəti",
+                    "Həssas gübrələmə nəzarəti",
+                    "Avtomatlaşdırma vahidi",
+                    "Sensorlu HMI ekran",
+                    "Kompakt pano dizaynı",
+                    "Asan inteqrasiya"
                 ]
             }
         },
@@ -2312,14 +3454,18 @@ const SITE = {
                 "tr": "Endüstriyel",
                 "en": "Industrial",
                 "ru": "Промышленный",
-                "ar": "صناعي"
+                "ar": "صناعي",
+                "fa": "صنعتی",
+                "az": "Sənaye"
             },
             "category": "transmitter",
             "tagline": {
                 "tr": "İletkenlik (EC) Transmitteri — Endüstriyel ve Tarımsal",
                 "en": "Conductivity (EC) Transmitter — Industrial & Agricultural",
                 "ru": "Трансмиттер EC — Промышленный и Сельскохозяйственный",
-                "ar": "جهاز إرسال EC — صناعي وزراعي"
+                "ar": "جهاز إرسال EC — صناعي وزراعي",
+                "fa": "ترانسمیتر هدایت الکتریکی (EC) — صنعتی و کشاورزی",
+                "az": "Keçiricilik (EC) Transmitteri — Sənaye və Kənd Təsərrüfatı"
             },
             "specs": {
                 "tr": [
@@ -2353,6 +3499,22 @@ const SITE = {
                     "الخرج: 4-20mA",
                     "تعويض حرارة تلقائي",
                     "حماية IP65"
+                ],
+                "fa": [
+                    "تغذیه: 12–24 VDC",
+                    "دامنه: 0.0 تا 10.00 mS/cm",
+                    "دقت: 0.01 mS/cm",
+                    "خروجی آنالوگ 4-20mA",
+                    "جبران خودکار دما",
+                    "درجه حفاظت IP65"
+                ],
+                "az": [
+                    "Qidalanma: 12 - 24 VDC",
+                    "Ölçüm: 0.0 - 10.00 mS/cm",
+                    "Dəqiqlik: 0.01 mS/cm",
+                    "Çıxış: 4-20mA analoq",
+                    "Avtomatik temperatur kompensasiyası",
+                    "IP65 qoruma sinfi"
                 ]
             }
         },
@@ -2366,14 +3528,18 @@ const SITE = {
                 "tr": "Endüstriyel",
                 "en": "Industrial",
                 "ru": "Промышленный",
-                "ar": "صناعي"
+                "ar": "صناعي",
+                "fa": "صنعتی",
+                "az": "Sənaye"
             },
             "category": "transmitter",
             "tagline": {
                 "tr": "pH Transmitteri — Endüstriyel ve Tarımsal",
                 "en": "pH Transmitter — Industrial & Agricultural",
                 "ru": "Трансмиттер pH — Промышленный и Сельскохозяйственный",
-                "ar": "جهاز إرسال pH — صناعي وزراعي"
+                "ar": "جهاز إرسال pH — صناعي وزراعي",
+                "fa": "ترانسمیتر pH — صنعتی و کشاورزی",
+                "az": "pH Transmitteri — Sənaye və Kənd Təsərrüfatı"
             },
             "specs": {
                 "tr": [
@@ -2407,6 +3573,22 @@ const SITE = {
                     "الخرج: 4-20mA",
                     "تعويض حرارة تلقائي",
                     "حماية IP65"
+                ],
+                "fa": [
+                    "تغذیه: 12–24 VDC",
+                    "دامنه: 0.00 تا 14.00 pH",
+                    "دقت: 0.01 pH",
+                    "خروجی آنالوگ 4-20mA",
+                    "جبران خودکار دما",
+                    "درجه حفاظت IP65"
+                ],
+                "az": [
+                    "Qidalanma: 12 - 24 VDC",
+                    "Ölçüm: 0.00 - 14.00 pH",
+                    "Dəqiqlik: 0.01 pH",
+                    "Çıxış: 4-20mA analoq",
+                    "Avtomatik temperatur kompensasiyası",
+                    "IP65 qoruma sinfi"
                 ]
             }
         },
@@ -2420,14 +3602,18 @@ const SITE = {
                 "tr": "Dijital",
                 "en": "Digital",
                 "ru": "Цифровой",
-                "ar": "رقمي"
+                "ar": "رقمي",
+                "fa": "دیجیتال",
+                "az": "Rəqəmsal"
             },
             "category": "metre",
             "tagline": {
                 "tr": "EC Metre Transmitter — RS485 Modbus RTU",
                 "en": "EC Meter Transmitter — RS485 Modbus RTU",
                 "ru": "EC Метр Трансмиттер — RS485 Modbus RTU",
-                "ar": "جهاز EC — RS485 Modbus RTU"
+                "ar": "جهاز EC — RS485 Modbus RTU",
+                "fa": "ترانسمیتر دیجیتال EC — RS485 Modbus RTU",
+                "az": "EC Metr Transmitter — RS485 Modbus RTU"
             },
             "specs": {
                 "tr": [
@@ -2461,6 +3647,22 @@ const SITE = {
                     "تكامل PLC / SCADA",
                     "جسم إيبوكسي، قطب جرافيت",
                     "زراعي وصناعي"
+                ],
+                "fa": [
+                    "دامنه: 0 تا 10 mS/cm",
+                    "ارتباط RS485 Modbus RTU",
+                    "سنسور با دقت بالا",
+                    "سازگار با PLC / SCADA",
+                    "بدنه اپوکسی و الکترود گرافیتی",
+                    "ویژه گلخانه و صنعت"
+                ],
+                "az": [
+                    "Ölçüm: 0 - 10 mS/cm",
+                    "RS485 Modbus RTU rabitəsi",
+                    "Yüksək həssaslıqlı sensor",
+                    "PLC / SCADA inteqrasiyası",
+                    "Epoksid gövdə, qrafit elektrod",
+                    "Aqrar və sənaye uyğun"
                 ]
             }
         },
@@ -2474,14 +3676,18 @@ const SITE = {
                 "tr": "Dijital",
                 "en": "Digital",
                 "ru": "Цифровой",
-                "ar": "رقمي"
+                "ar": "رقمي",
+                "fa": "دیجیتال",
+                "az": "Rəqəmsal"
             },
             "category": "metre",
             "tagline": {
                 "tr": "pH Metre Transmitter — RS485 Modbus RTU",
                 "en": "pH Meter Transmitter — RS485 Modbus RTU",
                 "ru": "pH Метр Трансмиттер — RS485 Modbus RTU",
-                "ar": "جهاز pH — RS485 Modbus RTU"
+                "ar": "جهاز pH — RS485 Modbus RTU",
+                "fa": "ترانسمیتر دیجیتال pH — RS485 Modbus RTU",
+                "az": "pH Metr Transmitter — RS485 Modbus RTU"
             },
             "specs": {
                 "tr": [
@@ -2515,6 +3721,22 @@ const SITE = {
                     "تكامل PLC / SCADA",
                     "متوافق مع أنظمة الأتمتة",
                     "زراعي وصناعي"
+                ],
+                "fa": [
+                    "دامنه: 0.00 تا 14.00 pH",
+                    "ارتباط RS485 Modbus RTU",
+                    "اندازه‌گیری بسیار دقیق",
+                    "سازگار با PLC / SCADA",
+                    "اتصال آسان به اتوماسیون",
+                    "ویژه کشاورزی و صنعت"
+                ],
+                "az": [
+                    "Ölçüm: 0.00 - 14.00 pH",
+                    "RS485 Modbus RTU rabitəsi",
+                    "Yüksək dəqiqlikli ölçüm",
+                    "PLC / SCADA inteqrasiyası",
+                    "Avtomatlaşdırmaya uyğun",
+                    "Aqrar və sənaye uyğun"
                 ]
             }
         },
@@ -2524,7 +3746,9 @@ const SITE = {
                 "tr": "EC Probu",
                 "en": "EC Probe",
                 "ru": "EC Датчик",
-                "ar": "مسبار EC"
+                "ar": "مسبار EC",
+                "fa": "پراب EC",
+                "az": "EC Probu"
             },
             "image": "sensor-ec-probu.png",
             "price": "₺10.675",
@@ -2533,14 +3757,18 @@ const SITE = {
                 "tr": "Yedek Parça",
                 "en": "Spare Part",
                 "ru": "Запчасть",
-                "ar": "قطعة غيار"
+                "ar": "قطعة غيار",
+                "fa": "قطعه یدکی",
+                "az": "Ehtiyat Hissə"
             },
             "category": "probe",
             "tagline": {
                 "tr": "Tarımsal EC Ölçüm Probu",
                 "en": "Agricultural EC Measurement Probe",
                 "ru": "Сельскохозяйственный EC датчик",
-                "ar": "مسبار EC الزراعي"
+                "ar": "مسبار EC الزراعي",
+                "fa": "پراب اندازه‌گیری EC کشاورزی و گلخانه‌ای",
+                "az": "Kənd Təsərrüfatı EC Ölçüm Probu"
             },
             "specs": {
                 "tr": [
@@ -2574,6 +3802,22 @@ const SITE = {
                     "متوافق مع جميع أجهزة EC",
                     "مصمم للزراعة",
                     "بناء طويل العمر"
+                ],
+                "fa": [
+                    "بدنه اپوکسی مقاوم",
+                    "الکترود گرافیتی",
+                    "پاسخ سریع و پایدار",
+                    "سازگار با تمام تجهیزات EC",
+                    "طراحی اختصاصی کشاورزی",
+                    "عمر کاری طولانی"
+                ],
+                "az": [
+                    "Epoksid gövdə",
+                    "Qrafit elektrod",
+                    "Sürətli və etibarlı ölçüm",
+                    "Bütün EC cihazları ilə uyğun",
+                    "Aqrar tətbiqlərə xüsusi",
+                    "Uzunömürlü quruluş"
                 ]
             }
         },
@@ -2583,7 +3827,9 @@ const SITE = {
                 "tr": "pH Probu",
                 "en": "pH Probe",
                 "ru": "pH Датчик",
-                "ar": "مسبار pH"
+                "ar": "مسبار pH",
+                "fa": "پراب pH",
+                "az": "pH Probu"
             },
             "image": "sensor-ph-probu.png",
             "price": "₺3.050",
@@ -2592,14 +3838,18 @@ const SITE = {
                 "tr": "Yedek Parça",
                 "en": "Spare Part",
                 "ru": "Запчасть",
-                "ar": "قطعة غيار"
+                "ar": "قطعة غيار",
+                "fa": "قطعه یدکی",
+                "az": "Ehtiyat Hissə"
             },
             "category": "probe",
             "tagline": {
                 "tr": "pH Ölçüm Probu — Ag-AgCl Referans",
                 "en": "pH Measurement Probe — Ag-AgCl Reference",
                 "ru": "pH Датчик — Ag-AgCl Референс",
-                "ar": "مسبار pH — مرجع Ag-AgCl"
+                "ar": "مسبار pH — مرجع Ag-AgCl",
+                "fa": "پراب اندازه‌گیری pH با رفرنس Ag-AgCl",
+                "az": "pH Ölçüm Probu — Ag-AgCl Referans"
             },
             "specs": {
                 "tr": [
@@ -2633,6 +3883,22 @@ const SITE = {
                     "غشاء GX2",
                     "توصيل BNC",
                     "دقة عالية"
+                ],
+                "fa": [
+                    "مرجع: Ag-AgCl",
+                    "بدنه اپوکسی",
+                    "دامنه: 0 تا 13 pH",
+                    "غشای GX2",
+                    "کانکتور BNC",
+                    "دقت بسیار بالا"
+                ],
+                "az": [
+                    "Referans: Ag-AgCl",
+                    "Gövdə: Epoksid",
+                    "Ölçüm: 0-13 pH",
+                    "GX2 Membran",
+                    "BNC bağlantı",
+                    "Yüksək həssaslıq"
                 ]
             }
         },
@@ -2642,7 +3908,9 @@ const SITE = {
                 "tr": "Hat Üstü EC Metre",
                 "en": "Inline EC Meter",
                 "ru": "Проточный EC Метр",
-                "ar": "جهاز EC خطي"
+                "ar": "جهاز EC خطي",
+                "fa": "سنجنده خطی / مخزنی EC",
+                "az": "Xətt Üstü EC Metr"
             },
             "image": "sensor-ec-metre-taski.png",
             "price": "₺6.100",
@@ -2651,14 +3919,18 @@ const SITE = {
                 "tr": "Tank Tipi",
                 "en": "Tank Type",
                 "ru": "Проточный",
-                "ar": "خطي"
+                "ar": "خطي",
+                "fa": "نوع مخزنی",
+                "az": "Çən Tipi"
             },
             "category": "metre",
             "tagline": {
                 "tr": "Hat Üstü / Tank Tipi EC TDS Metre & Sıcaklık Ölçer",
                 "en": "Inline / Tank Type EC TDS Meter & Temperature",
                 "ru": "Проточный EC TDS Метр и Термометр",
-                "ar": "جهاز EC TDS خطي ومقياس حرارة"
+                "ar": "جهاز EC TDS خطي ومقياس حرارة",
+                "fa": "نمایشگر خطی و مخزنی EC، TDS و دما",
+                "az": "Xətt Üstü / Çən Tipi EC TDS Metr və Temperatur Ölçər"
             },
             "specs": {
                 "tr": [
@@ -2692,6 +3964,22 @@ const SITE = {
                     "شاشة رقمية",
                     "خطي أو خزان",
                     "دفيئة وصناعة"
+                ],
+                "fa": [
+                    "تغذیه ۲۲۰ ولت",
+                    "نصب مستقیم روی لوله",
+                    "نمایش EC + TDS + دما",
+                    "نمایشگر دیجیتال واضح",
+                    "کاربری خطی یا مخزنی",
+                    "مناسب گلخانه و صنعت"
+                ],
+                "az": [
+                    "220V ilə işləyir",
+                    "Boruya qoşularaq ölçüm",
+                    "EC + TDS + Temperatur",
+                    "Rəqəmsal ekranlı göstərici",
+                    "Xətt üstü və ya çən tipi",
+                    "İstixana və sənaye uyğun"
                 ]
             }
         },
@@ -2701,7 +3989,9 @@ const SITE = {
                 "tr": "Hat Üstü pH Metre",
                 "en": "Inline pH Meter",
                 "ru": "Проточный pH Метр",
-                "ar": "جهاز pH خطي"
+                "ar": "جهاز pH خطي",
+                "fa": "سنجنده خطی / مخزنی pH",
+                "az": "Xətt Üstü pH Metr"
             },
             "image": "sensor-ph-metre-taski.png",
             "price": "₺7.189",
@@ -2710,14 +4000,18 @@ const SITE = {
                 "tr": "Tank Tipi",
                 "en": "Tank Type",
                 "ru": "Проточный",
-                "ar": "خطي"
+                "ar": "خطي",
+                "fa": "نوع مخزنی",
+                "az": "Çən Tipi"
             },
             "category": "metre",
             "tagline": {
                 "tr": "Hat Üstü / Tank Tipi pH Metre",
                 "en": "Inline / Tank Type pH Meter",
                 "ru": "Проточный pH Метр",
-                "ar": "جهاز pH خطي"
+                "ar": "جهاز pH خطي",
+                "fa": "pH متر دیجیتال خطی و مخزنی",
+                "az": "Xətt Üstü / Çən Tipi pH Metr"
             },
             "specs": {
                 "tr": [
@@ -2751,6 +4045,22 @@ const SITE = {
                     "شاشة رقمية",
                     "خطي أو خزان",
                     "دفيئة وصناعة"
+                ],
+                "fa": [
+                    "تغذیه ۲۲۰ ولت",
+                    "نصب مستقیم روی لوله",
+                    "دامنه: 0.00 تا 14.00 pH",
+                    "نمایشگر دیجیتال",
+                    "کاربری خطی یا مخزنی",
+                    "مناسب گلخانه و صنعت"
+                ],
+                "az": [
+                    "220V ilə işləyir",
+                    "Boruya qoşularaq ölçüm",
+                    "Ölçüm: 0.00 - 14.00 pH",
+                    "Rəqəmsal ekranlı göstərici",
+                    "Xətt üstü və ya çən tipi",
+                    "İstixana və sənaye uyğun"
                 ]
             }
         },
@@ -2760,7 +4070,9 @@ const SITE = {
                 "tr": "Gübre/Asit Vanası (FIB)",
                 "en": "Fertilizer/Acid Valve (FIB)",
                 "ru": "Клапан удобрений (FIB)",
-                "ar": "صمام الأسمدة (FIB)"
+                "ar": "صمام الأسمدة (FIB)",
+                "fa": "شیر برقی کود و اسید (FIB)",
+                "az": "Gübrə/Turşu Klapanı (FIB)"
             },
             "image": "sensor-vana-fib.jpg",
             "price": "₺7.625",
@@ -2769,14 +4081,18 @@ const SITE = {
                 "tr": "Aksesuar",
                 "en": "Accessory",
                 "ru": "Аксессуар",
-                "ar": "ملحق"
+                "ar": "ملحق",
+                "fa": "لوازم جانبی",
+                "az": "Aksesuar"
             },
             "category": "valve",
             "tagline": {
                 "tr": "Elektrikli Gübre & Asit Vanası — Kimyasal Dozlama",
                 "en": "Electric Fertilizer & Acid Valve — Chemical Dosing",
                 "ru": "Электрический клапан — Химическое дозирование",
-                "ar": "صمام كهربائي — جرعات كيميائية"
+                "ar": "صمام كهربائي — جرعات كيميائية",
+                "fa": "شیر برقی کود و اسید ویژه تزریق مواد شیمیایی",
+                "az": "Elektrikli Gübrə və Turşu Klapanı — Kimyəvi Dozaj"
             },
             "specs": {
                 "tr": [
@@ -2810,6 +4126,22 @@ const SITE = {
                     "مقاوم للأحماض والأسمدة",
                     "متكامل مع الأتمتة",
                     "بناء طويل العمر"
+                ],
+                "fa": [
+                    "مناسب تزریق مواد شیمیایی",
+                    "هماهنگ با کنترل EC و pH",
+                    "کنترل الکتریکی دقیق",
+                    "مقاوم در برابر اسید و کود",
+                    "اتصال مستقیم به اتوماسیون",
+                    "ساختار بادوام"
+                ],
+                "az": [
+                    "Kimyəvi dozajlamaya uyğun",
+                    "pH və EC nəzarəti uyğun",
+                    "Elektrikli idarəetmə",
+                    "Turşu və gübrəyə davamlı",
+                    "Avtomatlaşdırmaya inteqrasiyalı",
+                    "Uzunömürlü quruluş"
                 ]
             }
         },
@@ -2819,7 +4151,9 @@ const SITE = {
                 "tr": "Gübre/Asit Vanası (BACCARA)",
                 "en": "Fertilizer/Acid Valve (BACCARA)",
                 "ru": "Клапан удобрений (BACCARA)",
-                "ar": "صمام الأسمدة (BACCARA)"
+                "ar": "صمام الأسمدة (BACCARA)",
+                "fa": "شیر برقی کود و اسید (BACCARA)",
+                "az": "Gübrə/Turşu Klapanı (BACCARA)"
             },
             "image": "sensor-vana-baccara.jpg",
             "price": "₺5.011",
@@ -2828,14 +4162,18 @@ const SITE = {
                 "tr": "Premium",
                 "en": "Premium",
                 "ru": "Премиум",
-                "ar": "بريميوم"
+                "ar": "بريميوم",
+                "fa": "پریمیوم",
+                "az": "Premium"
             },
             "category": "valve",
             "tagline": {
                 "tr": "BACCARA GEM-SOL Direkt Etkili Valf",
                 "en": "BACCARA GEM-SOL Direct Acting Valve",
                 "ru": "BACCARA GEM-SOL Прямого Действия",
-                "ar": "صمام BACCARA GEM-SOL مباشر"
+                "ar": "صمام BACCARA GEM-SOL مباشر",
+                "fa": "شیر مستقیم BACCARA GEM-SOL",
+                "az": "BACCARA GEM-SOL Birbaşa Təsirli Klapan"
             },
             "specs": {
                 "tr": [
@@ -2869,6 +4207,22 @@ const SITE = {
                     "مقاومة عالية للأحماض",
                     "تكامل كامل مع الأتمتة",
                     "جودة احترافية"
+                ],
+                "fa": [
+                    "برند BACCARA GEM-SOL",
+                    "عملکرد مستقیم (Direct Acting)",
+                    "ویژه سیستم‌های دوزینگ pH و EC",
+                    "مقاومت بسیار بالا برابر اسید",
+                    "یکپارچه با اتوماسیون",
+                    "کیفیت حرفه‌ای"
+                ],
+                "az": [
+                    "BACCARA GEM-SOL markası",
+                    "Birbaşa təsirli klapan",
+                    "pH və EC dozaj sistemləri üçün",
+                    "Turşu və gübrəyə yüksək davamlılıq",
+                    "Avtomatlaşdırmaya tam inteqrasiyalı",
+                    "Peşəkar keyfiyyət"
                 ]
             }
         }
@@ -2977,6 +4331,58 @@ const SITE = {
                     "desc": "دعم فني 24/7، تدخل عن بعد، عقود صيانة دورية وضمان قطع الغيار."
                 }
             ]
+        },
+        "fa": {
+            "eyebrow": "رویکرد ما",
+            "h2": "تفاوت<br><span class=\"text-accent\">مهندسی ما</span>",
+            "items": [
+                {
+                    "icon": "📐",
+                    "title": "طراحی اختصاصی هر پروژه",
+                    "desc": "راه‌حل مهندسی ویژه برای هر گلخانه؛ محصول آماده تحمیل نمی‌کنیم، متناسب پروژه شما طراحی و تولید می‌کنیم."
+                },
+                {
+                    "icon": "🏭",
+                    "title": "کارخانه تولید اختصاصی",
+                    "desc": "در کارخانه مدرن ما در آنتالیا تمامی ماشین‌آلات و تابلوهای کنترل توسط تیم متخصص خودمان ساخته می‌شوند."
+                },
+                {
+                    "icon": "💻",
+                    "title": "توسعه نرم‌افزار در داخل مجموعه",
+                    "desc": "همه نرم‌افزارها از جمله AgriNexus در تیم خودمان توسعه داده شده و بر اساس نیاز مشتری سفارشی می‌شوند."
+                },
+                {
+                    "icon": "🔧",
+                    "title": "پشتیبانی میدانی و نگهداری",
+                    "desc": "پشتیبانی فنی ۲۴/۷، مداخله فوری از راه دور، قراردادهای سرویس دوره‌ای و تضمین تامین قطعات یدکی."
+                }
+            ]
+        },
+        "az": {
+            "eyebrow": "Yanaşmamız",
+            "h2": "Mühəndislik<br><span class=\"text-accent\">Fərqimiz</span>",
+            "items": [
+                {
+                    "icon": "📐",
+                    "title": "Layihəyə Xüsusi Dizayn",
+                    "desc": "Hər istixana layihəsi üçün fərdi mühəndislik həlli. Standart məhsul satmırıq — layihənizə uyğun dizayn edib istehsal edirik."
+                },
+                {
+                    "icon": "🏭",
+                    "title": "Öz İstehsalat Müəssisəmiz",
+                    "desc": "Antalyadakı müasir istehsalat müəssisəmizdə bütün aparatlar və idarəetmə panoları öz komandamız tərəfindən hazırlanır."
+                },
+                {
+                    "icon": "💻",
+                    "title": "Proqram Təminatı İnkişafı",
+                    "desc": "AgriNexus daxil olmaqla bütün avtomatlaşdırma proqramları öz daxilimizdə hazırlanır və müştəri tələbinə uyğunlaşdırılır."
+                },
+                {
+                    "icon": "🔧",
+                    "title": "Sahə Dəstəyi və Texniki Xidmət",
+                    "desc": "7/24 texniki dəstək xətti, uzaqdan anlıq müdaxilə, dövri texniki xidmət müqavilələri və ehtiyat hissə zəmanəti."
+                }
+            ]
         }
     },
     "contact": {
@@ -3063,6 +4469,48 @@ const SITE = {
             "formMsg": "رسالتك",
             "formBtn": "إرسال رسالة",
             "formSuccess": "✅ تم إرسال رسالتك. سنتواصل معك قريباً."
+        },
+        "fa": {
+            "eyebrow": "تماس با ما",
+            "h2": "درباره پروژه شما<br><span class=\"text-accent\">گفتگو کنیم</span>",
+            "desc": "برای دریافت مشاوره یا پیش‌فاکتور پروژه اتوماسیون گلخانه خود فرم زیر را پر کنید تا مهندسان ما در کوتاه‌ترین زمان با شما تماس بگیرند.",
+            "officeTitle": "دفتر مرکزی و کارخانه",
+            "officeDesc": "از کارخانه مرکزی ما در آنتالیا به ایران، ترکیه و کل منطقه خدمات ارائه می‌دهیم.",
+            "address": "Akdeniz Sanayi Sitesi 5040 Sokak No:54<br>Kepez / Antalya, ترکیه",
+            "formName": "نام و نام خانوادگی",
+            "formEmail": "نشانی ایمیل",
+            "formArea": "حوزه مورد نظر",
+            "formSelect": "انتخاب کنید...",
+            "formOpt1": "دستگاه‌های آبیاری و کوددهی",
+            "formOptGrovia": "سلول اتوماسیون GROVIA (ARM + ESP32)",
+            "formOpt2": "سیستم‌های کنترل اقلیم",
+            "formOpt3": "نرم‌افزار اسکادای AgriNexus",
+            "formOpt4": "پروژه گلخانه کلیدتحویل",
+            "formOpt5": "سایر موارد",
+            "formMsg": "پیام شما",
+            "formBtn": "ارسال پیام",
+            "formSuccess": "✅ پیام شما با موفقیت ارسال شد. به‌زودی با شما تماس می‌گیریم."
+        },
+        "az": {
+            "eyebrow": "Əlaqə",
+            "h2": "Layihənizi<br><span class=\"text-accent\">Müzakirə Edək</span>",
+            "desc": "İstixana avtomatlaşdırma layihəniz haqqında danışmaq və ya məhsullarımız barədə məlumat almaq üçün formu doldurun. Ən qısa zamanda sizə dönüş edəcəyik.",
+            "officeTitle": "Baş Ofis və İstehsalat",
+            "officeDesc": "Antalya mərkəzli istehsalat müəssisəmizdən Azərbaycana, Türkiyəyə və dünyaya xidmət veririk.",
+            "address": "Akdeniz Sanayi Sitesi 5040 Sokak No:54<br>Kepez / Antalya, Türkiyə",
+            "formName": "Adınız Soyadınız",
+            "formEmail": "E-poçt Ünvanınız",
+            "formArea": "Maraqlı Olduğunuz Sahə",
+            "formSelect": "Seçin...",
+            "formOpt1": "Suvarma və Gübrələmə Aparatları",
+            "formOptGrovia": "GROVIA Avtomatlaşdırma Hüceyrəsi (ARM + ESP32)",
+            "formOpt2": "İqlim Kontrol Sistemləri",
+            "formOpt3": "AgriNexus SCADA Proqramı",
+            "formOpt4": "Açar Təslim İstixana Layihəsi",
+            "formOpt5": "Digər",
+            "formMsg": "Mesajınız",
+            "formBtn": "Mesaj Göndər",
+            "formSuccess": "✅ Mesajınız çatdırıldı. Ən qısa zamanda sizinlə əlaqə saxlayacağıq."
         }
     },
     "footer": {
@@ -3093,6 +4541,20 @@ const SITE = {
             "solutionsTitle": "أدلة الحلول",
             "home": "الرئيسية",
             "copyright": "© 2026 OK Otomasyon. جميع الحقوق محفوظة."
+        },
+        "fa": {
+            "desc": "شرکت مهندسی ترکیه‌ای با ظرفیت اختصاصی تحقیق‌وتوسعه و ساخت از سال ۲۰۰۰؛ مجری راه‌حل‌های کلیدتحویل در اتوماسیون کشاورزی و صنعتی.",
+            "quickLinks": "دسترسی سریع",
+            "solutionsTitle": "راهنمای راهکارها",
+            "home": "صفحه اصلی",
+            "copyright": "© 2026 OK Otomasyon. تمامی حقوق محفوظ است."
+        },
+        "az": {
+            "desc": "2000-ci ildən etibarən sənaye və kənd təsərrüfatı avtomatlaşdırılması sahəsində açar təslim həllər istehsal edən, öz Ar-Ge və istehsal gücünə malik Türk mühəndislik şirkəti.",
+            "quickLinks": "Sürətli Keçidlər",
+            "solutionsTitle": "Həll Bələdçiləri",
+            "home": "Ana Səhifə",
+            "copyright": "© 2026 OK Otomasyon. Bütün Hüquqlar Qorunur."
         }
     },
     "visitorBar": {
@@ -3119,6 +4581,18 @@ const SITE = {
             "daily": "اليوم",
             "weekly": "هذا الأسبوع",
             "total": "إجمالي الزيارات"
+        },
+        "fa": {
+            "online": "آنلاین",
+            "daily": "امروز",
+            "weekly": "این هفته",
+            "total": "کل بازدیدها"
+        },
+        "az": {
+            "online": "Onlayn",
+            "daily": "Bu gün",
+            "weekly": "Bu həftə",
+            "total": "Ümumi Ziyarət"
         }
     },
     "people": [

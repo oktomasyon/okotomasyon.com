@@ -76,25 +76,196 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261217e">
+    <link rel="stylesheet" href="styles.css?v=20261217f">
+    <link rel="preload" href="siteData.js?v=20261217f" as="script">
+    <link rel="preload" href="script.js?v=20261217f" as="script">
+    <script>window.OK_INITIAL_LANG = 'fa';</script>
 </head>
+
 <body>
-    <nav id="mainNav" class="scrolled">
+
+    <!-- NAV -->
+    <nav id="mainNav">
         <div class="nav-inner">
-            <a href="/" class="nav-logo" title="OK Otomasyon"><img src="ok-icon.png" alt="OK Otomasyon" class="nav-logo-img" width="40" height="40"><span class="logo-k">K</span><span class="logo-divider"></span><span class="logo-accent">OTOMASYON</span></a>
-            <ul class="nav-links">
-                <li><a href="#machines">دستگاه‌های آبیاری</a></li>
-                <li><a href="#options">آپشن‌ها</a></li>
-                <li><a href="#grovia">GROVIA</a></li>
-                <li><a href="#climate">کنترل اقلیم</a></li>
-                <li><a href="#agrinexus">AgriNexus</a></li>
-                <li><a href="/#iletisim">تماس با ما</a></li>
-            </ul>
-            <a href="/#iletisim" class="nav-cta">درخواست پیش‌فاکتور</a>
+            <a href="#" class="nav-logo" title="OK Otomasyon - Sera Sulama ve Gübreleme Makineleri">
+                <img src="ok-icon.png" alt="OK Otomasyon - Sera Sulama ve Gübreleme Makineleri" class="nav-logo-img" width="40" height="40" loading="eager"><span class="logo-k">K</span>
+                <span class="logo-divider"></span>
+                <span class="logo-accent">OTOMASYON</span>
+            </a>
+            <ul class="nav-links" id="navLinks"></ul>
+            <div class="lang-selector">
+                <button class="lang-btn" id="langBtn">🇹🇷 TR</button>
+                <div class="lang-dropdown" id="langDropdown">
+                    <button type="button" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+                    <button type="button" onclick="setLang('en')">🇬🇧 English</button>
+                    <button type="button" onclick="setLang('ru')">🇷🇺 Русский</button>
+                    <button type="button" onclick="setLang('ar')">🇸🇦 العربية</button>
+                    <button type="button" onclick="setLang('fa')">🇮🇷 فارسی</button>
+                    <button type="button" onclick="setLang('az')">🇦🇿 Azərbaycanca</button>
+                </div>
+            </div>
+            <a href="#iletisim" class="nav-cta" id="navCta">Teklif Al</a>
+            <button class="cart-icon" id="cartIcon" onclick="toggleCart()">
+                🛒 <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="hamburger" aria-label="Menü">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </nav>
 
-    <header class="seo-hero">
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu"></div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-content reveal-up" id="heroContent"></div>
+            <div class="hero-visual reveal-up delay-1">
+                <img src="smart-greenhouse.png" alt="Akıllı Sera Otomasyon Sistemi - Sulama ve Gübreleme Makinesi" class="hero-img" width="600" height="400">
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stats-inner" id="statsInner"></div>
+    </section>
+
+    <!-- HAKKIMIZDA -->
+    <section id="hakkimizda" class="section">
+        <div class="about-grid">
+            <div class="about-content reveal-up" id="aboutContent"></div>
+            <div class="about-visual reveal-up delay-1">
+                <img src="smart-greenhouse.png" alt="OK Otomasyon - 25 Yıllık Sera Otomasyon Deneyimi" width="600" height="400" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- NEDEN OK OTOMASYON (DEĞER & İKNA) -->
+    <section id="neden-ok" class="section section-value">
+        <div class="section-header reveal-up" id="valueHeader"></div>
+        <div class="value-compare-grid" id="valueGrid"></div>
+    </section>
+
+    <!-- ÜRÜNLER -->
+    <section id="urunler" class="section section-gray">
+        <div class="section-header reveal-up" id="productsHeader"></div>
+        <div class="products-grid" id="productsGrid"></div>
+        <div class="shared-options-box reveal-up" id="sharedOptionsBox"></div>
+    </section>
+
+    <!-- GROVIA OTOMASYON HÜCRESİ -->
+    <section id="grovia" class="section section-grovia">
+        <div class="grovia-container" id="groviaContent"></div>
+    </section>
+
+    <!-- AGRINEXUS -->
+    <section id="agrinexus" class="section section-agrinexus">
+        <div class="agrinexus-grid">
+            <div class="agrinexus-content reveal-up" id="agrinexusContent"></div>
+            <div class="agrinexus-visual reveal-up delay-1">
+                <img src="agrinexus-dashboard.png" alt="AgriNexus SCADA Sera İzleme ve Kontrol Yazılımı Dashboard" width="800" height="500" loading="lazy">
+                <div class="anx-data-overlay">
+                    <div class="anx-data-point" style="top:15%;left:10%"><span class="anx-pulse"></span><span
+                            class="anx-value">24.8°C</span></div>
+                    <div class="anx-data-point" style="top:35%;right:15%"><span class="anx-pulse"></span><span
+                            class="anx-value">68% Nem</span></div>
+                    <div class="anx-data-point" style="bottom:30%;left:25%"><span class="anx-pulse"></span><span
+                            class="anx-value">845 ppm CO₂</span></div>
+                    <div class="anx-data-point" style="bottom:15%;right:25%"><span class="anx-pulse"></span><span
+                            class="anx-value">EC 2.4 mS/cm</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İKLİMLENDİRME -->
+    <section id="iklimlendirme" class="section section-gray">
+        <div class="section-header reveal-up" id="climateHeader"></div>
+        <div class="climate-products-grid" id="climateGrid"></div>
+    </section>
+
+    <!-- SENSÖR & ÖLÇÜM -->
+    <section id="sensorler" class="section">
+        <div class="section-header reveal-up" id="sensorsHeader"></div>
+        <div class="sensors-filter" id="sensorsFilter"></div>
+        <div class="sensors-grid" id="sensorsGrid"></div>
+    </section>
+
+    <!-- MÜHENDİSLİK -->
+    <section class="section">
+        <div class="section-header reveal-up" id="engineeringHeader"></div>
+        <div class="about-features" id="engineeringGrid" style="max-width:900px;margin:0 auto"></div>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section id="iletisim" class="section section-gray">
+        <div class="section-header reveal-up" id="contactHeader"></div>
+        <div class="contact-grid" id="contactGrid"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footerSection"></footer>
+
+    <!-- SEPET MODAL -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3>🛒 Sepetiniz</h3>
+            <button class="cart-close" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Sepetiniz boş</p>
+        </div>
+        <div class="cart-checkout" id="cartCheckout" style="display:none">
+            <form id="cartForm" name="siparis" method="POST" data-netlify="true">
+                <input type="hidden" name="form-name" value="siparis">
+                <input type="hidden" name="urunler" id="cartProductsInput">
+                <div class="form-group">
+                    <label>Adınız Soyadınız *</label>
+                    <input type="text" name="isim" required>
+                </div>
+                <div class="form-group">
+                    <label>E-Posta *</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Telefon *</label>
+                    <input type="tel" name="telefon" required>
+                </div>
+                <div class="form-group">
+                    <label>Not (isteğe bağlı)</label>
+                    <textarea name="not"></textarea>
+                </div>
+                <div class="form-group captcha-group">
+                    <label id="captchaLabel"></label>
+                    <input type="number" id="captchaAnswer" required>
+                </div>
+                <button type="submit" class="form-submit cart-submit">📩 Sipariş Gönder</button>
+                <div class="form-success" id="cartSuccess">✅ Siparişiniz iletildi!</div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ÜRÜN TEKNİK DETAY MODALI -->
+    <div class="product-modal-overlay" id="productModalOverlay" onclick="closeProductModal()">
+        <div class="product-modal" id="productModal" onclick="event.stopPropagation()"></div>
+    </div>
+
+    <script src="siteData.js?v=20261217f"></script>
+    <script src="script.js?v=20261217f"></script>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+    <script src="tracker.js?v=20261217f"></script>
+
+        <!-- SEO Noscript Fallback (FA) -->
+    <noscript>
+<header class="seo-hero">
         <div class="seo-hero-inner">
             <div class="seo-breadcrumb"><a href="/">صفحه اصلی</a> › <strong>فارسی (ایران)</strong></div>
             <h1>اتوماسیون گلخانه در تراز جهانی. <span class="text-accent">با قیمت مستقیم کارخانه.</span></h1>
@@ -173,12 +344,6 @@
             </div>
         </div>
     </article>
-
-    <footer></footer>
-    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261217e"></script>
-    <script src="tracker.js?v=20261217e"></script>
+    </noscript>
 </body>
 </html>

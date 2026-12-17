@@ -59,29 +59,95 @@ function updateAllPrices() {
     renderPage(currentLang);
 }
 
-// URL parametresinden dil algılama (SEO hreflang uyumu)
-const urlLang = new URLSearchParams(window.location.search).get('lang');
-let currentLang = urlLang && ['tr', 'en', 'ru', 'ar'].includes(urlLang) ? urlLang : (localStorage.getItem('okLang') || 'tr');
-const langLabels = { tr: '🇹🇷 TR', en: '🇬🇧 EN', ru: '🇷🇺 RU', ar: '🇸🇦 AR' };
+// 6 Dilli Sistem Algılama (Tüm Dillerde Birebir Aynı Tasarım — Sadece Metin Değişir)
+const SUPPORTED_LANGS = ['tr', 'en', 'ru', 'ar', 'fa', 'az'];
+const langLabels = { tr: '🇹🇷 TR', en: '🇬🇧 EN', ru: '🇷🇺 RU', ar: '🇸🇦 AR', fa: '🇮🇷 FA', az: '🇦🇿 AZ' };
+const PAGE_TITLES = {
+    tr: 'OK Otomasyon | Sera Sulama, İklimlendirme ve GROVIA Otomasyon',
+    en: 'OK Automation | Greenhouse Irrigation, Climate & GROVIA Automation',
+    ru: 'OK Otomasyon | Системы полива, климат-контроль и автоматизация теплиц GROVIA',
+    ar: 'OK Otomasyon | أنظمة ري الدفيئات والتحكم بالمناخ وخلية GROVIA',
+    fa: 'OK Otomasyon | سیستم‌های آبیاری، کنترل اقلیم گلخانه و سلول GROVIA',
+    az: 'OK Otomasyon | İstixana Suvarma, İqlim Nəzarəti və GROVIA Avtomatika'
+};
+const CART_I18N = {
+    tr: { title: '🛒 Sepetiniz', empty: 'Sepetiniz boş', name: 'Adınız Soyadınız *', mail: 'E-Posta *', phone: 'Telefon *', note: 'Not (isteğe bağlı)', submit: '📩 Sipariş Gönder', success: '✅ Siparişiniz iletildi!', robot: '🤖 Robot kontrolü', robotErr: 'Robot kontrolü yanlış!', exVat: 'KDV Dahil' },
+    en: { title: '🛒 Your Cart', empty: 'Your cart is empty', name: 'Full Name *', mail: 'Email *', phone: 'Phone *', note: 'Note (optional)', submit: '📩 Send Order', success: '✅ Your order has been sent!', robot: '🤖 Verification', robotErr: 'Verification answer is incorrect!', exVat: 'Incl. VAT' },
+    ru: { title: '🛒 Корзина', empty: 'Корзина пуста', name: 'Имя и фамилия *', mail: 'E-mail *', phone: 'Телефон *', note: 'Примечание (по желанию)', submit: '📩 Отправить заказ', success: '✅ Заказ отправлен!', robot: '🤖 Проверка', robotErr: 'Неверный ответ проверки!', exVat: 'Вкл. НДС' },
+    ar: { title: '🛒 سلة الطلبات', empty: 'السلة فارغة', name: 'الاسم الكامل *', mail: 'البريد الإلكتروني *', phone: 'الهاتف *', note: 'ملاحظة (اختياري)', submit: '📩 إرسال الطلب', success: '✅ تم إرسال طلبك بنجاح!', robot: '🤖 تحقق', robotErr: 'إجابة التحقق غير صحيحة!', exVat: 'شامل الضريبة' },
+    fa: { title: '🛒 سبد سفارش', empty: 'سبد شما خالی است', name: 'نام و نام خانوادگی *', mail: 'ایمیل *', phone: 'تلفن *', note: 'یادداشت (اختیاری)', submit: '📩 ارسال سفارش', success: '✅ سفارش شما ارسال شد!', robot: '🤖 تأیید امنیتی', robotErr: 'پاسخ تأیید نادرست است!', exVat: 'با مالیات' },
+    az: { title: '🛒 Səbətiniz', empty: 'Səbətiniz boşdur', name: 'Adınız Soyadınız *', mail: 'E-poçt *', phone: 'Telefon *', note: 'Qeyd (istəyə bağlı)', submit: '📩 Sifarişi Göndər', success: '✅ Sifarişiniz göndərildi!', robot: '🤖 Yoxlama', robotErr: 'Yoxlama cavabı yanlışdır!', exVat: 'ƏDV Daxil' }
+};
+
+function detectInitialLang() {
+    if (typeof window.OK_INITIAL_LANG === 'string' && SUPPORTED_LANGS.includes(window.OK_INITIAL_LANG)) {
+        return window.OK_INITIAL_LANG;
+    }
+    const cleanPath = location.pathname.toLowerCase().replace(/\.html$/, '').replace(/\/+$/, '') || '/';
+    const pathMatch = cleanPath.match(/^\/(en|ru|ar|fa|az)$/);
+    if (pathMatch && SUPPORTED_LANGS.includes(pathMatch[1])) {
+        return pathMatch[1];
+    }
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    if (urlLang && SUPPORTED_LANGS.includes(urlLang)) {
+        return urlLang;
+    }
+    const stored = localStorage.getItem('okLang');
+    return stored && SUPPORTED_LANGS.includes(stored) ? stored : 'tr';
+}
+
+let currentLang = detectInitialLang();
 
 // ─── DİL SİSTEMİ ───
 function setLang(lang) {
+    if (!SUPPORTED_LANGS.includes(lang)) lang = 'tr';
     currentLang = lang;
     localStorage.setItem('okLang', lang);
     document.documentElement.lang = lang;
-    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.dir = (lang === 'ar' || lang === 'fa') ? 'rtl' : 'ltr';
+    document.title = PAGE_TITLES[lang] || PAGE_TITLES.tr;
     const langBtn = document.getElementById('langBtn');
     if (langBtn) langBtn.textContent = langLabels[lang];
     const langDropdown = document.getElementById('langDropdown');
     if (langDropdown) langDropdown.classList.remove('active');
+    if (location.protocol !== 'file:' && window.history && window.history.replaceState) {
+        const cleanPath = location.pathname.toLowerCase().replace(/\.html$/, '').replace(/\/+$/, '') || '/';
+        if (cleanPath === '/' || cleanPath === '/index' || /^\/(en|ru|ar|fa|az)$/.test(cleanPath)) {
+            const nextUrl = lang === 'tr' ? '/' : '/' + lang;
+            window.history.replaceState(null, '', nextUrl + location.hash);
+        }
+    }
     renderPage(lang);
+    renderCartUI();
+}
+
+function renderCartLabels(L) {
+    const ci = CART_I18N[L] || CART_I18N.tr;
+    const panel = document.getElementById('cartPanel');
+    if (!panel) return;
+    const h3 = panel.querySelector('.cart-header h3');
+    if (h3) h3.textContent = ci.title;
+    const setLbl = (name, txt) => {
+        const inp = panel.querySelector(`[name="${name}"]`);
+        const lbl = inp && inp.closest('.form-group') && inp.closest('.form-group').querySelector('label');
+        if (lbl) lbl.textContent = txt;
+    };
+    setLbl('isim', ci.name);
+    setLbl('email', ci.mail);
+    setLbl('telefon', ci.phone);
+    setLbl('not', ci.note);
+    const sub = panel.querySelector('.cart-submit');
+    if (sub) sub.textContent = ci.submit;
+    const suc = document.getElementById('cartSuccess');
+    if (suc) suc.textContent = ci.success;
 }
 
 // ─── ANA RENDER FONKSİYONU ───
 function renderPage(lang) {
-    const L = lang || currentLang;
+    const L = SUPPORTED_LANGS.includes(lang) ? lang : currentLang;
     document.documentElement.lang = L;
-    document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.dir = (L === 'ar' || L === 'fa') ? 'rtl' : 'ltr';
+    document.title = PAGE_TITLES[L] || PAGE_TITLES.tr;
     const langBtn = document.getElementById('langBtn');
     if (langBtn) langBtn.textContent = langLabels[L];
     renderNav(L);
@@ -97,6 +163,7 @@ function renderPage(lang) {
     renderEngineering(L);
     renderContact(L);
     renderFooter(L);
+    renderCartLabels(L);
     initScrollAnimations();
 }
 
@@ -107,9 +174,11 @@ function renderNav(L) {
         tr: { grovia: 'GROVIA Hücresi Rehberi', sulama: 'Sulama Makineleri Rehberi', iklim: 'İklimlendirme Rehberi', ecph: 'EC / pH Ölçüm Rehberi', bitki: 'Bitki Gelişim & Hidroponik', otomasyon: 'Genel Sera Otomasyonu' },
         en: { grovia: 'GROVIA Cell Guide', sulama: 'Irrigation Machines Guide', iklim: 'Climate Control Guide', ecph: 'EC / pH Measurement Guide', bitki: 'Plant Growth & Hydroponics', otomasyon: 'Greenhouse Automation' },
         ru: { grovia: 'Гид по GROVIA', sulama: 'Системы полива (Гид)', iklim: 'Климат-контроль (Гид)', ecph: 'Измерение EC / pH', bitki: 'Гидропоника и рост', otomasyon: 'Автоматизация теплиц' },
-        ar: { grovia: 'دليل خلية GROVIA', sulama: 'دليل آلات الري', iklim: 'دليل التحكم بالمناخ', ecph: 'دليل قياس EC / pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' }
-    }[L];
-    const intlLinks = `<hr class="nav-dd-sep"><a href="/en">🇬🇧 English (Global)</a><a href="/ru">🇷🇺 Русский (RU/KZ/UZ)</a><a href="/ar">🇸🇦 العربية (MEA)</a><a href="/fa">🇮🇷 فارسی (İran)</a><a href="/az">🇦🇿 Azərbaycanca (AZ)</a>`;
+        ar: { grovia: 'دليل خلية GROVIA', sulama: 'دليل آلات الري', iklim: 'دليل التحكم بالمناخ', ecph: 'دليل قياس EC / pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' },
+        fa: { grovia: 'راهنمای سلول GROVIA', sulama: 'راهنمای دستگاه‌های آبیاری', iklim: 'راهنمای کنترل اقلیم', ecph: 'راهنمای سنجش EC / pH', bitki: 'رشد گیاه و هیدروپونیک', otomasyon: 'اتوماسیون گلخانه' },
+        az: { grovia: 'GROVIA Hüceyrəsi Bələdçisi', sulama: 'Suvarma Aparatları Bələdçisi', iklim: 'İqlim Nəzarəti Bələdçisi', ecph: 'EC / pH Ölçüm Bələdçisi', bitki: 'Bitki İnkişafı və Hidroponika', otomasyon: 'İstixana Avtomatikası' }
+    }[L] || { grovia: 'GROVIA', sulama: 'Sulama', iklim: 'İklimlendirme', ecph: 'EC/pH', bitki: 'Bitki Gelişim', otomasyon: 'Otomasyon' };
+    const intlLinks = `<hr class="nav-dd-sep"><a href="/" onclick="event.preventDefault(); setLang('tr'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇹🇷 Türkçe</a><a href="/en" onclick="event.preventDefault(); setLang('en'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇬🇧 English</a><a href="/ru" onclick="event.preventDefault(); setLang('ru'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇷🇺 Русский</a><a href="/ar" onclick="event.preventDefault(); setLang('ar'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇸🇦 العربية</a><a href="/fa" onclick="event.preventDefault(); setLang('fa'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇮🇷 فارسی</a><a href="/az" onclick="event.preventDefault(); setLang('az'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇦🇿 Azərbaycanca</a>`;
     document.getElementById('navLinks').innerHTML = `
         <li><a href="#hakkimizda">${n.about}</a></li>
         <li class="nav-dropdown-parent">
@@ -214,7 +283,9 @@ function renderProducts(L) {
         tr: 'Tüm Sulama Modelleri & Opsiyon Karşılaştırma Sayfası →',
         en: 'Full Irrigation Models & Options Page →',
         ru: 'Все модели полива и опции подробно →',
-        ar: '← صفحة مقارنة كافة آلات الري والخيارات'
+        ar: '← صفحة مقارنة كافة آلات الري والخيارات',
+        fa: 'صفحه مقایسه کامل مدل‌های آبیاری و آپشن‌ها ←',
+        az: 'Bütün Suvarma Modelləri və Opsionların Müqayisəsi →'
     }[L];
     document.getElementById('productsHeader').innerHTML = `
         <p class="section-eyebrow">${ps.eyebrow}</p>
@@ -490,7 +561,9 @@ function renderClimate(L) {
         tr: 'Sera İklimlendirme & VPD/DLI Detay Sayfası →',
         en: 'Greenhouse Climate & VPD/DLI Guide →',
         ru: 'Подробнее о климат-контроле и VPD/DLI →',
-        ar: '← دليل التحكم بالمناخ وVPD/DLI'
+        ar: '← دليل التحكم بالمناخ وVPD/DLI',
+        fa: 'راهنمای کامل کنترل اقلیم گلخانه و VPD/DLI ←',
+        az: 'İstixana İqlim Nəzarəti və VPD/DLI Səhifəsi →'
     }[L];
     document.getElementById('climateHeader').innerHTML = `
         <p class="section-eyebrow">${cs.eyebrow}</p>
@@ -534,8 +607,11 @@ function renderSensors(L) {
         tr: 'EC / pH Ölçüm & PID Auto-Tune Rehberi →',
         en: 'EC / pH Measurement & PID Guide →',
         ru: 'Подробнее об измерении EC / pH →',
-        ar: '← دليل قياس EC و pH'
+        ar: '← دليل قياس EC و pH',
+        fa: 'راهنمای سنجش EC / pH و دوزینگ PID Auto-Tune ←',
+        az: 'EC / pH Ölçüm və PID Auto-Tune Bələdçisi →'
     }[L];
+    const exVatLbl = (CART_I18N[L] && CART_I18N[L].exVat) || 'KDV Dahil';
     document.getElementById('sensorsHeader').innerHTML = `
         <p class="section-eyebrow">${ss.eyebrow}</p>
         <h2>${ss.h2.replace('\n', '<br>')}</h2>
@@ -544,12 +620,12 @@ function renderSensors(L) {
 
     // Kategori filtreleri
     const categories = [
-        { key: 'all', tr: 'Tümü', en: 'All', ru: 'Все', ar: 'الكل' },
-        { key: 'machine', tr: 'Makine', en: 'Machine', ru: 'Машина', ar: 'آلة' },
-        { key: 'transmitter', tr: 'Transmitter', en: 'Transmitter', ru: 'Трансмиттер', ar: 'محول' },
-        { key: 'metre', tr: 'Ölçüm Cihazı', en: 'Meter', ru: 'Измеритель', ar: 'جهاز قياس' },
-        { key: 'probe', tr: 'Prob & Sensör', en: 'Probe & Sensor', ru: 'Датчик', ar: 'مسبار' },
-        { key: 'valve', tr: 'Vana', en: 'Valve', ru: 'Клапан', ar: 'صمام' },
+        { key: 'all', tr: 'Tümü', en: 'All', ru: 'Все', ar: 'الكل', fa: 'همه', az: 'Hamısı' },
+        { key: 'machine', tr: 'Makine', en: 'Machine', ru: 'Машина', ar: 'آلة', fa: 'دستگاه', az: 'Aparat' },
+        { key: 'transmitter', tr: 'Transmitter', en: 'Transmitter', ru: 'Трансмиттер', ar: 'محول', fa: 'ترانسمیتر', az: 'Transmitter' },
+        { key: 'metre', tr: 'Ölçüm Cihazı', en: 'Meter', ru: 'Измеритель', ar: 'جهاز قياس', fa: 'سنجنده', az: 'Ölçü Cihazı' },
+        { key: 'probe', tr: 'Prob & Sensör', en: 'Probe & Sensor', ru: 'Датчик', ar: 'مسبار', fa: 'پراب و سنسور', az: 'Prob və Sensor' },
+        { key: 'valve', tr: 'Vana', en: 'Valve', ru: 'Клапан', ar: 'صمام', fa: 'شیربرقی', az: 'Klapan' },
     ];
 
     document.getElementById('sensorsFilter').innerHTML = categories.map(c =>
@@ -578,7 +654,7 @@ function renderSensors(L) {
                 <ul class="sensor-specs">
                     ${specs.map(sp => `<li>✓ ${sp}</li>`).join('')}
                 </ul>
-                ${s.price ? `<p class="sensor-price">${s.price} <span style="font-size:0.7em;font-weight:400;opacity:0.7">KDV Dahil</span></p>` : ''}
+                ${s.price ? `<p class="sensor-price">${s.price} <span style="font-size:0.7em;font-weight:400;opacity:0.7">${exVatLbl}</span></p>` : ''}
             </div>
             <div class="sensor-card-footer">
                 <a href="https://wa.me/905066800525?text=${encodeURIComponent(name + ' hakkında bilgi almak istiyorum')}" class="sensor-inquiry-btn" target="_blank">${ss.inquiryBtn}</a>
@@ -626,7 +702,7 @@ function renderContact(L) {
             </div>
             <div class="contact-detail">
                 <div class="contact-icon">📍</div>
-                <div><strong>${L === 'tr' ? 'Adres' : 'Address'}</strong><p>${c.address}</p></div>
+                <div><strong>${({ tr: 'Adres', en: 'Address', ru: 'Адрес', ar: 'العنوان', fa: 'نشانی', az: 'Ünvan' })[L] || 'Address'}</strong><p>${c.address}</p></div>
             </div>
             ${ppl.map(p => `<div class="contact-detail">
                 <div class="contact-icon">👤</div>
@@ -666,7 +742,9 @@ function renderFooter(L) {
         tr: { grovia: 'GROVIA Otomasyon Hücresi', sulama: 'Sera Sulama Makinesi', iklim: 'Sera İklimlendirme', ecph: 'EC / pH Ölçüm Sistemleri', bitki: 'Bitki Gelişim & Hidroponik', otomasyon: 'Sera Otomasyon Sistemleri' },
         en: { grovia: 'GROVIA Automation Cell', sulama: 'Irrigation Machines', iklim: 'Greenhouse Climate', ecph: 'EC / pH Measurement', bitki: 'Plant Growth & Hydroponics', otomasyon: 'Greenhouse Automation' },
         ru: { grovia: 'Ячейка GROVIA', sulama: 'Системы полива', iklim: 'Климат-контроль', ecph: 'Измерение EC / pH', bitki: 'Гидропоника и рост', otomasyon: 'Автоматизация теплиц' },
-        ar: { grovia: 'خلية GROVIA', sulama: 'آلات الري والتسميد', iklim: 'مناخ الدفيئة', ecph: 'قياس EC و pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' }
+        ar: { grovia: 'خلية GROVIA', sulama: 'آلات الري والتسميد', iklim: 'مناخ الدفيئة', ecph: 'قياس EC و pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' },
+        fa: { grovia: 'سلول اتوماسیون GROVIA', sulama: 'دستگاه آبیاری گلخانه', iklim: 'کنترل اقلیم گلخانه', ecph: 'سیستم‌های سنجش EC / pH', bitki: 'رشد گیاه و هیدروپونیک', otomasyon: 'سیستم‌های اتوماسیون گلخانه' },
+        az: { grovia: 'GROVIA Avtomatika Hüceyrəsi', sulama: 'İstixana Suvarma Aparatı', iklim: 'İstixana İqlim Nəzarəti', ecph: 'EC / pH Ölçüm Sistemləri', bitki: 'Bitki İnkişafı və Hidroponika', otomasyon: 'İstixana Avtomatika Sistemləri' }
     }[L];
     document.getElementById('footerSection').innerHTML = `
         <div class="footer-inner footer-inner-5">
@@ -707,12 +785,12 @@ function renderFooter(L) {
             </div>
         </div>
         <div class="intl-lang-bar">
-            <a href="/">🇹🇷 Türkçe</a>
-            <a href="/en">🇬🇧 English</a>
-            <a href="/ru">🇷🇺 Русский</a>
-            <a href="/ar">🇸🇦 العربية</a>
-            <a href="/fa">🇮🇷 فارسی</a>
-            <a href="/az">🇦🇿 Azərbaycanca</a>
+            <a href="/" onclick="event.preventDefault(); setLang('tr');">🇹🇷 Türkçe</a>
+            <a href="/en" onclick="event.preventDefault(); setLang('en');">🇬🇧 English</a>
+            <a href="/ru" onclick="event.preventDefault(); setLang('ru');">🇷🇺 Русский</a>
+            <a href="/ar" onclick="event.preventDefault(); setLang('ar');">🇸🇦 العربية</a>
+            <a href="/fa" onclick="event.preventDefault(); setLang('fa');">🇮🇷 فارسی</a>
+            <a href="/az" onclick="event.preventDefault(); setLang('az');">🇦🇿 Azərbaycanca</a>
         </div>
         <div class="visitor-bar">
             <span class="visitor-live"><span class="pulse-dot"></span> <span id="liveCount">1</span> ${vb.online || 'Çevrimiçi'}</span>
@@ -724,6 +802,7 @@ function renderFooter(L) {
             <span class="visitor-total">👁 <span id="totalVisits">0</span> ${vb.total || 'Toplam Ziyaret'}</span>
         </div>
         <div class="footer-bottom">${f.copyright}</div>`;
+    if (typeof window.refreshVisitorBadge === 'function') window.refreshVisitorBadge();
 }
 
 // ─── ÜRÜN LİSTELERİ (localStorage öncelikli — admin değişikliklerini yansıtır) ───
@@ -874,12 +953,13 @@ function toggleCart(forceOpen) {
 }
 
 function renderCartUI() {
+    const ci = CART_I18N[currentLang] || CART_I18N.tr;
     const container = document.getElementById('cartItems');
     const checkout = document.getElementById('cartCheckout');
     document.getElementById('cartCount').textContent = cart.length;
 
     if (cart.length === 0) {
-        container.innerHTML = '<p class="cart-empty">Sepetiniz boş</p>';
+        container.innerHTML = `<p class="cart-empty">${ci.empty}</p>`;
         checkout.style.display = 'none';
         return;
     }
@@ -894,7 +974,7 @@ function renderCartUI() {
 
     captchaA = Math.floor(Math.random() * 10) + 1;
     captchaB = Math.floor(Math.random() * 10) + 1;
-    document.getElementById('captchaLabel').textContent = `🤖 Robot kontrolü: ${captchaA} + ${captchaB} = ?`;
+    document.getElementById('captchaLabel').textContent = `${ci.robot}: ${captchaA} + ${captchaB} = ?`;
     document.getElementById('cartProductsInput').value = cart.map(i => i.name + ' (' + i.price + ')').join(', ');
 }
 
@@ -905,7 +985,8 @@ document.addEventListener('DOMContentLoaded', () => {
         cartForm.addEventListener('submit', function (e) {
             e.preventDefault();
             if (parseInt(document.getElementById('captchaAnswer').value) !== captchaA + captchaB) {
-                alert('Robot kontrolü yanlış!'); return;
+                const ci = CART_I18N[currentLang] || CART_I18N.tr;
+                alert(ci.robotErr); return;
             }
             const fd = new FormData(cartForm);
             const orderData = {

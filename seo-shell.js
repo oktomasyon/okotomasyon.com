@@ -143,11 +143,11 @@
                 <button type="button" class="lang-btn" id="seoLangBtn">${LANG_LABELS[LANG] || '🇹🇷 TR'}</button>
                 <div class="lang-dropdown" id="seoLangDropdown">
                     <a href="/" onclick="localStorage.setItem('okLang','tr')">🇹🇷 Türkçe</a>
-                    <a href="/en">🇬🇧 English</a>
-                    <a href="/ru">🇷🇺 Русский</a>
-                    <a href="/ar">🇸🇦 العربية</a>
-                    <a href="/fa">🇮🇷 فارسی</a>
-                    <a href="/az">🇦🇿 Azərbaycanca</a>
+                    <a href="/en" onclick="localStorage.setItem('okLang','en')">🇬🇧 English</a>
+                    <a href="/ru" onclick="localStorage.setItem('okLang','ru')">🇷🇺 Русский</a>
+                    <a href="/ar" onclick="localStorage.setItem('okLang','ar')">🇸🇦 العربية</a>
+                    <a href="/fa" onclick="localStorage.setItem('okLang','fa')">🇮🇷 فارسی</a>
+                    <a href="/az" onclick="localStorage.setItem('okLang','az')">🇦🇿 Azərbaycanca</a>
                 </div>`;
             if (cta) inner.insertBefore(langBox, cta);
             else inner.appendChild(langBox);
@@ -265,12 +265,12 @@
                 </div>
             </div>
             <div class="intl-lang-bar">
-                <a href="/">🇹🇷 Türkçe</a>
-                <a href="/en">🇬🇧 English</a>
-                <a href="/ru">🇷🇺 Русский</a>
-                <a href="/ar">🇸🇦 العربية</a>
-                <a href="/fa">🇮🇷 فارسی</a>
-                <a href="/az">🇦🇿 Azərbaycanca</a>
+                <a href="/" onclick="localStorage.setItem('okLang','tr')">🇹🇷 Türkçe</a>
+                <a href="/en" onclick="localStorage.setItem('okLang','en')">🇬🇧 English</a>
+                <a href="/ru" onclick="localStorage.setItem('okLang','ru')">🇷🇺 Русский</a>
+                <a href="/ar" onclick="localStorage.setItem('okLang','ar')">🇸🇦 العربية</a>
+                <a href="/fa" onclick="localStorage.setItem('okLang','fa')">🇮🇷 فارسی</a>
+                <a href="/az" onclick="localStorage.setItem('okLang','az')">🇦🇿 Azərbaycanca</a>
             </div>
             <div class="visitor-bar">
                 <span class="visitor-live"><span class="pulse-dot"></span> <span id="liveCount">1</span> ${T.online}</span>

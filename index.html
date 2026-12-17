@@ -175,7 +175,7 @@
           "url": "https://www.okotomasyon.com",
           "name": "OK Otomasyon",
           "publisher": { "@id": "https://www.okotomasyon.com/#organization" },
-          "inLanguage": ["tr", "en", "ru", "ar"]
+          "inLanguage": ["tr", "en", "ru", "ar", "fa", "az"]
         },
         {
           "@type": "Product",
@@ -283,9 +283,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261217e">
-    <link rel="preload" href="siteData.js?v=20261217e" as="script">
-    <link rel="preload" href="script.js?v=20261217e" as="script">
+    <link rel="stylesheet" href="styles.css?v=20261217f">
+    <link rel="preload" href="siteData.js?v=20261217f" as="script">
+    <link rel="preload" href="script.js?v=20261217f" as="script">
 </head>
 
 <body>
@@ -302,12 +302,12 @@
             <div class="lang-selector">
                 <button class="lang-btn" id="langBtn">🇹🇷 TR</button>
                 <div class="lang-dropdown" id="langDropdown">
-                    <button onclick="setLang('tr')">🇹🇷 Türkçe</button>
-                    <button onclick="setLang('en')">🇬🇧 English</button>
-                    <button onclick="setLang('ru')">🇷🇺 Русский</button>
-                    <button onclick="setLang('ar')">🇸🇦 العربية</button>
-                    <a href="/fa">🇮🇷 فارسی (İran)</a>
-                    <a href="/az">🇦🇿 Azərbaycanca</a>
+                    <button type="button" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+                    <button type="button" onclick="setLang('en')">🇬🇧 English</button>
+                    <button type="button" onclick="setLang('ru')">🇷🇺 Русский</button>
+                    <button type="button" onclick="setLang('ar')">🇸🇦 العربية</button>
+                    <button type="button" onclick="setLang('fa')">🇮🇷 فارسی</button>
+                    <button type="button" onclick="setLang('az')">🇦🇿 Azərbaycanca</button>
                 </div>
             </div>
             <a href="#iletisim" class="nav-cta" id="navCta">Teklif Al</a>
@@ -459,15 +459,15 @@
         <div class="product-modal" id="productModal" onclick="event.stopPropagation()"></div>
     </div>
 
-    <script src="siteData.js?v=20261217e"></script>
-    <script src="script.js?v=20261217e"></script>
+    <script src="siteData.js?v=20261217f"></script>
+    <script src="script.js?v=20261217f"></script>
 
     <!-- Firebase SDK -->
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
 
-    <script src="tracker.js?v=20261217e"></script>
+    <script src="tracker.js?v=20261217f"></script>
 
     <!-- SEO — Noscript Fallback (Google crawler için statik içerik) -->
     <noscript>

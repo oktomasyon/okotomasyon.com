@@ -229,8 +229,8 @@
         const totalEl = document.getElementById('totalVisits');
 
         const L = document.documentElement.lang || 'tr';
-        const dTxt = { tr: 'Bugün', en: 'Today', ru: 'Сегодня', ar: 'اليوم' }[L] || 'Bugün';
-        const wTxt = { tr: 'Bu Hafta', en: 'This Week', ru: 'На неделе', ar: 'هذا الأسبوع' }[L] || 'Bu Hafta';
+        const dTxt = { tr: 'Bugün', en: 'Today', ru: 'Сегодня', ar: 'اليوم', fa: 'امروز', az: 'Bu gün' }[L] || 'Bugün';
+        const wTxt = { tr: 'Bu Hafta', en: 'This Week', ru: 'На неделе', ar: 'هذا الأسبوع', fa: 'این هفته', az: 'Bu həftə' }[L] || 'Bu Hafta';
         if (liveEl) liveEl.textContent = onlineCount;
         if (dailyEl) dailyEl.textContent = '📅 ' + (stats.daily || 0) + ' ' + dTxt;
         if (weeklyEl) weeklyEl.textContent = '📊 ' + (stats.weekly || 0) + ' ' + wTxt;
@@ -269,8 +269,8 @@
         const totalEl = document.getElementById('totalVisits');
 
         const L = document.documentElement.lang || 'tr';
-        const dTxt = { tr: 'Bugün', en: 'Today', ru: 'Сегодня', ar: 'اليوم' }[L] || 'Bugün';
-        const wTxt = { tr: 'Bu Hafta', en: 'This Week', ru: 'На неделе', ar: 'هذا الأسبوع' }[L] || 'Bu Hafta';
+        const dTxt = { tr: 'Bugün', en: 'Today', ru: 'Сегодня', ar: 'اليوم', fa: 'امروز', az: 'Bu gün' }[L] || 'Bugün';
+        const wTxt = { tr: 'Bu Hafta', en: 'This Week', ru: 'На неделе', ar: 'هذا الأسبوع', fa: 'این هفته', az: 'Bu həftə' }[L] || 'Bu Hafta';
         if (liveEl) liveEl.textContent = '1';
         if (dailyEl) dailyEl.textContent = '📅 ' + (dailyData[today] || 0) + ' ' + dTxt;
         if (totalEl) totalEl.textContent = total.toLocaleString('tr-TR');
@@ -288,6 +288,35 @@
             weeklyEl.textContent = '📊 ' + weeklyTotal + ' ' + wTxt;
         }
     }
+
+    window.refreshVisitorBadge = function () {
+        if (window.okStats && (window.okStats.total || window.okStats.daily)) {
+            updateBadge();
+        } else if (typeof firebase === 'undefined' || !db) {
+            const total = parseInt(localStorage.getItem('okTotalVisits') || '0');
+            const dailyData = JSON.parse(localStorage.getItem('okDailyStats') || '{}');
+            const today = getTodayKey();
+            const L = document.documentElement.lang || 'tr';
+            const dTxt = { tr: 'Bugün', en: 'Today', ru: 'Сегодня', ar: 'اليوم', fa: 'امروز', az: 'Bu gün' }[L] || 'Bugün';
+            const wTxt = { tr: 'Bu Hafta', en: 'This Week', ru: 'На неделе', ar: 'هذا الأسبوع', fa: 'این هفته', az: 'Bu həftə' }[L] || 'Bu Hafta';
+            const dailyEl = document.getElementById('dailyVisits');
+            const weeklyEl = document.getElementById('weeklyVisits');
+            const totalEl = document.getElementById('totalVisits');
+            if (dailyEl) dailyEl.textContent = '📅 ' + (dailyData[today] || 0) + ' ' + dTxt;
+            if (totalEl) totalEl.textContent = total.toLocaleString('tr-TR');
+            if (weeklyEl) {
+                let weeklyTotal = 0;
+                const now = new Date();
+                for (let i = 0; i < 7; i++) {
+                    const d = new Date(now); d.setDate(d.getDate() - i);
+                    weeklyTotal += (dailyData[d.toISOString().split('T')[0]] || 0);
+                }
+                weeklyEl.textContent = '📊 ' + weeklyTotal + ' ' + wTxt;
+            }
+        } else {
+            updateBadge();
+        }
+    };
 
     // ─── BAŞLAT ───
     if (!location.pathname.includes('admin')) {
