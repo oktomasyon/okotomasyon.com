@@ -1,8 +1,8 @@
 # OK Otomasyon — URL Yönlendirmeleri (Netlify/Cloudflare)
-# Son güncelleme: 2026-03-26
+# Son güncelleme: 2026-12-17
 
 # ═══════════════════════════════════════════
-# GÜREŞÇİM KULÜP UYGULAMASI (WASM PWA)
+# CANLI UYGULAMALAR (SCADA PORTAL & GÜREŞÇİM PWA)
 # ═══════════════════════════════════════════
 /gurescim/*                  /gurescim/:splat                 200
 /gurescim                    /gurescim/index.html             200
@@ -12,11 +12,17 @@
 # ═══════════════════════════════════════════
 # SEO LANDING SAYFALARI — Doğrudan servis et (HTML uzantısız clean URL)
 # ═══════════════════════════════════════════
+/grovia-sera-otomasyon      /grovia-sera-otomasyon.html      200
 /sera-sulama-makinesi       /sera-sulama-makinesi.html       200
 /sera-iklimlendirme         /sera-iklimlendirme.html         200
 /ec-ph-olcum                /ec-ph-olcum.html                200
 /sera-otomasyon             /sera-otomasyon.html             200
 /bitki-gelisim-kontrol      /bitki-gelisim-kontrol.html      200
+/en                         /en.html                         200
+/ru                         /ru.html                         200
+/az                         /az.html                         200
+/ar                         /ar.html                         200
+/fa                         /fa.html                         200
 
 # ═══════════════════════════════════════════
 # ESKİ WIX SAYFALARI — 301 Kalıcı Yönlendirme

@@ -4,16 +4,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sayfa Bulunamadı — OK Otomasyon | Sera Sulama ve Gübreleme Makineleri</title>
-    <meta name="description" content="Aradığınız sayfa bulunamadı. OK Otomasyon ana sayfasına yönlendiriliyorsunuz. Sera sulama makinesi, gübreleme makinesi ve iklimlendirme sistemleri.">
+    <title>Sayfa Yönlendiriliyor — OK Otomasyon | Sera Sulama, İklimlendirme ve GROVIA</title>
+    <meta name="description" content="Aradığınız sayfa taşındı. OK Otomasyon güncel ürün ve çözüm sayfalarına yönlendiriliyorsunuz.">
     <meta name="robots" content="noindex, follow">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="canonical" href="https://okotomasyon.com/">
+    <link rel="canonical" href="https://www.okotomasyon.com/">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: 'Inter', sans-serif;
-            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #0a0a0a 100%);
+            background: linear-gradient(135deg, #070b14 0%, #0d1628 55%, #091e17 100%);
             color: #fff;
             min-height: 100vh;
             display: flex;
@@ -23,55 +23,89 @@
             text-align: center;
             padding: 2rem;
         }
-        .error-code { font-size: 8rem; font-weight: 900; background: linear-gradient(135deg, #10b981, #059669); -webkit-background-clip: text; -webkit-text-fill-color: transparent; line-height: 1; }
-        h1 { font-size: 1.5rem; margin: 1rem 0 0.5rem; font-weight: 600; }
-        p { color: #94a3b8; max-width: 480px; line-height: 1.6; margin-bottom: 2rem; }
+        .error-code { font-size: 6.5rem; font-weight: 900; color: #4ade80; line-height: 1; }
+        h1 { font-size: 1.55rem; margin: 1rem 0 0.5rem; font-weight: 700; }
+        p { color: #cbd5e1; max-width: 520px; line-height: 1.6; margin-bottom: 1.75rem; }
         .back-btn {
-            display: inline-block; padding: 0.875rem 2rem; background: linear-gradient(135deg, #10b981, #059669);
-            color: #fff; text-decoration: none; border-radius: 12px; font-weight: 600; font-size: 1rem;
-            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block; padding: 0.875rem 2rem; background: #16a34a;
+            color: #fff; text-decoration: none; border-radius: 999px; font-weight: 600; font-size: 1rem;
+            transition: transform 0.2s, background 0.2s;
         }
-        .back-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3); }
-        .redirect-msg { margin-top: 1.5rem; font-size: 0.85rem; color: #64748b; }
+        .back-btn:hover { transform: translateY(-2px); background: #15803d; }
+        .quick-links {
+            margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.65rem; justify-content: center; max-width: 680px;
+        }
+        .quick-links a {
+            color: #e2e8f0; text-decoration: none; font-size: 0.86rem; padding: 0.45rem 0.9rem;
+            border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; background: rgba(255,255,255,0.05);
+        }
+        .quick-links a:hover { border-color: #4ade80; color: #4ade80; }
     </style>
     <script>
-        // Eski URL'leri ana sayfaya yönlendir
-        var path = window.location.pathname;
-        var hash = '';
-        if (path.includes('sulama') || path.includes('urunler') || path.includes('products') || path.includes('clients')) {
-            hash = '#urunler';
-        } else if (path.includes('hakkimizda') || path.includes('about')) {
-            hash = '#hakkimizda';
-        } else if (path.includes('iletisim') || path.includes('contact')) {
-            hash = '#iletisim';
-        } else if (path.includes('iklimlendirme') || path.includes('climate')) {
-            hash = '#iklimlendirme';
-        } else if (path.includes('agrinexus') || path.includes('scada')) {
-            hash = '#agrinexus';
-        } else if (path.includes('vdeolar') || path.includes('video')) {
-            hash = '#hakkimizda';
-        } else if (path.includes('boluk') || path.includes('referans')) {
-            hash = '#urunler';
-        }
-        // 3 saniye sonra otomatik yönlendir
-        setTimeout(function() { window.location.replace('/' + hash); }, 3000);
+        (function () {
+            var path = window.location.pathname.toLowerCase();
+            var target = '/';
+            if (path === '/scada' || path.indexOf('/scada/') === 0) {
+                target = '/scada/';
+            } else if (path === '/gurescim' || path.indexOf('/gurescim/') === 0) {
+                target = '/gurescim/';
+            } else if (path === '/en/' || path.indexOf('/en/') === 0) {
+                target = '/en';
+            } else if (path === '/ru/' || path.indexOf('/ru/') === 0) {
+                target = '/ru';
+            } else if (path === '/ar/' || path.indexOf('/ar/') === 0) {
+                target = '/ar';
+            } else if (path === '/fa/' || path.indexOf('/fa/') === 0) {
+                target = '/fa';
+            } else if (path === '/az/' || path.indexOf('/az/') === 0) {
+                target = '/az';
+            } else if (path.indexOf('grovia') !== -1) {
+                target = '/grovia-sera-otomasyon';
+            } else if (path.indexOf('sulama') !== -1 || path.indexOf('gubre') !== -1 || path.indexOf('minimix') !== -1 || path.indexOf('promix') !== -1 || path.indexOf('promax') !== -1 || path.indexOf('alp') !== -1) {
+                target = '/sera-sulama-makinesi';
+            } else if (path.indexOf('iklim') !== -1 || path.indexOf('climate') !== -1) {
+                target = '/sera-iklimlendirme';
+            } else if (path.indexOf('ec') !== -1 || path.indexOf('ph') !== -1 || path.indexOf('sensor') !== -1 || path.indexOf('vana') !== -1) {
+                target = '/ec-ph-olcum';
+            } else if (path.indexOf('bitki') !== -1 || path.indexOf('hidroponik') !== -1 || path.indexOf('topraksiz') !== -1) {
+                target = '/bitki-gelisim-kontrol';
+            } else if (path.indexOf('otomasyon') !== -1 || path.indexOf('urun') !== -1 || path.indexOf('product') !== -1 || path.indexOf('client') !== -1 || path.indexOf('boluk') !== -1 || path.indexOf('referans') !== -1) {
+                target = '/sera-otomasyon';
+            } else if (path.indexOf('hakkimizda') !== -1 || path.indexOf('about') !== -1 || path.indexOf('video') !== -1 || path.indexOf('vdeolar') !== -1) {
+                target = '/#hakkimizda';
+            } else if (path.indexOf('iletisim') !== -1 || path.indexOf('contact') !== -1) {
+                target = '/#iletisim';
+            } else if (path.indexOf('agrinexus') !== -1 || path.indexOf('scada') !== -1) {
+                target = '/#agrinexus';
+            }
+            if (target !== '/') {
+                window.location.replace(target);
+            } else {
+                setTimeout(function () { window.location.replace('/'); }, 2500);
+            }
+        })();
     </script>
 </head>
 
 <body>
     <div class="error-code">404</div>
-    <h1>Sayfa Bulunamadı</h1>
-    <p>Aradığınız sayfa mevcut değil veya taşınmış olabilir. 3 saniye içinde ana sayfaya yönlendirileceksiniz.</p>
-    <a href="/" class="back-btn">🏠 Ana Sayfaya Dön</a>
-    <p class="redirect-msg">Otomatik yönlendirme: 3 saniye...</p>
+    <h1>Aradığınız Sayfa Taşındı</h1>
+    <p>Eski bağlantılar güncel ürün ve çözüm rehberlerimize yönlendirilmektedir. Doğrudan ilgili sayfayı seçebilir veya ana sayfaya dönebilirsiniz.</p>
+    <a href="/" class="back-btn">Ana Sayfaya Dön</a>
 
-    <!-- SEO: Eski sayfalar için bağlantılar -->
-    <nav style="display:none" aria-hidden="true">
-        <a href="/#urunler">Sera Sulama ve Gübreleme Makineleri</a>
-        <a href="/#agrinexus">AgriNexus SCADA</a>
-        <a href="/#iklimlendirme">Sera İklimlendirme Sistemleri</a>
-        <a href="/#sensorler">EC pH Sensör ve Ölçüm Sistemleri</a>
-        <a href="/#iletisim">İletişim</a>
+    <nav class="quick-links" aria-label="Hızlı Sayfa Bağlantıları">
+        <a href="/grovia-sera-otomasyon">GROVIA Otomasyon Hücresi</a>
+        <a href="/sera-sulama-makinesi">Sera Sulama Makineleri</a>
+        <a href="/sera-iklimlendirme">Sera İklimlendirme</a>
+        <a href="/ec-ph-olcum">EC / pH Ölçüm</a>
+        <a href="/bitki-gelisim-kontrol">Bitki Gelişim &amp; Hidroponik</a>
+        <a href="/sera-otomasyon">Sera Otomasyon Sistemleri</a>
+        <a href="/en">English</a>
+        <a href="/ru">Русский</a>
+        <a href="/ar">العربية</a>
+        <a href="/fa">فارسی</a>
+        <a href="/az">Azərbaycanca</a>
+        <a href="/#iletisim">İletişim &amp; Teklif</a>
     </nav>
 </body>
 

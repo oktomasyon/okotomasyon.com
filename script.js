@@ -70,19 +70,27 @@ function setLang(lang) {
     localStorage.setItem('okLang', lang);
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    document.getElementById('langBtn').textContent = langLabels[lang];
-    document.getElementById('langDropdown').classList.remove('active');
+    const langBtn = document.getElementById('langBtn');
+    if (langBtn) langBtn.textContent = langLabels[lang];
+    const langDropdown = document.getElementById('langDropdown');
+    if (langDropdown) langDropdown.classList.remove('active');
     renderPage(lang);
 }
 
 // ─── ANA RENDER FONKSİYONU ───
 function renderPage(lang) {
     const L = lang || currentLang;
+    document.documentElement.lang = L;
+    document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
+    const langBtn = document.getElementById('langBtn');
+    if (langBtn) langBtn.textContent = langLabels[L];
     renderNav(L);
     renderHero(L);
     renderStats(L);
     renderAbout(L);
+    renderValueCompare(L);
     renderProducts(L);
+    renderGrovia(L);
     renderAgriNexus(L);
     renderClimate(L);
     renderSensors(L);
@@ -95,15 +103,32 @@ function renderPage(lang) {
 // ─── NAVİGASYON ───
 function renderNav(L) {
     const n = SITE.nav[L];
+    const seoLinks = {
+        tr: { grovia: 'GROVIA Hücresi Rehberi', sulama: 'Sulama Makineleri Rehberi', iklim: 'İklimlendirme Rehberi', ecph: 'EC / pH Ölçüm Rehberi', bitki: 'Bitki Gelişim & Hidroponik', otomasyon: 'Genel Sera Otomasyonu' },
+        en: { grovia: 'GROVIA Cell Guide', sulama: 'Irrigation Machines Guide', iklim: 'Climate Control Guide', ecph: 'EC / pH Measurement Guide', bitki: 'Plant Growth & Hydroponics', otomasyon: 'Greenhouse Automation' },
+        ru: { grovia: 'Гид по GROVIA', sulama: 'Системы полива (Гид)', iklim: 'Климат-контроль (Гид)', ecph: 'Измерение EC / pH', bitki: 'Гидропоника и рост', otomasyon: 'Автоматизация теплиц' },
+        ar: { grovia: 'دليل خلية GROVIA', sulama: 'دليل آلات الري', iklim: 'دليل التحكم بالمناخ', ecph: 'دليل قياس EC / pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' }
+    }[L];
+    const intlLinks = `<hr class="nav-dd-sep"><a href="/en">🇬🇧 English (Global)</a><a href="/ru">🇷🇺 Русский (RU/KZ/UZ)</a><a href="/ar">🇸🇦 العربية (MEA)</a><a href="/fa">🇮🇷 فارسی (İran)</a><a href="/az">🇦🇿 Azərbaycanca (AZ)</a>`;
     document.getElementById('navLinks').innerHTML = `
         <li><a href="#hakkimizda">${n.about}</a></li>
         <li class="nav-dropdown-parent">
             <a href="#urunler" class="nav-dropdown-trigger">${n.products} ▾</a>
             <div class="nav-dropdown-menu">
                 <a href="#urunler">${n.products}</a>
+                <a href="#grovia">${n.grovia || 'GROVIA'}</a>
+                <a href="#iklimlendirme">${n.climate}</a>
                 <a href="#sensorler">${n.sensors}</a>
+                <hr class="nav-dd-sep">
+                <a href="/grovia-sera-otomasyon">${seoLinks.grovia}</a>
+                <a href="/sera-sulama-makinesi">${seoLinks.sulama}</a>
+                <a href="/sera-iklimlendirme">${seoLinks.iklim}</a>
+                <a href="/ec-ph-olcum">${seoLinks.ecph}</a>
+                <a href="/bitki-gelisim-kontrol">${seoLinks.bitki}</a>
+                <a href="/sera-otomasyon">${seoLinks.otomasyon}</a>
             </div>
         </li>
+        <li><a href="#grovia">${n.grovia || 'GROVIA'}</a></li>
         <li><a href="#agrinexus">${n.agrinexus}</a></li>
         <li><a href="#iklimlendirme">${n.climate}</a></li>
         <li><a href="#iletisim">${n.contact}</a></li>`;
@@ -111,10 +136,15 @@ function renderNav(L) {
     document.getElementById('mobileMenu').innerHTML = `
         <a href="#hakkimizda">${n.about}</a>
         <a href="#urunler">${n.products}</a>
-        <a href="#sensorler">${n.sensors}</a>
+        <a href="#grovia">${n.grovia || 'GROVIA'}</a>
         <a href="#agrinexus">${n.agrinexus}</a>
         <a href="#iklimlendirme">${n.climate}</a>
-        <a href="#iletisim">${n.contact}</a>`;
+        <a href="#sensorler">${n.sensors}</a>
+        <a href="/grovia-sera-otomasyon">${seoLinks.grovia}</a>
+        <a href="/sera-sulama-makinesi">${seoLinks.sulama}</a>
+        <a href="/sera-otomasyon">${seoLinks.otomasyon}</a>
+        <a href="#iletisim">${n.contact}</a>
+        ${intlLinks}`;
 }
 
 // ─── HERO ───
@@ -126,7 +156,8 @@ function renderHero(L) {
         <p class="hero-desc">${h.desc}</p>
         <div class="hero-buttons">
             <a href="#urunler" class="btn-primary">${h.btn1}</a>
-            <a href="#iletisim" class="btn-outline">${h.btn2}</a>
+            <a href="#grovia" class="btn-outline">${h.btn2}</a>
+            ${h.btn3 ? `<a href="#iletisim" class="btn-ghost-link">${h.btn3}</a>` : ''}
         </div>`;
 }
 
@@ -158,38 +189,280 @@ function renderAbout(L) {
         </div>`;
 }
 
+// ─── NEDEN OK OTOMASYON (DEĞER & İKNA) ───
+function renderValueCompare(L) {
+    const vc = SITE.valueCompare && SITE.valueCompare[L];
+    const headerEl = document.getElementById('valueHeader');
+    const gridEl = document.getElementById('valueGrid');
+    if (!vc || !headerEl || !gridEl) return;
+    headerEl.innerHTML = `
+        <p class="section-eyebrow">${vc.eyebrow}</p>
+        <h2>${vc.h2}</h2>
+        <p class="section-desc">${vc.desc}</p>`;
+    gridEl.innerHTML = vc.items.map((item, i) => `
+        <div class="value-card reveal-up ${i > 0 ? 'delay-' + Math.min(i, 3) : ''}">
+            <div class="value-icon">${item.icon}</div>
+            <h3>${item.title}</h3>
+            <p>${item.desc}</p>
+        </div>`).join('');
+}
+
 // ─── ÜRÜNLER ───
 function renderProducts(L) {
     const ps = SITE.productsSection[L];
+    const guideTxt = {
+        tr: 'Tüm Sulama Modelleri & Opsiyon Karşılaştırma Sayfası →',
+        en: 'Full Irrigation Models & Options Page →',
+        ru: 'Все модели полива и опции подробно →',
+        ar: '← صفحة مقارنة كافة آلات الري والخيارات'
+    }[L];
     document.getElementById('productsHeader').innerHTML = `
         <p class="section-eyebrow">${ps.eyebrow}</p>
         <h2>${ps.h2}</h2>
-        <p class="section-desc">${ps.desc}</p>`;
+        <p class="section-desc">${ps.desc}</p>
+        <a href="/sera-sulama-makinesi" class="section-guide-link">${guideTxt}</a>`;
 
     const prods = getProductsList();
     document.getElementById('productsGrid').innerHTML = prods.map((p, i) => {
         const badgeClass = p.id === 'promix' ? 'badge-popular' : p.id === 'promax' ? 'badge-pro' : p.id === 'alp2017' ? 'badge-flagship' : '';
         const wideClass = p.wide ? 'product-card-wide' : '';
         const delays = ['', '', 'delay-2', 'delay-3'];
-        const specKeys = p.specLabels;
+        const specKeys = p.specLabels || [];
         return `<div class="product-card ${wideClass} reveal-up ${delays[i] || ''}">
             <div class="product-img-wrap">
                 <img src="${p.image}" alt="${p.name}">
                 <span class="product-badge ${badgeClass}">${p.badge[L]}</span>
             </div>
             <div class="product-body">
-                <h3>${p.name}</h3>
-                <p class="product-tagline">${p.tagline[L]}</p>
-                <ul class="product-specs">
-                    ${p.specs[L].map((s, j) => `<li><strong>${ps[specKeys[j]] || ''}:</strong> ${s}</li>`).join('')}
-                </ul>
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ ${ps.standardTitle}</div>
+                    <h3>${p.name}</h3>
+                    <p class="product-tagline">${p.tagline[L]}</p>
+                    <ul class="product-specs">
+                        ${(p.specs[L] || []).map((s, j) => `<li><strong>${ps[specKeys[j]] || ''}:</strong> ${s}</li>`).join('')}
+                    </ul>
+                    <a href="#opsiyonel-moduller" class="product-opt-link">${ps.optionalShort}</a>
+                </div>
                 <div class="product-footer">
                     <div class="product-price">${p.price} <span>${ps.exVat}</span></div>
-                    <button class="add-to-cart-btn" onclick="addToCart('${p.name.replace(/'/g, "\\'")}','${p.price}')">${ps.addCart}</button>
+                    <div class="product-actions">
+                        <button type="button" class="btn-detail-modal" onclick="openProductModal('${p.id}')">${ps.detailBtn}</button>
+                        <button type="button" class="add-to-cart-btn" onclick="addToCart('${p.name.replace(/'/g, "\\'")}','${p.price}')">${ps.addCart}</button>
+                    </div>
                 </div>
             </div>
         </div>`;
     }).join('');
+
+    const optBox = document.getElementById('sharedOptionsBox');
+    const opts = SITE.optionalModules && SITE.optionalModules[L];
+    if (optBox && opts) {
+        optBox.setAttribute('id', 'sharedOptionsBox');
+        optBox.innerHTML = `
+            <div class="shared-software-banner">
+                <div class="ssb-icon">🚀</div>
+                <div>
+                    <h4>${ps.softwareBannerTitle}</h4>
+                    <p>${ps.softwareBannerDesc}</p>
+                </div>
+            </div>
+            <div class="shared-options-header" id="opsiyonel-moduller">
+                <h3>${ps.optionalTitle}</h3>
+                <span class="opt-price-pill">${ps.modalOptBadge}</span>
+            </div>
+            <p class="shared-options-note">${ps.optionalNote}</p>
+            <div class="shared-options-grid">
+                ${opts.map(o => `
+                    <div class="opt-mod-card ${o.isStandard ? 'opt-mod-card-wide' : ''}">
+                        <div class="opt-mod-top">
+                            <div class="opt-mod-title-wrap">
+                                <span class="opt-mod-icon">${o.icon}</span>
+                                <div>
+                                    <h4>${o.title}</h4>
+                                    <p class="opt-mod-fullname">${o.fullName}</p>
+                                </div>
+                            </div>
+                            <span class="${o.isStandard ? 'opt-badge-std' : 'opt-badge-opt'}">${o.isStandard ? ps.optStdTag : ps.optOptTag}</span>
+                        </div>
+                        <div class="opt-mod-what">
+                            <strong>${ps.optWhatLabel}:</strong> ${o.what}
+                        </div>
+                        <div class="opt-mod-benefit">
+                            <strong>✓ ${ps.optBenefitLabel}:</strong> ${o.benefit}
+                        </div>
+                    </div>`).join('')}
+            </div>
+            <div class="shared-options-cta">
+                <div>
+                    <h4>${ps.optCtaTitle}</h4>
+                    <p>${ps.optCtaDesc}</p>
+                </div>
+                <div class="soc-actions">
+                    <a href="#iletisim" class="btn-primary">${ps.optCtaBtn}</a>
+                    <a href="https://wa.me/905334947193?text=${encodeURIComponent('Sulama makinesi ve Radyasyon/VPD/DLI/Solüsyon Tankı opsiyonları hakkında teklif almak istiyorum.')}" target="_blank" class="btn-outline">💬 ${ps.whatsappBtn}</a>
+                </div>
+            </div>`;
+    }
+}
+
+// ─── GROVIA OTOMASYON HÜCRESİ ───
+function renderGrovia(L) {
+    const g = SITE.grovia && SITE.grovia[L];
+    const el = document.getElementById('groviaContent');
+    if (!g || !el) return;
+    const d = g.diagram;
+    el.innerHTML = `
+        <div class="grovia-top-grid">
+            <div class="grovia-intro reveal-up">
+                <p class="section-eyebrow eyebrow-light">${g.eyebrow}</p>
+                <h2>${g.h2}</h2>
+                <p class="grovia-desc">${g.desc}</p>
+                <div class="grovia-price-pill">📐 ${g.priceBadge}</div>
+                <div class="grovia-cta-row">
+                    <a href="/grovia-sera-otomasyon" class="btn-primary">${g.detailBtn}</a>
+                    <a href="#iletisim" class="btn-grovia-outline">${g.quoteBtn}</a>
+                    <a href="https://wa.me/905334947193?text=${encodeURIComponent('GROVIA Otomasyon Hücresi hakkında teknik bilgi ve teklif almak istiyorum.')}" target="_blank" class="btn-grovia-wa">💬 ${g.whatsappBtn}</a>
+                </div>
+            </div>
+            <div class="grovia-visual-col reveal-up delay-1">
+                <img src="grovia-showcase.png" alt="GROVIA Modüler Sera Otomasyon Hücresi" class="grovia-showcase-img" width="760" height="440">
+            </div>
+        </div>
+
+        <div class="grovia-platforms-bar reveal-up">
+            <span class="gpb-label">${g.platformsTitle}</span>
+            <div class="gpb-pills">
+                ${(g.platforms || []).map(p => `<span class="grovia-platform-pill">${p}</span>`).join('')}
+            </div>
+        </div>
+
+        <div class="grovia-modes-grid reveal-up">
+            ${g.modes.map(m => `
+                <div class="grovia-mode-card">
+                    <div class="gmc-icon">${m.icon}</div>
+                    <h4>${m.title}</h4>
+                    <p>${m.desc}</p>
+                </div>`).join('')}
+        </div>
+
+        <div class="grovia-svg-wrap reveal-up">
+            <svg viewBox="0 0 920 270" class="grovia-arch-svg" role="img" aria-label="${d.coreTitle}">
+                <defs>
+                    <linearGradient id="gCoreGrad" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#16a34a" stop-opacity="0.28"/>
+                        <stop offset="100%" stop-color="#2563eb" stop-opacity="0.24"/>
+                    </linearGradient>
+                </defs>
+                <rect x="130" y="10" width="660" height="42" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)"/>
+                <text x="460" y="36" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">${d.top}</text>
+                <line x1="460" y1="52" x2="460" y2="74" stroke="#4ade80" stroke-width="2" stroke-dasharray="4 3"/>
+
+                <rect x="190" y="74" width="540" height="58" rx="14" fill="url(#gCoreGrad)" stroke="#4ade80" stroke-width="1.8"/>
+                <text x="460" y="99" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">${d.coreTitle}</text>
+                <text x="460" y="120" text-anchor="middle" fill="#cbd5e1" font-size="12.5" font-weight="500">${d.coreSub}</text>
+
+                <line x1="280" y1="132" x2="165" y2="156" stroke="#60a5fa" stroke-width="1.6"/>
+                <line x1="460" y1="132" x2="460" y2="156" stroke="#4ade80" stroke-width="1.6"/>
+                <line x1="640" y1="132" x2="755" y2="156" stroke="#60a5fa" stroke-width="1.6"/>
+
+                <rect x="20" y="156" width="280" height="42" rx="10" fill="rgba(37,99,235,0.16)" stroke="rgba(96,165,250,0.45)"/>
+                <text x="160" y="181" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="600">${d.mode1}</text>
+
+                <rect x="320" y="156" width="280" height="42" rx="10" fill="rgba(22,163,74,0.16)" stroke="rgba(74,222,128,0.45)"/>
+                <text x="460" y="181" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="600">${d.mode2}</text>
+
+                <rect x="620" y="156" width="280" height="42" rx="10" fill="rgba(37,99,235,0.16)" stroke="rgba(96,165,250,0.45)"/>
+                <text x="760" y="181" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="600">${d.mode3}</text>
+
+                <rect x="20" y="216" width="430" height="40" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.18)"/>
+                <text x="235" y="241" text-anchor="middle" fill="#86efac" font-size="12.5" font-weight="600">${d.io}</text>
+
+                <rect x="470" y="216" width="430" height="40" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.18)"/>
+                <text x="685" y="241" text-anchor="middle" fill="#93c5fd" font-size="12.5" font-weight="600">${d.multi}</text>
+            </svg>
+        </div>
+
+        <div class="grovia-features-grid reveal-up">
+            ${g.features.map(f => `
+                <div class="anx-feature grovia-feature-card">
+                    <div class="anx-icon">${f.icon}</div>
+                    <div><h4>${f.title}</h4><p>${f.desc}</p></div>
+                </div>`).join('')}
+        </div>
+
+        <div class="grovia-units-block reveal-up">
+            <div class="grovia-units-header">
+                <h3>${g.unitsTitle}</h3>
+                <p>${g.unitsDesc}</p>
+            </div>
+            <div class="grovia-units-grid">
+                ${(g.unitCapabilities || []).map(u => `
+                    <div class="grovia-unit-card">
+                        <div class="guc-head"><span class="guc-icon">${u.icon}</span><h4>${u.title}</h4></div>
+                        <p>${u.desc}</p>
+                    </div>`).join('')}
+            </div>
+        </div>`;
+}
+
+// ─── ÜRÜN TEKNİK DETAY MODALI ───
+function openProductModal(id) {
+    const L = currentLang;
+    const ps = SITE.productsSection[L];
+    const prods = getProductsList();
+    const p = prods.find(item => item.id === id);
+    const overlay = document.getElementById('productModalOverlay');
+    const modal = document.getElementById('productModal');
+    if (!p || !overlay || !modal) return;
+
+    const opts = (SITE.optionalModules && SITE.optionalModules[L]) || [];
+    const specKeys = p.specLabels || [];
+    modal.innerHTML = `
+        <button type="button" class="pm-close" onclick="closeProductModal()" aria-label="${ps.modalClose}">✕</button>
+        <div class="pm-head">
+            <img src="${p.image}" alt="${p.name}" class="pm-img">
+            <div>
+                <span class="pm-std-pill">✓ ${ps.modalStdBadge}</span>
+                <h3>${p.name}</h3>
+                <p class="pm-tagline">${p.tagline[L]}</p>
+                <div class="pm-price">${p.price} <span>${ps.exVat}</span></div>
+            </div>
+        </div>
+        <div class="pm-body">
+            <div class="pm-col">
+                <h4>${ps.standardTitle}</h4>
+                <ul class="pm-list">
+                    ${(p.specs[L] || []).map((s, j) => `<li><strong>${ps[specKeys[j]] || ''}:</strong> ${s}</li>`).join('')}
+                </ul>
+                <div class="pm-software-note">
+                    <strong>${ps.softwareBannerTitle}</strong>
+                    <p>${ps.softwareBannerDesc}</p>
+                </div>
+            </div>
+            <div class="pm-col">
+                <div class="pm-opt-head">
+                    <h4>${ps.optionalTitle}</h4>
+                    <span class="opt-price-pill">${ps.modalOptBadge}</span>
+                </div>
+                <p class="pm-opt-note">${ps.optionalNote}</p>
+                <ul class="pm-opt-list">
+                    ${opts.map(o => `<li><span>${o.icon}</span><div><strong>${o.title} <em class="pm-tag-inline">(${o.isStandard ? ps.optStdTag : ps.optOptTag})</em></strong><small class="pm-opt-full">${o.fullName}</small><small>${o.what}</small><small class="pm-opt-ben">✓ ${o.benefit}</small></div></li>`).join('')}
+                </ul>
+            </div>
+        </div>
+        <div class="pm-actions">
+            <a href="https://wa.me/905334947193?text=${encodeURIComponent(p.name + ' standart ve opsiyonel özellikleri hakkında teklif almak istiyorum.')}" target="_blank" class="btn-outline">💬 ${ps.whatsappBtn}</a>
+            <button type="button" class="btn-primary" onclick="closeProductModal(); addToCart('${p.name.replace(/'/g, "\\'")}','${p.price}')">${ps.addCart}</button>
+        </div>`;
+
+    overlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeProductModal() {
+    const overlay = document.getElementById('productModalOverlay');
+    if (overlay) overlay.classList.remove('active');
+    document.body.style.overflow = '';
 }
 
 // ─── AGRINEXUS ───
@@ -198,7 +471,9 @@ function renderAgriNexus(L) {
     document.getElementById('agrinexusContent').innerHTML = `
         <p class="section-eyebrow eyebrow-light">${a.eyebrow}</p>
         <h2>${a.h2}</h2>
+        ${a.modularBadge ? `<div class="anx-modular-badge">🧩 ${a.modularBadge}</div>` : ''}
         <p class="agrinexus-desc">${a.desc}</p>
+        ${a.platforms ? `<div class="anx-platforms-row">${a.platforms.map(pl => `<span class="anx-platform-pill">${pl}</span>`).join('')}</div>` : ''}
         <div class="anx-features-grid">
             ${a.features.map(f => `
                 <div class="anx-feature">
@@ -211,10 +486,17 @@ function renderAgriNexus(L) {
 // ─── İKLİMLENDİRME ───
 function renderClimate(L) {
     const cs = SITE.climateSection[L];
+    const climateGuide = {
+        tr: 'Sera İklimlendirme & VPD/DLI Detay Sayfası →',
+        en: 'Greenhouse Climate & VPD/DLI Guide →',
+        ru: 'Подробнее о климат-контроле и VPD/DLI →',
+        ar: '← دليل التحكم بالمناخ وVPD/DLI'
+    }[L];
     document.getElementById('climateHeader').innerHTML = `
         <p class="section-eyebrow">${cs.eyebrow}</p>
         <h2>${cs.h2}</h2>
-        <p class="section-desc">${cs.desc}</p>`;
+        <p class="section-desc">${cs.desc}</p>
+        <a href="/sera-iklimlendirme" class="section-guide-link">${climateGuide}</a>`;
 
     const items = getClimateList();
     document.getElementById('climateGrid').innerHTML = items.map((c, i) => {
@@ -248,10 +530,17 @@ function renderClimate(L) {
 let activeSensorFilter = 'all';
 function renderSensors(L) {
     const ss = SITE.sensorsSection[L];
+    const sensorGuide = {
+        tr: 'EC / pH Ölçüm & PID Auto-Tune Rehberi →',
+        en: 'EC / pH Measurement & PID Guide →',
+        ru: 'Подробнее об измерении EC / pH →',
+        ar: '← دليل قياس EC و pH'
+    }[L];
     document.getElementById('sensorsHeader').innerHTML = `
         <p class="section-eyebrow">${ss.eyebrow}</p>
         <h2>${ss.h2.replace('\n', '<br>')}</h2>
-        <p class="section-desc">${ss.desc}</p>`;
+        <p class="section-desc">${ss.desc}</p>
+        <a href="/ec-ph-olcum" class="section-guide-link">${sensorGuide}</a>`;
 
     // Kategori filtreleri
     const categories = [
@@ -344,7 +633,7 @@ function renderContact(L) {
                 <div><strong>${p.name}</strong><p>📧 ${p.email}<br>📞 ${p.phone}</p></div>
             </div>`).join('')}
         </div>
-        <form class="contact-form reveal-up delay-1" name="iletisim" method="POST" data-netlify="true" id="contactForm">
+        <form class="contact-form reveal-up delay-1" name="iletisim" method="POST" id="contactForm">
             <input type="hidden" name="form-name" value="iletisim">
             <div class="form-group"><label>${c.formName}</label><input type="text" name="isim" required></div>
             <div class="form-group"><label>${c.formEmail}</label><input type="email" name="email" required></div>
@@ -353,6 +642,7 @@ function renderContact(L) {
                 <select name="alan">
                     <option value="">${c.formSelect}</option>
                     <option value="sulama">${c.formOpt1}</option>
+                    <option value="grovia">${c.formOptGrovia || 'GROVIA Otomasyon Hücresi'}</option>
                     <option value="iklim">${c.formOpt2}</option>
                     <option value="agrinexus">${c.formOpt3}</option>
                     <option value="proje">${c.formOpt4}</option>
@@ -371,8 +661,15 @@ function renderFooter(L) {
     const n = SITE.nav[L];
     const ppl = SITE.people;
     const c = SITE.contact[L];
+    const vb = (SITE.visitorBar && SITE.visitorBar[L]) || {};
+    const guideLabels = {
+        tr: { grovia: 'GROVIA Otomasyon Hücresi', sulama: 'Sera Sulama Makinesi', iklim: 'Sera İklimlendirme', ecph: 'EC / pH Ölçüm Sistemleri', bitki: 'Bitki Gelişim & Hidroponik', otomasyon: 'Sera Otomasyon Sistemleri' },
+        en: { grovia: 'GROVIA Automation Cell', sulama: 'Irrigation Machines', iklim: 'Greenhouse Climate', ecph: 'EC / pH Measurement', bitki: 'Plant Growth & Hydroponics', otomasyon: 'Greenhouse Automation' },
+        ru: { grovia: 'Ячейка GROVIA', sulama: 'Системы полива', iklim: 'Климат-контроль', ecph: 'Измерение EC / pH', bitki: 'Гидропоника и рост', otomasyon: 'Автоматизация теплиц' },
+        ar: { grovia: 'خلية GROVIA', sulama: 'آلات الري والتسميد', iklim: 'مناخ الدفيئة', ecph: 'قياس EC و pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' }
+    }[L];
     document.getElementById('footerSection').innerHTML = `
-        <div class="footer-inner">
+        <div class="footer-inner footer-inner-5">
             <div class="footer-brand">
                 <div class="nav-logo"><img src="ok-icon.png" alt="OK Otomasyon - Sera Sulama ve Gübreleme Makineleri" class="nav-logo-img" width="40" height="40" loading="lazy"><span class="logo-k">K</span><span class="logo-divider"></span><span class="logo-accent">OTOMASYON</span></div>
                 <p>${f.desc}</p>
@@ -382,6 +679,7 @@ function renderFooter(L) {
                 <a href="#">${f.home}</a>
                 <a href="#hakkimizda">${n.about}</a>
                 <a href="#urunler">${n.products}</a>
+                <a href="#grovia">${n.grovia || 'GROVIA'}</a>
                 <a href="#agrinexus">${n.agrinexus}</a>
                 <a href="#iletisim">${n.contact}</a>
             </div>
@@ -393,20 +691,37 @@ function renderFooter(L) {
                 <a href="#urunler">ALP 2017</a>
                 <a href="#iklimlendirme">${n.climate}</a>
             </div>
+            <div class="footer-links">
+                <h4>${f.solutionsTitle || 'Çözüm Rehberleri'}</h4>
+                <a href="/grovia-sera-otomasyon">${guideLabels.grovia}</a>
+                <a href="/sera-sulama-makinesi">${guideLabels.sulama}</a>
+                <a href="/sera-iklimlendirme">${guideLabels.iklim}</a>
+                <a href="/ec-ph-olcum">${guideLabels.ecph}</a>
+                <a href="/bitki-gelisim-kontrol">${guideLabels.bitki}</a>
+                <a href="/sera-otomasyon">${guideLabels.otomasyon}</a>
+            </div>
             <div class="footer-contact">
                 <h4>${n.contact}</h4>
                 <p>${c.address}</p>
                 ${ppl.map(p => `<p>📧 ${p.email}</p><p>📞 ${p.phone}</p>`).join('')}
             </div>
         </div>
+        <div class="intl-lang-bar">
+            <a href="/">🇹🇷 Türkçe</a>
+            <a href="/en">🇬🇧 English</a>
+            <a href="/ru">🇷🇺 Русский</a>
+            <a href="/ar">🇸🇦 العربية</a>
+            <a href="/fa">🇮🇷 فارسی</a>
+            <a href="/az">🇦🇿 Azərbaycanca</a>
+        </div>
         <div class="visitor-bar">
-            <span class="visitor-live"><span class="pulse-dot"></span> <span id="liveCount">1</span> ${SITE.visitorBar ? SITE.visitorBar[L]?.online || 'Çevrimiçi' : 'Çevrimiçi'}</span>
+            <span class="visitor-live"><span class="pulse-dot"></span> <span id="liveCount">1</span> ${vb.online || 'Çevrimiçi'}</span>
             <span class="visitor-sep">|</span>
-            <span id="dailyVisits" class="visitor-daily">📅 0 Bugün</span>
+            <span id="dailyVisits" class="visitor-daily">📅 0 ${vb.daily || 'Bugün'}</span>
             <span class="visitor-sep">|</span>
-            <span id="weeklyVisits" class="visitor-weekly">📊 0 Bu Hafta</span>
+            <span id="weeklyVisits" class="visitor-weekly">📊 0 ${vb.weekly || 'Bu Hafta'}</span>
             <span class="visitor-sep">|</span>
-            <span class="visitor-total">👁 <span id="totalVisits">0</span> ${SITE.visitorBar ? SITE.visitorBar[L]?.total || 'Toplam Ziyaret' : 'Toplam Ziyaret'}</span>
+            <span class="visitor-total">👁 <span id="totalVisits">0</span> ${vb.total || 'Toplam Ziyaret'}</span>
         </div>
         <div class="footer-bottom">${f.copyright}</div>`;
 }
@@ -489,14 +804,35 @@ document.addEventListener('DOMContentLoaded', () => {
         document.addEventListener('click', () => langDropdown.classList.remove('active'));
     }
 
-    // İletişim formu
-    document.addEventListener('submit', function (e) {
+    // İletişim formu (GitHub Pages uyumlu: Firebase + WhatsApp/E-posta yedekli)
+    document.addEventListener('submit', async function (e) {
         if (e.target.id === 'contactForm') {
             e.preventDefault();
             const fd = new FormData(e.target);
-            fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(fd).toString() })
-                .then(() => { document.getElementById('formSuccess').classList.add('show'); e.target.reset(); setTimeout(() => document.getElementById('formSuccess').classList.remove('show'), 5000); })
-                .catch(() => { window.open('mailto:kursatsunar@gmail.com?subject=İletişim&body=' + encodeURIComponent('İsim: ' + fd.get('isim') + '\nMesaj: ' + fd.get('mesaj'))); });
+            const payload = {
+                name: fd.get('isim') || '',
+                email: fd.get('email') || '',
+                area: fd.get('alan') || '',
+                message: fd.get('mesaj') || '',
+                lang: currentLang,
+                createdAt: new Date().toISOString()
+            };
+            let saved = false;
+            try {
+                if (typeof firebase !== 'undefined' && firebase.apps.length && firebase.database) {
+                    await firebase.database().ref('contactLeads').push(payload);
+                    saved = true;
+                }
+            } catch (err) {
+                console.warn('Firebase form kaydı başarısız, WhatsApp yönlendirmesi açılıyor:', err.message);
+            }
+            const waText = `📩 *Yeni İletişim Talebi (okotomasyon.com)*\n👤 İsim: ${payload.name}\n📧 E-posta: ${payload.email}\n📌 Alan: ${payload.area}\n💬 Mesaj: ${payload.message}`;
+            if (!saved) {
+                window.open('https://wa.me/905334947193?text=' + encodeURIComponent(waText), '_blank');
+            }
+            document.getElementById('formSuccess').classList.add('show');
+            e.target.reset();
+            setTimeout(() => document.getElementById('formSuccess').classList.remove('show'), 6000);
         }
     });
 
@@ -654,7 +990,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.target === lightbox) closeLightbox();
     });
     document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'Escape') {
+            closeLightbox();
+            closeProductModal();
+        }
     });
 
     // Tüm ürün görsellerini tıklanabilir yap

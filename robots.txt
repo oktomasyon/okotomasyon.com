@@ -1,18 +1,19 @@
 # OK Otomasyon — robots.txt
-# Son güncelleme: 2026-03-26
+# Son güncelleme: 2026-12-17
 
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Disallow: /tracker.js
+Disallow: /teklif.html
 
 # Sitemap
-Sitemap: https://okotomasyon.com/sitemap.xml
+Sitemap: https://www.okotomasyon.com/sitemap.xml
 
 # Google — özel kurallar
 User-agent: Googlebot
 Allow: /
 Disallow: /admin.html
+Disallow: /teklif.html
 
 # Google Görsel
 User-agent: Googlebot-Image
@@ -24,11 +25,13 @@ Allow: /*.webp$
 User-agent: Bingbot
 Allow: /
 Disallow: /admin.html
+Disallow: /teklif.html
 Crawl-delay: 2
 
 # Yandex
 User-agent: YandexBot
 Allow: /
 Disallow: /admin.html
+Disallow: /teklif.html
 Crawl-delay: 2
-Host: https://okotomasyon.com
+Host: https://www.okotomasyon.com

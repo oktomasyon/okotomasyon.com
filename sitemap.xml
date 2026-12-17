@@ -3,134 +3,184 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
-  <!-- ═══ ANA SAYFA ═══ -->
+  <!-- ═══ ANA SAYFA (TÜRKÇE) ═══ -->
   <url>
-    <loc>https://okotomasyon.com/</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://okotomasyon.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://okotomasyon.com/?lang=en" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://okotomasyon.com/?lang=ru" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://okotomasyon.com/?lang=ar" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://okotomasyon.com/" />
-    <lastmod>2026-03-26</lastmod>
+    <loc>https://www.okotomasyon.com/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.okotomasyon.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.okotomasyon.com/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-KZ" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-UZ" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-KG" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-TM" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.okotomasyon.com/az" />
+    <xhtml:link rel="alternate" hreflang="az-AZ" href="https://www.okotomasyon.com/az" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-IQ" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-JO" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.okotomasyon.com/fa" />
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://www.okotomasyon.com/fa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.okotomasyon.com/" />
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://okotomasyon.com/smart-greenhouse.png</image:loc>
+      <image:loc>https://www.okotomasyon.com/smart-greenhouse.png</image:loc>
       <image:title>Akıllı Sera Otomasyon Sistemi - OK Otomasyon</image:title>
     </image:image>
   </url>
 
-  <!-- ═══ SEO LANDING SAYFALARI ═══ -->
-
-  <!-- Sera Sulama Makinesi -->
+  <!-- ═══ TÜRKÇE SEO AÇILIŞ SAYFALARI ═══ -->
   <url>
-    <loc>https://okotomasyon.com/sera-sulama-makinesi</loc>
-    <lastmod>2026-03-26</lastmod>
+    <loc>https://www.okotomasyon.com/grovia-sera-otomasyon</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://okotomasyon.com/minimix.png</image:loc>
-      <image:title>MİNİMİX Sera Sulama ve Gübreleme Makinesi</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://okotomasyon.com/promix.png</image:loc>
-      <image:title>PROMİX Profesyonel Sulama ve Gübreleme Makinesi</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://okotomasyon.com/promax.png</image:loc>
-      <image:title>PROMAX Endüstriyel Sulama ve Gübreleme Makinesi</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://okotomasyon.com/alp2017.png</image:loc>
-      <image:title>ALP 2017 Amiral Gemisi Sulama Sistemi</image:title>
+      <image:loc>https://www.okotomasyon.com/grovia-showcase.png</image:loc>
+      <image:title>GROVIA Modüler Sera Otomasyon Hücresi</image:title>
     </image:image>
   </url>
 
-  <!-- Sera İklimlendirme -->
   <url>
-    <loc>https://okotomasyon.com/sera-iklimlendirme</loc>
-    <lastmod>2026-03-26</lastmod>
+    <loc>https://www.okotomasyon.com/sera-sulama-makinesi</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://okotomasyon.com/iklim-3sektor.png</image:loc>
-      <image:title>Sera İklimlendirme Sistemi</image:title>
-    </image:image>
+    <image:image><image:loc>https://www.okotomasyon.com/minimix.png</image:loc><image:title>MİNİMİX Sera Sulama ve Gübreleme Makinesi</image:title></image:image>
+    <image:image><image:loc>https://www.okotomasyon.com/promix.png</image:loc><image:title>PROMİX Profesyonel Sulama ve Gübreleme Makinesi</image:title></image:image>
+    <image:image><image:loc>https://www.okotomasyon.com/promax.png</image:loc><image:title>PROMAX Endüstriyel Sulama ve Gübreleme Makinesi</image:title></image:image>
+    <image:image><image:loc>https://www.okotomasyon.com/alp2017.png</image:loc><image:title>ALP 2017 Inline Çift Pompalı Sulama Sistemi</image:title></image:image>
   </url>
 
-  <!-- EC/pH Ölçüm -->
   <url>
-    <loc>https://okotomasyon.com/ec-ph-olcum</loc>
-    <lastmod>2026-03-26</lastmod>
+    <loc>https://www.okotomasyon.com/sera-iklimlendirme</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image><image:loc>https://www.okotomasyon.com/iklim-3sektor.png</image:loc><image:title>Sera İklimlendirme Sistemi</image:title></image:image>
+  </url>
+
+  <url>
+    <loc>https://www.okotomasyon.com/ec-ph-olcum</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://okotomasyon.com/sensor-ec-transmitter.png</image:loc>
-      <image:title>EC Transmitter - Sera EC Ölçüm Sistemi</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://okotomasyon.com/sensor-ph-transmitter.png</image:loc>
-      <image:title>pH Transmitter - Sera pH Ölçüm Sistemi</image:title>
-    </image:image>
+    <image:image><image:loc>https://www.okotomasyon.com/sensor-ec-transmitter.png</image:loc><image:title>EC Transmitter - Sera EC Ölçüm Sistemi</image:title></image:image>
+    <image:image><image:loc>https://www.okotomasyon.com/sensor-ph-transmitter.png</image:loc><image:title>pH Transmitter - Sera pH Ölçüm Sistemi</image:title></image:image>
   </url>
 
-  <!-- Sera Otomasyon -->
   <url>
-    <loc>https://okotomasyon.com/sera-otomasyon</loc>
-    <lastmod>2026-03-26</lastmod>
+    <loc>https://www.okotomasyon.com/sera-otomasyon</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://okotomasyon.com/smart-greenhouse.png</image:loc>
-      <image:title>Sera Otomasyon Sistemleri - Akıllı Sera</image:title>
-    </image:image>
+    <image:image><image:loc>https://www.okotomasyon.com/smart-greenhouse.png</image:loc><image:title>Sera Otomasyon Sistemleri &amp; AgriNexus</image:title></image:image>
   </url>
 
-  <!-- Bitki Gelişim Kontrol -->
   <url>
-    <loc>https://okotomasyon.com/bitki-gelisim-kontrol</loc>
-    <lastmod>2026-03-26</lastmod>
+    <loc>https://www.okotomasyon.com/bitki-gelisim-kontrol</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://okotomasyon.com/smart-greenhouse.png</image:loc>
-      <image:title>Bitki Gelişim Kontrol - Topraksız Tarım</image:title>
-    </image:image>
+    <image:image><image:loc>https://www.okotomasyon.com/smart-greenhouse.png</image:loc><image:title>Bitki Gelişim Kontrol - Radyasyon, DLI, VPD ve Hidroponik</image:title></image:image>
   </url>
 
-  <!-- ═══ DİL VERSİYONLARI ═══ -->
+  <!-- ═══ ULUSLARARASI DİL & BÖLGE SAYFALARI ═══ -->
   <url>
-    <loc>https://okotomasyon.com/?lang=en</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://okotomasyon.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://okotomasyon.com/?lang=en" />
-    <lastmod>2026-03-26</lastmod>
+    <loc>https://www.okotomasyon.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.okotomasyon.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.okotomasyon.com/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.okotomasyon.com/az" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.okotomasyon.com/fa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.okotomasyon.com/" />
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://okotomasyon.com/?lang=ru</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://okotomasyon.com/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://okotomasyon.com/?lang=ru" />
-    <lastmod>2026-03-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.92</priority>
+    <image:image><image:loc>https://www.okotomasyon.com/grovia-showcase.png</image:loc><image:title>Greenhouse Automation &amp; Fertigation - OK Otomasyon</image:title></image:image>
   </url>
 
   <url>
-    <loc>https://okotomasyon.com/?lang=ar</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://okotomasyon.com/" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://okotomasyon.com/?lang=ar" />
-    <lastmod>2026-03-26</lastmod>
+    <loc>https://www.okotomasyon.com/ru</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.okotomasyon.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.okotomasyon.com/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-KZ" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-UZ" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-KG" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ru-TM" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.okotomasyon.com/az" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.okotomasyon.com/fa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.okotomasyon.com/" />
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.92</priority>
+    <image:image><image:loc>https://www.okotomasyon.com/grovia-showcase.png</image:loc><image:title>Автоматизация теплиц и растворные узлы - OK Otomasyon</image:title></image:image>
   </url>
 
-  <!-- ═══ BÖLÜM ANCHOR'LARI ═══ -->
-  <url><loc>https://okotomasyon.com/#urunler</loc><lastmod>2026-03-26</lastmod><priority>0.9</priority></url>
-  <url><loc>https://okotomasyon.com/#agrinexus</loc><lastmod>2026-03-26</lastmod><priority>0.9</priority></url>
-  <url><loc>https://okotomasyon.com/#iklimlendirme</loc><lastmod>2026-03-26</lastmod><priority>0.9</priority></url>
-  <url><loc>https://okotomasyon.com/#sensorler</loc><lastmod>2026-03-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://okotomasyon.com/#hakkimizda</loc><lastmod>2026-03-26</lastmod><priority>0.7</priority></url>
-  <url><loc>https://okotomasyon.com/#iletisim</loc><lastmod>2026-03-26</lastmod><priority>0.7</priority></url>
+  <url>
+    <loc>https://www.okotomasyon.com/az</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.okotomasyon.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.okotomasyon.com/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.okotomasyon.com/az" />
+    <xhtml:link rel="alternate" hreflang="az-AZ" href="https://www.okotomasyon.com/az" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.okotomasyon.com/fa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.okotomasyon.com/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image><image:loc>https://www.okotomasyon.com/grovia-showcase.png</image:loc><image:title>İstixana Avtomatlaşdırılması - OK Otomasyon</image:title></image:image>
+  </url>
+
+  <url>
+    <loc>https://www.okotomasyon.com/ar</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.okotomasyon.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.okotomasyon.com/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.okotomasyon.com/az" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-IQ" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="ar-JO" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.okotomasyon.com/fa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.okotomasyon.com/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image><image:loc>https://www.okotomasyon.com/grovia-showcase.png</image:loc><image:title>أتمتة البيوت المحمية - OK Otomasyon</image:title></image:image>
+  </url>
+
+  <url>
+    <loc>https://www.okotomasyon.com/fa</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.okotomasyon.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.okotomasyon.com/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.okotomasyon.com/ru" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.okotomasyon.com/az" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.okotomasyon.com/ar" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.okotomasyon.com/fa" />
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://www.okotomasyon.com/fa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.okotomasyon.com/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image><image:loc>https://www.okotomasyon.com/grovia-showcase.png</image:loc><image:title>اتوماسیون گلخانه - OK Otomasyon</image:title></image:image>
+  </url>
 </urlset>

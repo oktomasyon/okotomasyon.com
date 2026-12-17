@@ -228,9 +228,12 @@
         const weeklyEl = document.getElementById('weeklyVisits');
         const totalEl = document.getElementById('totalVisits');
 
+        const L = document.documentElement.lang || 'tr';
+        const dTxt = { tr: 'Bugün', en: 'Today', ru: 'Сегодня', ar: 'اليوم' }[L] || 'Bugün';
+        const wTxt = { tr: 'Bu Hafta', en: 'This Week', ru: 'На неделе', ar: 'هذا الأسبوع' }[L] || 'Bu Hafta';
         if (liveEl) liveEl.textContent = onlineCount;
-        if (dailyEl) dailyEl.textContent = '📅 ' + (stats.daily || 0) + ' Bugün';
-        if (weeklyEl) weeklyEl.textContent = '📊 ' + (stats.weekly || 0) + ' Bu Hafta';
+        if (dailyEl) dailyEl.textContent = '📅 ' + (stats.daily || 0) + ' ' + dTxt;
+        if (weeklyEl) weeklyEl.textContent = '📊 ' + (stats.weekly || 0) + ' ' + wTxt;
         if (totalEl) totalEl.textContent = (stats.total || 0).toLocaleString('tr-TR');
     }
 
@@ -265,8 +268,11 @@
         const weeklyEl = document.getElementById('weeklyVisits');
         const totalEl = document.getElementById('totalVisits');
 
+        const L = document.documentElement.lang || 'tr';
+        const dTxt = { tr: 'Bugün', en: 'Today', ru: 'Сегодня', ar: 'اليوم' }[L] || 'Bugün';
+        const wTxt = { tr: 'Bu Hafta', en: 'This Week', ru: 'На неделе', ar: 'هذا الأسبوع' }[L] || 'Bu Hafta';
         if (liveEl) liveEl.textContent = '1';
-        if (dailyEl) dailyEl.textContent = '📅 ' + (dailyData[today] || 0) + ' Bugün';
+        if (dailyEl) dailyEl.textContent = '📅 ' + (dailyData[today] || 0) + ' ' + dTxt;
         if (totalEl) totalEl.textContent = total.toLocaleString('tr-TR');
 
         // Haftalık hesapla
@@ -279,7 +285,7 @@
                 const key = d.toISOString().split('T')[0];
                 weeklyTotal += (dailyData[key] || 0);
             }
-            weeklyEl.textContent = '📊 ' + weeklyTotal + ' Bu Hafta';
+            weeklyEl.textContent = '📊 ' + weeklyTotal + ' ' + wTxt;
         }
     }
 
