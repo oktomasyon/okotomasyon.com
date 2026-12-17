@@ -119,6 +119,211 @@ function setLang(lang) {
     }
     renderPage(lang);
     renderCartUI();
+    if (activeBrochureId) {
+        openProductModal(activeBrochureId, false, true);
+    }
+}
+
+const BROCHURE_I18N = {
+    tr: {
+        zoomHint: 'Görseli büyütmek için tıklayın',
+        selectedTitle: 'Seçtiğiniz Opsiyonlar',
+        selectedEmpty: 'Standart paket tüm yazılımla tam gelir. Sağdan opsiyon seçerek teklif listenize ekleyebilirsiniz.',
+        addOption: 'Teklife Ekle',
+        addedOption: 'Seçildi',
+        waSelectedBtn: 'Seçili Opsiyonlarla WhatsApp Teklifi',
+        formQuoteBtn: 'Formdan Teklif İste',
+        printBtn: 'PDF / Yazdır',
+        copyLinkBtn: 'Broşür Linki',
+        linkCopied: 'Link Kopyalandı!',
+        stdHardwareTitle: 'Standart Donanım (Liste Fiyatına Dahil)',
+        optAddableTitle: 'Bu Makineye Eklenebilir Opsiyonel Modüller',
+        openBrochureSuffix: 'Broşürü & Opsiyonlar',
+        stripDesc: 'Her makineyi kendi resmi ve tüm standart/opsiyonel modülleriyle tek ekranda inceleyin; opsiyonları işaretleyip doğrudan teklif oluşturun.'
+    },
+    en: {
+        zoomHint: 'Click image to zoom',
+        selectedTitle: 'Selected Options',
+        selectedEmpty: 'Standard machine includes full software. Select optional modules on the right to add to your quote.',
+        addOption: 'Add to Quote',
+        addedOption: 'Selected',
+        waSelectedBtn: 'WhatsApp Quote with Options',
+        formQuoteBtn: 'Request Form Quote',
+        printBtn: 'PDF / Print',
+        copyLinkBtn: 'Copy Brochure Link',
+        linkCopied: 'Link Copied!',
+        stdHardwareTitle: 'Standard Hardware (Included in List Price)',
+        optAddableTitle: 'Optional Modules Available for This Machine',
+        openBrochureSuffix: 'Brochure & Options',
+        stripDesc: 'Open any machine brochure with its image kept in view, compare standard hardware, tick options and request a custom quote.'
+    },
+    ru: {
+        zoomHint: 'Нажмите на фото для увеличения',
+        selectedTitle: 'Выбранные опции',
+        selectedEmpty: 'Базовый комплект включает полный софт. Выберите опции справа для добавления в запрос.',
+        addOption: 'Добавить в запрос',
+        addedOption: 'Выбрано',
+        waSelectedBtn: 'Запрос в WhatsApp с опциями',
+        formQuoteBtn: 'Запрос через форму',
+        printBtn: 'PDF / Печать',
+        copyLinkBtn: 'Ссылка на брошюру',
+        linkCopied: 'Скопировано!',
+        stdHardwareTitle: 'Стандартная комплектация (в цене)',
+        optAddableTitle: 'Опциональные модули для этой модели',
+        openBrochureSuffix: 'Брошюра и опции',
+        stripDesc: 'Откройте брошюру любой модели с фото машины на экране, отметьте нужные опции и отправьте расчёт.'
+    },
+    ar: {
+        zoomHint: 'انقر للتكبير',
+        selectedTitle: 'الخيارات المحددة',
+        selectedEmpty: 'الباقة القياسية تشمل كامل البرمجيات. حدد الإضافات من الجانب لإضافتها إلى طلب العرض.',
+        addOption: 'أضف للعرض',
+        addedOption: 'محدد',
+        waSelectedBtn: 'طلب عرض واتساب مع الخيارات',
+        formQuoteBtn: 'طلب عبر النموذج',
+        printBtn: 'PDF / طباعة',
+        copyLinkBtn: 'نسخ رابط الكتالوج',
+        linkCopied: 'تم النسخ!',
+        stdHardwareTitle: 'المواصفات القياسية (مشمولة بالسعر)',
+        optAddableTitle: 'الوحدات الاختيارية المتاحة لهذه الآلة',
+        openBrochureSuffix: 'الكتالوج والخيارات',
+        stripDesc: 'افتح الكتالوج الرقمي لأي آلة مع بقاء صورتها أمامك وحدد الخيارات المطلوبة لطلب عرض سعر مباشر.'
+    },
+    fa: {
+        zoomHint: 'برای بزرگ‌نمایی کلیک کنید',
+        selectedTitle: 'آپشن‌های انتخاب‌شده',
+        selectedEmpty: 'بسته استاندارد شامل نرم‌افزار کامل است. برای افزودن به استعلام، آپشن‌ها را انتخاب کنید.',
+        addOption: 'افزودن به استعلام',
+        addedOption: 'انتخاب شد',
+        waSelectedBtn: 'استعلام واتساپ با آپشن‌ها',
+        formQuoteBtn: 'درخواست از طریق فرم',
+        printBtn: 'PDF / چاپ',
+        copyLinkBtn: 'کپی لینک کاتالوگ',
+        linkCopied: 'لینک کپی شد!',
+        stdHardwareTitle: 'تجهیزات استاندارد (شامل قیمت لیست)',
+        optAddableTitle: 'ماژول‌های اختیاری قابل افزودن به این دستگاه',
+        openBrochureSuffix: 'کاتالوگ و آپشن‌ها',
+        stripDesc: 'کاتالوگ دیجیتال هر دستگاه را با تصویر ثابت آن باز کنید، آپشن‌ها را تیک بزنید و مستقیم پیش‌فاکتور بگیرید.'
+    },
+    az: {
+        zoomHint: 'Böyütmək üçün klikləyin',
+        selectedTitle: 'Seçilmiş Opsionlar',
+        selectedEmpty: 'Standart paket tam proqramla gəlir. Təklifə əlavə etmək üçün sağdan opsionları seçin.',
+        addOption: 'Təklifə Əlavə Et',
+        addedOption: 'Seçildi',
+        waSelectedBtn: 'Seçilmiş Opsionlarla WhatsApp Təklifi',
+        formQuoteBtn: 'Formdan Təklif İstə',
+        printBtn: 'PDF / Çap Et',
+        copyLinkBtn: 'Broşür Linki',
+        linkCopied: 'Link Kopyalandı!',
+        stdHardwareTitle: 'Standart Avadanlıq (Siyahı Qiymətinə Daxil)',
+        optAddableTitle: 'Bu Aparata Əlavə Oluna Bilən Opsional Modullar',
+        openBrochureSuffix: 'Broşür və Opsionlar',
+        stripDesc: 'İstənilən aparatın rəqəmsal broşürünü şəkli gözünüzün önündə qalaraq açın, opsionları seçin və birbaşa təklif yaradın.'
+    }
+};
+
+let activeBrochureId = null;
+const selectedBrochureOpts = new Set();
+
+function buildBrochureWaUrl(p, L) {
+    const opts = (SITE.optionalModules && SITE.optionalModules[L]) || [];
+    const chosen = [...selectedBrochureOpts].map(i => opts[i]?.title).filter(Boolean);
+    const optText = chosen.length ? ` | Opsiyonlar: ${chosen.join(', ')}` : '';
+    const msg = `${p.name} (${p.price})${optText} — teknik bilgi ve proje teklifi almak istiyorum.`;
+    return `https://wa.me/905334947193?text=${encodeURIComponent(msg)}`;
+}
+
+function updateBrochureSelectionUI() {
+    const L = currentLang;
+    const bi = BROCHURE_I18N[L] || BROCHURE_I18N.tr;
+    const prods = getProductsList();
+    const p = prods.find(item => item.id === activeBrochureId);
+    if (!p) return;
+
+    const opts = (SITE.optionalModules && SITE.optionalModules[L]) || [];
+    const chosenIdx = [...selectedBrochureOpts].filter(i => opts[i] && !opts[i].isStandard);
+
+    const summaryEl = document.getElementById('pmSelectedSummary');
+    if (summaryEl) {
+        if (chosenIdx.length === 0) {
+            summaryEl.innerHTML = `<p class="pm-sel-empty">${bi.selectedEmpty}</p>`;
+        } else {
+            summaryEl.innerHTML = `
+                <div class="pm-sel-chips">
+                    ${chosenIdx.map(idx => `<span class="pm-sel-chip">${opts[idx].icon} ${opts[idx].title} <button type="button" onclick="toggleBrochureOption(${idx})" aria-label="✕">✕</button></span>`).join('')}
+                </div>`;
+        }
+    }
+
+    const waBtn = document.getElementById('pmWaBtn');
+    if (waBtn) {
+        waBtn.href = buildBrochureWaUrl(p, L);
+    }
+
+    document.querySelectorAll('.pm-opt-card[data-opt-idx]').forEach(card => {
+        const idx = parseInt(card.dataset.optIdx, 10);
+        const isOn = selectedBrochureOpts.has(idx);
+        card.classList.toggle('pm-opt-selected', isOn);
+        const btn = card.querySelector('.pm-opt-toggle');
+        if (btn) {
+            btn.classList.toggle('active', isOn);
+            btn.textContent = isOn ? `✓ ${bi.addedOption}` : `+ ${bi.addOption}`;
+        }
+    });
+}
+
+function toggleBrochureOption(idx) {
+    if (selectedBrochureOpts.has(idx)) {
+        selectedBrochureOpts.delete(idx);
+    } else {
+        selectedBrochureOpts.add(idx);
+    }
+    updateBrochureSelectionUI();
+}
+
+function copyBrochureLink(id) {
+    const L = currentLang;
+    const bi = BROCHURE_I18N[L] || BROCHURE_I18N.tr;
+    const url = location.protocol === 'file:'
+        ? `${location.href.split('?')[0]}?model=${id}`
+        : `${location.origin}${location.pathname}?model=${id}`;
+    const btn = document.getElementById('pmCopyBtn');
+    const markDone = () => {
+        if (!btn) return;
+        const orig = btn.dataset.orig || btn.textContent;
+        btn.dataset.orig = orig;
+        btn.textContent = `✓ ${bi.linkCopied}`;
+        setTimeout(() => { btn.textContent = orig; }, 2200);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(markDone).catch(markDone);
+    } else {
+        markDone();
+    }
+}
+
+function requestBrochureFormQuote(id) {
+    const L = currentLang;
+    const prods = getProductsList();
+    const p = prods.find(item => item.id === id);
+    const opts = (SITE.optionalModules && SITE.optionalModules[L]) || [];
+    const chosen = [...selectedBrochureOpts].map(i => opts[i]?.title).filter(Boolean);
+    closeProductModal();
+    const sec = document.getElementById('iletisim');
+    if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => {
+        const form = document.getElementById('contactForm');
+        if (!form || !p) return;
+        const sel = form.querySelector('select[name="alan"]');
+        if (sel) sel.value = 'sulama';
+        const ta = form.querySelector('textarea[name="mesaj"]');
+        if (ta) {
+            const optPart = chosen.length ? `\nOpsiyonlar: ${chosen.join(', ')}` : '';
+            ta.value = `${p.name} (${p.price})${optPart}\n`;
+            ta.focus();
+        }
+    }, 350);
 }
 
 function renderCartLabels(L) {
@@ -300,19 +505,19 @@ function renderProducts(L) {
         const delays = ['', '', 'delay-2', 'delay-3'];
         const specKeys = p.specLabels || [];
         return `<div class="product-card ${wideClass} reveal-up ${delays[i] || ''}">
-            <div class="product-img-wrap">
+            <div class="product-img-wrap" onclick="openProductModal('${p.id}')" style="cursor:pointer" title="${p.name} — ${ps.detailBtn}">
                 <img src="${p.image}" alt="${p.name}">
                 <span class="product-badge ${badgeClass}">${p.badge[L]}</span>
             </div>
             <div class="product-body">
                 <div class="product-main-col">
                     <div class="product-std-badge">✓ ${ps.standardTitle}</div>
-                    <h3>${p.name}</h3>
+                    <h3 onclick="openProductModal('${p.id}')" style="cursor:pointer">${p.name}</h3>
                     <p class="product-tagline">${p.tagline[L]}</p>
                     <ul class="product-specs">
                         ${(p.specs[L] || []).map((s, j) => `<li><strong>${ps[specKeys[j]] || ''}:</strong> ${s}</li>`).join('')}
                     </ul>
-                    <a href="#opsiyonel-moduller" class="product-opt-link">${ps.optionalShort}</a>
+                    <button type="button" class="product-opt-link" onclick="openProductModal('${p.id}', true)">${ps.optionalShort.replace('↓', '↗')}</button>
                 </div>
                 <div class="product-footer">
                     <div class="product-price">${p.price} <span>${ps.exVat}</span></div>
@@ -327,6 +532,7 @@ function renderProducts(L) {
 
     const optBox = document.getElementById('sharedOptionsBox');
     const opts = SITE.optionalModules && SITE.optionalModules[L];
+    const bi = BROCHURE_I18N[L] || BROCHURE_I18N.tr;
     if (optBox && opts) {
         optBox.setAttribute('id', 'sharedOptionsBox');
         optBox.innerHTML = `
@@ -337,40 +543,23 @@ function renderProducts(L) {
                     <p>${ps.softwareBannerDesc}</p>
                 </div>
             </div>
-            <div class="shared-options-header" id="opsiyonel-moduller">
-                <h3>${ps.optionalTitle}</h3>
-                <span class="opt-price-pill">${ps.modalOptBadge}</span>
-            </div>
-            <p class="shared-options-note">${ps.optionalNote}</p>
-            <div class="shared-options-grid">
-                ${opts.map(o => `
-                    <div class="opt-mod-card ${o.isStandard ? 'opt-mod-card-wide' : ''}">
-                        <div class="opt-mod-top">
-                            <div class="opt-mod-title-wrap">
-                                <span class="opt-mod-icon">${o.icon}</span>
-                                <div>
-                                    <h4>${o.title}</h4>
-                                    <p class="opt-mod-fullname">${o.fullName}</p>
-                                </div>
-                            </div>
-                            <span class="${o.isStandard ? 'opt-badge-std' : 'opt-badge-opt'}">${o.isStandard ? ps.optStdTag : ps.optOptTag}</span>
-                        </div>
-                        <div class="opt-mod-what">
-                            <strong>${ps.optWhatLabel}:</strong> ${o.what}
-                        </div>
-                        <div class="opt-mod-benefit">
-                            <strong>✓ ${ps.optBenefitLabel}:</strong> ${o.benefit}
-                        </div>
-                    </div>`).join('')}
-            </div>
-            <div class="shared-options-cta">
-                <div>
-                    <h4>${ps.optCtaTitle}</h4>
-                    <p>${ps.optCtaDesc}</p>
+            <div class="shared-brochure-strip" id="opsiyonel-moduller">
+                <div class="sbs-head">
+                    <div>
+                        <h3>${ps.optionalTitle}</h3>
+                        <p>${bi.stripDesc}</p>
+                    </div>
+                    <span class="opt-price-pill">${ps.modalOptBadge}</span>
                 </div>
-                <div class="soc-actions">
-                    <a href="#iletisim" class="btn-primary">${ps.optCtaBtn}</a>
-                    <a href="https://wa.me/905334947193?text=${encodeURIComponent('Sulama makinesi ve Radyasyon/VPD/DLI/Solüsyon Tankı opsiyonları hakkında teklif almak istiyorum.')}" target="_blank" class="btn-outline">💬 ${ps.whatsappBtn}</a>
+                <div class="sbs-models-grid">
+                    ${prods.map(m => `
+                        <button type="button" class="sbs-model-btn" onclick="openProductModal('${m.id}', true)">
+                            <img src="${m.image}" alt="${m.name}" width="54" height="54" loading="lazy">
+                            <div>
+                                <strong>${m.name}</strong>
+                                <span>${m.price} · ${bi.openBrochureSuffix} →</span>
+                            </div>
+                        </button>`).join('')}
                 </div>
             </div>`;
     }
@@ -476,65 +665,176 @@ function renderGrovia(L) {
         </div>`;
 }
 
-// ─── ÜRÜN TEKNİK DETAY MODALI ───
-function openProductModal(id) {
+// ─── TAM EKRAN DİJİTAL MAKİNE BROŞÜRÜ & OPSİYON YAPILANDIRICI ───
+function openProductModal(id, focusOptions = false, skipHistory = false) {
     const L = currentLang;
     const ps = SITE.productsSection[L];
+    const bi = BROCHURE_I18N[L] || BROCHURE_I18N.tr;
     const prods = getProductsList();
     const p = prods.find(item => item.id === id);
     const overlay = document.getElementById('productModalOverlay');
     const modal = document.getElementById('productModal');
     if (!p || !overlay || !modal) return;
 
+    activeBrochureId = p.id;
+    if (!skipHistory && location.protocol !== 'file:' && window.history && window.history.pushState) {
+        const sp = new URLSearchParams(location.search);
+        if (sp.get('model') !== p.id) {
+            sp.set('model', p.id);
+            const nextUrl = `${location.pathname}?${sp.toString()}`;
+            window.history.pushState({ model: p.id }, '', nextUrl);
+        }
+    }
+
     const opts = (SITE.optionalModules && SITE.optionalModules[L]) || [];
+    const stdOpts = opts.map((o, idx) => ({ o, idx })).filter(x => x.o.isStandard);
+    const addOpts = opts.map((o, idx) => ({ o, idx })).filter(x => !x.o.isStandard);
     const specKeys = p.specLabels || [];
+    const badgeClass = p.id === 'promix' ? 'badge-popular' : p.id === 'promax' ? 'badge-pro' : p.id === 'alp2017' ? 'badge-flagship' : '';
+
+    modal.className = 'product-modal pm-brochure';
     modal.innerHTML = `
-        <button type="button" class="pm-close" onclick="closeProductModal()" aria-label="${ps.modalClose}">✕</button>
-        <div class="pm-head">
-            <img src="${p.image}" alt="${p.name}" class="pm-img">
-            <div>
+        <div class="pm-topbar">
+            <div class="pm-model-tabs" role="tablist">
+                ${prods.map(m => `<button type="button" role="tab" aria-selected="${m.id === p.id}" class="pm-model-tab ${m.id === p.id ? 'active' : ''}" onclick="openProductModal('${m.id}', false, false)">${m.name}</button>`).join('')}
+            </div>
+            <div class="pm-top-tools">
+                <button type="button" class="pm-tool-btn" id="pmCopyBtn" onclick="copyBrochureLink('${p.id}')">🔗 ${bi.copyLinkBtn}</button>
+                <button type="button" class="pm-tool-btn" onclick="window.print()">🖨️ ${bi.printBtn}</button>
+                <button type="button" class="pm-close" onclick="closeProductModal()" aria-label="${ps.modalClose}">✕</button>
+            </div>
+        </div>
+
+        <div class="pm-catalog-layout">
+            <aside class="pm-left-col">
+                <div class="pm-hero-img-wrap" title="${bi.zoomHint}">
+                    <img src="${p.image}" alt="${p.name}" class="pm-hero-img">
+                    <span class="product-badge ${badgeClass}">${p.badge[L]}</span>
+                    <span class="pm-zoom-pill">🔍</span>
+                </div>
                 <span class="pm-std-pill">✓ ${ps.modalStdBadge}</span>
                 <h3>${p.name}</h3>
                 <p class="pm-tagline">${p.tagline[L]}</p>
                 <div class="pm-price">${p.price} <span>${ps.exVat}</span></div>
-            </div>
-        </div>
-        <div class="pm-body">
-            <div class="pm-col">
-                <h4>${ps.standardTitle}</h4>
-                <ul class="pm-list">
-                    ${(p.specs[L] || []).map((s, j) => `<li><strong>${ps[specKeys[j]] || ''}:</strong> ${s}</li>`).join('')}
-                </ul>
-                <div class="pm-software-note">
-                    <strong>${ps.softwareBannerTitle}</strong>
-                    <p>${ps.softwareBannerDesc}</p>
+
+                <div class="pm-selected-box">
+                    <div class="pm-sel-head">
+                        <strong>${bi.selectedTitle}</strong>
+                        <span class="opt-price-pill">${ps.modalOptBadge}</span>
+                    </div>
+                    <div id="pmSelectedSummary"></div>
                 </div>
-            </div>
-            <div class="pm-col">
-                <div class="pm-opt-head">
-                    <h4>${ps.optionalTitle}</h4>
-                    <span class="opt-price-pill">${ps.modalOptBadge}</span>
+
+                <div class="pm-left-actions">
+                    <a id="pmWaBtn" href="${buildBrochureWaUrl(p, L)}" target="_blank" class="btn-primary pm-wa-btn">💬 ${bi.waSelectedBtn}</a>
+                    <button type="button" class="btn-detail-modal pm-form-btn" onclick="requestBrochureFormQuote('${p.id}')">📩 ${bi.formQuoteBtn}</button>
+                    <button type="button" class="add-to-cart-btn pm-cart-btn" onclick="closeProductModal(); addToCart('${p.name.replace(/'/g, "\\'")}','${p.price}')">${ps.addCart}</button>
                 </div>
-                <p class="pm-opt-note">${ps.optionalNote}</p>
-                <ul class="pm-opt-list">
-                    ${opts.map(o => `<li><span>${o.icon}</span><div><strong>${o.title} <em class="pm-tag-inline">(${o.isStandard ? ps.optStdTag : ps.optOptTag})</em></strong><small class="pm-opt-full">${o.fullName}</small><small>${o.what}</small><small class="pm-opt-ben">✓ ${o.benefit}</small></div></li>`).join('')}
-                </ul>
+            </aside>
+
+            <div class="pm-right-col" id="pmRightCol">
+                <section class="pm-section">
+                    <div class="pm-sec-head">
+                        <h4>⚙️ ${bi.stdHardwareTitle}</h4>
+                    </div>
+                    <div class="pm-specs-grid">
+                        ${(p.specs[L] || []).map((s, j) => `
+                            <div class="pm-spec-tile">
+                                <span class="pm-spec-lbl">${ps[specKeys[j]] || ''}</span>
+                                <strong>${s}</strong>
+                            </div>`).join('')}
+                    </div>
+                    <div class="pm-software-note">
+                        <strong>🚀 ${ps.softwareBannerTitle}</strong>
+                        <p>${ps.softwareBannerDesc}</p>
+                    </div>
+                </section>
+
+                ${stdOpts.length ? `
+                <section class="pm-section">
+                    ${stdOpts.map(({ o }) => `
+                        <div class="opt-mod-card opt-mod-card-wide pm-std-soft-card">
+                            <div class="opt-mod-top">
+                                <div class="opt-mod-title-wrap">
+                                    <span class="opt-mod-icon">${o.icon}</span>
+                                    <div>
+                                        <h4>${o.title}</h4>
+                                        <p class="opt-mod-fullname">${o.fullName}</p>
+                                    </div>
+                                </div>
+                                <span class="opt-badge-std">${ps.optStdTag}</span>
+                            </div>
+                            <div class="opt-mod-what"><strong>${ps.optWhatLabel}:</strong> ${o.what}</div>
+                            <div class="opt-mod-benefit"><strong>✓ ${ps.optBenefitLabel}:</strong> ${o.benefit}</div>
+                        </div>`).join('')}
+                </section>` : ''}
+
+                <section class="pm-section" id="pmOptionsAnchor">
+                    <div class="pm-opt-head">
+                        <h4>➕ ${bi.optAddableTitle}</h4>
+                        <span class="opt-price-pill">${ps.modalOptBadge}</span>
+                    </div>
+                    <p class="pm-opt-note">${ps.optionalNote}</p>
+                    <div class="pm-opts-cards">
+                        ${addOpts.map(({ o, idx }) => `
+                            <div class="pm-opt-card ${selectedBrochureOpts.has(idx) ? 'pm-opt-selected' : ''}" data-opt-idx="${idx}">
+                                <div class="pm-opt-card-top">
+                                    <div class="pm-opt-title-wrap">
+                                        <span class="pm-opt-icon">${o.icon}</span>
+                                        <div>
+                                            <h5>${o.title}</h5>
+                                            <small class="pm-opt-full">${o.fullName}</small>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="pm-opt-toggle ${selectedBrochureOpts.has(idx) ? 'active' : ''}" onclick="toggleBrochureOption(${idx})">${selectedBrochureOpts.has(idx) ? '✓ ' + bi.addedOption : '+ ' + bi.addOption}</button>
+                                </div>
+                                <p class="pm-opt-what"><strong>${ps.optWhatLabel}:</strong> ${o.what}</p>
+                                <p class="pm-opt-ben"><strong>✓ ${ps.optBenefitLabel}:</strong> ${o.benefit}</p>
+                            </div>`).join('')}
+                    </div>
+                </section>
             </div>
-        </div>
-        <div class="pm-actions">
-            <a href="https://wa.me/905334947193?text=${encodeURIComponent(p.name + ' standart ve opsiyonel özellikleri hakkında teklif almak istiyorum.')}" target="_blank" class="btn-outline">💬 ${ps.whatsappBtn}</a>
-            <button type="button" class="btn-primary" onclick="closeProductModal(); addToCart('${p.name.replace(/'/g, "\\'")}','${p.price}')">${ps.addCart}</button>
         </div>`;
 
     overlay.classList.add('active');
     document.body.style.overflow = 'hidden';
+    updateBrochureSelectionUI();
+
+    const rightCol = document.getElementById('pmRightCol');
+    if (rightCol) {
+        if (focusOptions) {
+            const anchor = document.getElementById('pmOptionsAnchor');
+            if (anchor) setTimeout(() => anchor.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+        } else {
+            rightCol.scrollTop = 0;
+        }
+    }
 }
 
-function closeProductModal() {
+function closeProductModal(fromPopState = false) {
+    activeBrochureId = null;
     const overlay = document.getElementById('productModalOverlay');
     if (overlay) overlay.classList.remove('active');
     document.body.style.overflow = '';
+    if (!fromPopState && location.protocol !== 'file:' && window.history && window.history.replaceState) {
+        const sp = new URLSearchParams(location.search);
+        if (sp.has('model')) {
+            sp.delete('model');
+            const qs = sp.toString();
+            const nextUrl = location.pathname + (qs ? '?' + qs : '') + location.hash;
+            window.history.replaceState(null, '', nextUrl);
+        }
+    }
 }
+
+window.addEventListener('popstate', () => {
+    const m = new URLSearchParams(location.search).get('model');
+    if (m && getProductsList().some(x => x.id === m)) {
+        openProductModal(m, false, true);
+    } else if (activeBrochureId) {
+        closeProductModal(true);
+    }
+});
 
 // ─── AGRINEXUS ───
 function renderAgriNexus(L) {
@@ -918,6 +1218,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // İlk render
     renderPage(currentLang);
 
+    // URL'de ?model=... varsa ilgili makine broşürünü doğrudan aç
+    const initialModel = new URLSearchParams(window.location.search).get('model');
+    if (initialModel && getProductsList().some(x => x.id === initialModel)) {
+        openProductModal(initialModel, false, true);
+    }
+
     // TCMB döviz kurunu çek ve fiyatları güncelle
     fetchTCMBKur();
 });
@@ -1082,12 +1388,12 @@ document.addEventListener('DOMContentLoaded', () => {
         var img = e.target;
         if (img.tagName !== 'IMG') return;
 
-        var wrap = img.closest('.product-img-wrap, .climate-product-img, .sensor-card-img');
+        var wrap = img.closest('.pm-hero-img-wrap, .climate-product-img, .sensor-card-img');
         if (!wrap) return;
 
         e.preventDefault();
         var title = '';
-        var card = img.closest('.product-card, .climate-product-card, .sensor-card');
+        var card = img.closest('.pm-left-col, .climate-product-card, .sensor-card');
         if (card) {
             var h3 = card.querySelector('h3');
             if (h3) title = h3.textContent;
