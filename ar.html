@@ -53,32 +53,83 @@
 
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "أتمتة البيوت المحمية، آلات الري والتسميد وGROVIA — OK Otomasyon",
+      "url": "https://www.okotomasyon.com/ar",
+      "inLanguage": "ar",
+      "publisher": {
+        "@type": "Organization",
+        "name": "OK Otomasyon",
+        "url": "https://www.okotomasyon.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
         {
-          "@type": "WebPage",
-          "name": "أتمتة البيوت المحمية، آلات الري والتسميد وGROVIA — OK Otomasyon",
-          "url": "https://www.okotomasyon.com/ar",
-          "inLanguage": "ar",
-          "publisher": { "@type": "Organization", "name": "OK Otomasyon", "url": "https://www.okotomasyon.com" }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://www.okotomasyon.com/"
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://www.okotomasyon.com/" },
-            { "@type": "ListItem", "position": 2, "name": "العربية (الشرق الأوسط وشمال أفريقيا)", "item": "https://www.okotomasyon.com/ar" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "العربية (الشرق الأوسط وشمال أفريقيا)",
+          "item": "https://www.okotomasyon.com/ar"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ما هي المواصفات القياسية والخيارات المتاحة في آلات الري والتسميد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تأتي MİNİMİX وPROMİX بـ 2+1 قناة وPROMAX بـ 4+1 قناة مع 8 صمامات ومضخة ري ومضخة تسميد قياسياً، بينما تأتي ALP 2017 بمضختي ري Inline و4+1 قناة و8 صمامات. الري بالإشعاع، VPD، DLI، الصرف المغلق وإدارة حتى 16 خزان محلول متاحة كخيارات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تختلف قدرات البرمجيات بين الموديلات الاقتصادية والكبيرة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. جميع آلاتنا من MİNİMİX إلى ALP 2017 وGROVIA تعمل بنفس البرنامج الكامل مع PID Auto-Tune وتحكم PC وAndroid APK."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف تعمل خلية الأتمتة المعيارية GROVIA؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بفضل اللوحة الموحدة ARM ومعالج الشبكة، يمكن تركيبها داخل آلات الري، أو تشغيلها كوحدة تحكم مناخ مستقلة، أو الجمع بين الري والمناخ في لوحة واحدة وتوسيعها عبر وحدات I/O موزعة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يوجد اشتراك شهري للتحكم عن بُعد والتصدير للدول العربية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا توجد أي رسوم اشتراك شهرية لـ Windows أو Linux أو Web أو Android APK. نصدّر مباشرة من مصنعنا في أنطاليا إلى العراق والسعودية والإمارات ومصر والأردن وشمال أفريقيا."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218a">
-    <link rel="preload" href="siteData.js?v=20261218a" as="script">
-    <link rel="preload" href="script.js?v=20261218a" as="script">
+    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="preload" href="siteData.js?v=20261218b" as="script">
+    <link rel="preload" href="script.js?v=20261218b" as="script">
     <script>window.OK_INITIAL_LANG = 'ar';</script>
 </head>
 
@@ -120,7 +171,15 @@
     <!-- HERO -->
     <section class="hero">
         <div class="hero-inner">
-            <div class="hero-content reveal-up" id="heroContent"></div>
+            <div class="hero-content reveal-up" id="heroContent">
+        <p class="hero-eyebrow">منذ عام 2000 — تقنيات الدفيئات الذكية مباشرة من المصنع</p>
+        <h1>تقنية عالمية.<br><span class="text-accent">بسعر المصنع.</span></h1>
+        <p class="hero-desc">من آلات الري والتسميد إلى خلية الأتمتة GROVIA وأنظمة المناخ، نصمم جميع الأجهزة والبرمجيات داخلياً. تحكم PID Auto-Tune، الإشعاع، VPD، DLI، والتحكم عبر الكمبيوتر وتطبيق Android APK دون اشتراكات شهرية.</p>
+        <div class="hero-buttons">
+            <a href="#urunler" class="btn-primary">استكشف الآلات</a>
+            <a href="#grovia" class="btn-outline">اكتشف GROVIA</a>
+            <a href="#iletisim" class="btn-ghost-link">← اطلب عرض سعر</a>
+        </div></div>
             <div class="hero-visual reveal-up delay-1">
                 <img src="smart-greenhouse.png" alt="Akıllı Sera Otomasyon Sistemi - Sulama ve Gübreleme Makinesi" class="hero-img" width="600" height="400">
             </div>
@@ -129,13 +188,36 @@
 
     <!-- STATS -->
     <section class="stats">
-        <div class="stats-inner" id="statsInner"></div>
+        <div class="stats-inner" id="statsInner">
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="25" data-suffix="+">25+</div>
+            <div class="stat-label">سنوات الخبرة</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="500" data-suffix="+">500+</div>
+            <div class="stat-label">المشاريع المكتملة</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="120" data-suffix="+">120+</div>
+            <div class="stat-label">العملاء النشطون</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="7" data-suffix="">7</div>
+            <div class="stat-label">دول الخدمة</div>
+        </div></div>
     </section>
 
     <!-- HAKKIMIZDA -->
     <section id="hakkimizda" class="section">
         <div class="about-grid">
-            <div class="about-content reveal-up" id="aboutContent"></div>
+            <div class="about-content reveal-up" id="aboutContent">
+        <p class="section-eyebrow">الشركة</p>
+        <h2>شريك الحلول<br><span class="text-accent">الهندسية</span></h2>
+        <p>منذ عام 2000، ننفذ مشاريع أتمتة مفتاحية زراعية وصناعية. جميع أنظمة الري والتسميد والتحكم بالمناخ وSCADA مصممة ومُصنعة بفريق البحث والتطوير الخاص بنا.</p>
+        <p>دون الاعتماد على الحلول الجاهزة، نهندس كل مشروع خصيصاً لدفيئة العميل وظروف إنتاجه. من مركزنا في أنطاليا نخدم تركيا و7 دول مختلفة.</p>
+        <div class="about-features">
+            <div class="about-feature"><div class="feature-icon">🔬</div><div><h4>بحث وتطوير وإنتاج خاص</h4><p>جميع الأجهزة والبرمجيات مصممة ومنتجة داخلياً</p></div></div><div class="about-feature"><div class="feature-icon">⚡</div><div><h4>مشاريع مفتاحية</h4><p>خدمة كاملة من التصميم إلى التركيب والصيانة</p></div></div><div class="about-feature"><div class="feature-icon">🌍</div><div><h4>خبرة دولية</h4><p>مشاريع أتمتة دفيئات مكتملة بنجاح في 7 دول</p></div></div>
+        </div></div>
             <div class="about-visual reveal-up delay-1">
                 <img src="smart-greenhouse.png" alt="OK Otomasyon - 25 Yıllık Sera Otomasyon Deneyimi" width="600" height="400" loading="lazy">
             </div>
@@ -144,26 +226,95 @@
 
     <!-- NEDEN OK OTOMASYON (DEĞER & İKNA) -->
     <section id="neden-ok" class="section section-value">
-        <div class="section-header reveal-up" id="valueHeader"></div>
-        <div class="value-compare-grid" id="valueGrid"></div>
+        <div class="section-header reveal-up" id="valueHeader"><p class="section-eyebrow">لماذا OK Otomasyon؟</p><h2>قوة الأنظمة العالمية.<br><span class="text-accent">بسعر المصنع المباشر.</span></h2><p class="section-desc">نقدم هندسة الأتمتة المتقدمة التي تنافس كبرى الشركات العالمية بإنتاج محلي في أنطاليا، وتسعير شفاف، ودون أي رسوم اشتراك سنوية.</p></div>
+        <div class="value-compare-grid" id="valueGrid"><div class="value-card reveal-up visible"><div class="value-icon">🧠</div><h3>نفس البرمجيات الكاملة لكل الآلات</h3><p>من MİNİMİX إلى ALP 2017 وGROVIA، لا يتم تقليص قدرات البرمجيات أبداً؛ يتغير فقط التصميم الهيدروليكي.</p></div><div class="value-card reveal-up visible"><div class="value-icon">🧾</div><h3>باقة قياسية واضحة وإضافات اختيارية</h3><p>المواصفات القياسية محددة بالسعر بوضوح. أضف الإشعاع أو DLI أو VPD أو الصرف أو تعدد الخزانات حسب حاجتك فقط.</p></div><div class="value-card reveal-up visible"><div class="value-icon">📱</div><h3>تحكم HMI VNC + كمبيوتر + Android APK</h3><p>إضافةً إلى HMI VNC، تحكم بالدفيئة مباشرة عبر برنامج الكمبيوتر والويب المدمج وتطبيق Android APK مجاناً بلا اشتراكات.</p></div><div class="value-card reveal-up visible"><div class="value-icon">🏭</div><h3>26 عاماً من التصنيع والدعم الميداني</h3><p>سعر المصنع المباشر، دعم هندسي مباشر، قطع غيار متوفرة، وأكثر من 500 مشروع منجز في 7 دول.</p></div></div>
     </section>
 
     <!-- ÜRÜNLER -->
     <section id="urunler" class="section section-gray">
-        <div class="section-header reveal-up" id="productsHeader"></div>
-        <div class="products-grid" id="productsGrid"></div>
-        <div class="shared-options-box reveal-up" id="sharedOptionsBox"></div>
+        <div class="section-header reveal-up" id="productsHeader"><p class="section-eyebrow">عائلة المنتجات</p><h2>آلات الري<br><span class="text-accent">والتسميد</span></h2><p class="section-desc">في جميع آلاتنا، ورغم اختلاف السعة الهيدروليكية، تمتلك البرمجيات نفس القدرة الكاملة: تحكم PID + Auto-Tune، شاشة HMI VNC، وبرنامج الكمبيوتر وتطبيق Android APK.</p><a href="/sera-sulama-makinesi" class="section-guide-link">التفاصيل الفنية →</a></div>
+        <div class="products-grid" id="productsGrid"><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="minimix.png" alt="MİNİMİX" width="320" height="240" loading="lazy"><span class="product-badge ">المستوى الأساسي</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ الباقة القياسية (مشمولة بالسعر)</div>
+                    <h3>MİNİMİX</h3>
+                    <p class="product-tagline">آلة ري وتسميد مدمجة — البرمجيات الكاملة قياسياً</p>
+                    <ul class="product-specs"><li><strong>السعة:</strong> 30 م³/ساعة عند 2 بار</li><li><strong>قنوات التسميد:</strong> 2+1 قناة جرعات قياسية</li><li><strong>المضخات والصمامات:</strong> 8 صمامات + مضخة ري + مضخة تسميد</li><li><strong>الضغط:</strong> نطاق عمل حتى 4 بار</li><li><strong>الهيكل:</strong> مضخة وهيكل كروم</li><li><strong>التوصيل:</strong> نظام توصيل bypass</li><li><strong>البرمجيات الموحدة:</strong> PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$5,000 USD</div></div>
+            </div>
+        </div><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="promix.png" alt="PROMİX" width="320" height="240" loading="lazy"><span class="product-badge badge-popular">الأكثر شعبية</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ الباقة القياسية (مشمولة بالسعر)</div>
+                    <h3>PROMİX</h3>
+                    <p class="product-tagline">آلة ري وتسميد احترافية — مع خزان خلط</p>
+                    <ul class="product-specs"><li><strong>السعة:</strong> 85 م³/ساعة عند 2 بار</li><li><strong>قنوات التسميد:</strong> 2+1 قناة جرعات قياسية</li><li><strong>المضخات والصمامات:</strong> 8 صمامات + مضخة ري + مضخة تسميد</li><li><strong>الضغط:</strong> نطاق عمل حتى 5 بار</li><li><strong>الهيكل:</strong> هيكل كروم كامل</li><li><strong>التوصيل:</strong> Bypass + خزان خلط</li><li><strong>البرمجيات الموحدة:</strong> PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$7,200 USD</div></div>
+            </div>
+        </div><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="promax.png" alt="PROMAX" width="320" height="240" loading="lazy"><span class="product-badge badge-pro">سعة عالية</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ الباقة القياسية (مشمولة بالسعر)</div>
+                    <h3>PROMAX</h3>
+                    <p class="product-tagline">آلة صناعية 4+1 عالية السعة</p>
+                    <ul class="product-specs"><li><strong>السعة:</strong> سعة تدفق صناعية عالية</li><li><strong>قنوات التسميد:</strong> 4+1 قناة جرعات قياسية</li><li><strong>المضخات والصمامات:</strong> 8 صمامات + مضخة ري + مضخة تسميد</li><li><strong>الضغط:</strong> ضغط عالي للعمل المستمر</li><li><strong>الهيكل:</strong> هيكل صناعي كروم كامل</li><li><strong>التوصيل:</strong> Bypass + خلط + متعدد الخطوط</li><li><strong>البرمجيات الموحدة:</strong> PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$8,950 USD</div></div>
+            </div>
+        </div><div class="product-card product-card-wide reveal-up visible">
+            <div class="product-img-wrap"><img src="alp2017.png" alt="ALP 2017" width="320" height="240" loading="lazy"><span class="product-badge badge-flagship">الرائد — Inline</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ الباقة القياسية (مشمولة بالسعر)</div>
+                    <h3>ALP 2017</h3>
+                    <p class="product-tagline">نظام ري وتسميد صناعي Inline بمضختين قياسيتين</p>
+                    <ul class="product-specs"><li><strong>السعة:</strong> أقصى تدفق صناعي لمشاريع الدفيئات الكبيرة</li><li><strong>قنوات التسميد:</strong> 4+1 قناة جرعات أوتوماتيكية قياسية</li><li><strong>المضخات والصمامات:</strong> Inline مضختا ري (2 مضخة) + 1 مضخة تسميد + 8 صمامات قياسياً</li><li><strong>الهيكل:</strong> بنية كروم صناعية متكاملة</li><li><strong>البرمجيات الموحدة:</strong> PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK + SCADA</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$18,000 USD</div></div>
+            </div>
+        </div></div>
+        <div class="shared-options-box reveal-up" id="sharedOptionsBox">
+        <div class="shared-software-banner"><div class="ssb-icon">🚀</div><div><h4>نفس القدرات البرمجية الكاملة مهما اختلف التصميم الهيدروليكي</h4><p>تستخدم أنظمة MİNİMİX وPROMİX وPROMAX وALP 2017 وGROVIA نفس نواة التحكم الذكية دون أي قيود برمجية.</p></div></div>
+        <div class="shared-brochure-strip" id="opsiyonel-moduller">
+            <div class="sbs-head"><div><h3>القدرات المتقدمة والوحدات الاختيارية</h3><p>المواصفات القياسية مشمولة بالسعر أعلاه، أما الوحدات الاختيارية التالية فتُضاف حسب احتياجات مزرعتك وتُسعر وفق المستشعرات المطلوبة.</p></div><span class="opt-price-pill">اختياري — يُسعر حسب المشروع</span></div>
+            <ul class="pm-opt-list"><li><span>🎯</span><div><strong>PID + Auto-Tune (الضبط التلقائي) — تحكم تناسبي تكاملي تفاضلي + معايرة ذاتية بضغطة زر</strong><small>يتفادى التذبذب الناتج عن الصمامات العادية عبر حساب تأخير الأنابيب وضبط سرعة الضخ بدقة، مع معايرة تلقائية تكتشف خصائص شبكتك بضغطة واحدة. يمنع هدر الأسمدة والأحماض ويحمي الجذور ويضمن تركيزاً متطابقاً في كل رية.</small></div></li><li><span>☀️</span><div><strong>الري المعتمد على الإشعاع الشمسي — تشغيل الري حسب تراكم الطاقة الشمسية (J/cm²)</strong><small>يقيس الإشعاع الفعلي؛ فيزيد تكرار الري في الأيام المشمسة ويؤجله في الأجواء الغائمة بدلاً من المؤقتات العمياء. يمنع تعفن الجذور ويوفر المياه والأسمدة ويرفع جودة الثمار.</small></div></li><li><span>💨</span><div><strong>تحليل والتحكم بـ VPD — عجز ضغط البخار — توازن النتح وفتح الثغور</strong><small>يجمع الحرارة والرطوبة لحساب قدرة التبخر الحقيقية وينسق الضباب والتهوية لإبقاء النبات في حالة امتصاص مثالية. يقلل عفن الطرف الزهري والأمراض الفطرية ويسرّع النمو.</small></div></li><li><span>💡</span><div><strong>تتبع وإدارة DLI — تكامل الإضاءة اليومي (mol/m²)</strong><small>يجمع الضوء الطبيعي والاصطناعي طوال اليوم ويطفئ الإضاءة فور اكتمال الحصة اليومية مع موازنة التظليل. يخفض فاتورة الكهرباء ويضمن نمواً متوازناً طوال العام.</small></div></li><li><span>♻️</span><div><strong>قياس الصرف وإعادة الاستخدام — مراقبة صرف الجذور وإعادة الخلط الآمن وفق EC</strong><small>يقيس نسبة الصرف لتعديل تكرار الري تلقائياً ويعيد خلط مياه الصرف بأمان دون تجاوز حد الملوحة. توفير حتى 30% من المياه والأسمدة وحماية الجذور من التملح.</small></div></li><li><span>🛢️</span><div><strong>خزانات المحلول (حتى 16 خزاناً) — إنذارات الامتلاء والفراغ والتعبئة المتسلسلة</strong><small>يراقب مستوى حتى 16 خزان محلول ويدير تعبئتها بالأسمدة وخلطها بالتسلسل تلقائياً. توافر محاليل جاهزة ومتنوعة لمختلف المحاصيل على مدار الساعة.</small></div></li><li><span>⚙️</span><div><strong>مجموعات مضخات وصمامات ديناميكية — ربط مرن لكل خزان ووصفات مستقلة ومياه نقية</strong><small>تخصيص مضخة ومجموعة صمامات مستقلة لكل خزان مع إدارة وصفات مستقلة وخطوط غسيل بمياه نقية. تغنيك عن شراء آلات إضافية لعدة دفيئات أو محاصيل مختلفة.</small></div></li><li><span>🚨</span><div><strong>إنذار فراغ خزانات السماد والمياه الخام — مراقبة المخزون وحماية التشغيل الجاف</strong><small>ينبه فوراً عند انخفاض مستوى السماد أو المياه الخام ويوقف الضخ لمنع التلف أو نقص التغذية. يحمي المضخات من الاحتراق ويمنع خسائر الإنتاج الصامتة.</small></div></li><li><span>➕</span><div><strong>توسعة الصمامات والمضخات والقنوات — توسعة مرنة فوق التجهيز القياسي</strong><small>إضافة صمامات إضافية أو مضخات مساعدة أو قنوات تسميد إضافية حسب توسع مشروعك. ابدأ بالنظام القياسي وتوسع بسهولة مع نمو مزرعتك.</small></div></li></ul>
+        </div></div>
     </section>
 
     <!-- GROVIA OTOMASYON HÜCRESİ -->
     <section id="grovia" class="section section-grovia">
-        <div class="grovia-container" id="groviaContent"></div>
+        <div class="grovia-container" id="groviaContent">
+        <div class="grovia-top-grid">
+            <div class="grovia-intro reveal-up visible">
+                <p class="section-eyebrow eyebrow-light">خلية أتمتة الجيل الجديد</p>
+                <h2>GROVIA<br><span class="text-light">الري والمناخ وتعدد الدفيئات في نواة واحدة</span></h2>
+                <p class="grovia-desc">GROVIA خلية أتمتة هندسية متكاملة تجمع معالج ARM الصناعي ووحدة الشبكة على لوحة واحدة لتلبية كل ما يحتاجه مهندس الدفيئات: داخل آلات الري، أو كمتحكم مناخ مستقل، أو لإدارة الري والمناخ معاً.</p>
+                <div class="grovia-price-pill">📐 يُصمم ويُسعر حسب مواصفات المشروع</div>
+            </div>
+            <div class="grovia-visual-col reveal-up visible"><img src="grovia-showcase.png" alt="GROVIA Modüler Sera Otomasyon Hücresi" class="grovia-showcase-img" width="760" height="440" loading="lazy"></div>
+        </div>
+        <div class="grovia-modes-grid reveal-up visible"><div class="grovia-mode-card"><div class="gmc-icon">💧</div><h4>متحكم آلة الري والتسميد</h4><p>يركب داخل آلات الري الحالية أو الجديدة لإدارة PID + Auto-Tune لـ EC/pH حتى 10+1 قنوات و32 صماماً.</p></div><div class="grovia-mode-card"><div class="gmc-icon">🌡️</div><h4>وحدة مناخ مستقلة</h4><p>تشغيل كامل لمناخ الدفيئة: النوافذ، الستائر، الضباب، مراوح التدوير، الباد-فان، CO2، المراجل والخزانات الحرارية.</p></div><div class="grovia-mode-card"><div class="gmc-icon">🔗</div><h4>2 في 1 + توسيع متعدد المعالجات</h4><p>تشغيل 1 ري + 1 مناخ على لوحة واحدة، وإضافة معالجات ARM إضافية لتوحيد عدة دفيئات في مركز واحد.</p></div></div>
+        <div class="grovia-features-grid reveal-up visible"><div class="anx-feature grovia-feature-card"><div class="anx-icon">⚡</div><div><h4>لوحة موحدة ARM + وحدة الشبكة والويب</h4><p>يعمل معالج ARM باستقلالية كاملة بينما توفر وحدة الشبكة واجهة الويب المدمجة وسجل الأحداث والبيانات.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔌</div><div><h4>شبكة I/O موزعة (26 موديلاً)</h4><p>وحدات ميدانية قريبة من الصمامات والمستشعرات عبر RS485 المعزول وإيثرنت احتياطي لتوفير كبير في الكابلات.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🧩</div><div><h4>توحيد عدة دفيئات في مركز واحد</h4><p>أضف معالج CPU لكل قطاع جديد مع مشاركة محطة الأرصاد والمرجل والري من شاشة إعداد واحدة.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🧪</div><div><h4>PID ذاتي التعلم + ضبط تلقائي Auto-Tune</h4><p>يحسب تأخير الأنابيب، يضبط استجابة pH، يحافظ على نسب الأسمدة، ويتعلم تدفق البدء تلقائياً.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔍</div><div><h4>تشخيص ذاتي للأعطال وتفسير واضح</h4><p>يكتشف انسداد الخطوط وانفجار الأنابيب وفراغ الخزانات ويشرح سبب كل قرار على جميع الشاشات.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🛡️</div><div><h4>عمل مستقل 24/7 بلا كمبيوتر أو إنترنت</h4><p>نواة صناعية لا تتجمد، ساعة ببطارية، حفظ آمن، وحماية انقطاع الكهرباء والمستشعرات.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🖥️</div><div><h4>تشغيل عبر Windows وLinux والويب وAndroid</h4><p>شاشات متعددة، مشاهد ثلاثية الأبعاد واقعية للدفيئة والآلات، منحنيات حية، ووصول عن بعد مجاني بلا اشتراكات.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔒</div><div><h4>تحديثات عن بعد محمية بالتوقيع الرقمي</h4><p>تحديثات مشفرة مع قفل أمان أثناء الري وعودة تلقائية للإصدار السليم عند أي طارئ.</p></div></div></div>
+        <div class="grovia-units-block reveal-up visible">
+            <div class="grovia-units-header"><h3>العمق الهندسي لجميع وحدات الدفيئة</h3><p>يدير GROVIA جميع الوحدات الميكانيكية والهيدروليكية بتناغم هندسي كامل:</p></div>
+            <div class="grovia-units-grid"><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🪟</span><h4>النوافذ والرياح والأمطار</h4></div><p>تحكم نسبي شرقي/غربي بأولوية الجهة المعاكسة للريح، مصفوفة رياح ومطر، قفل العواصف، نقطة الندى وتهوية الصقيع النبضية.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🎭</span><h4>أنظمة الستائر وأنواعها</h4></div><p>ستائر حرارية وتظليل مستقلة أو مدمجة، تظليل نسبي بالإشعاع، وفجوة رطوبة لمنع التكثف.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌫️</span><h4>الضباب عالي الضغط (Sisleme)</h4></div><p>أوضاع الحرارة/الرطوبة وعجز الرطوبة وVPD مع قفل نقطة الندى وصمام تفريغ لمنع التنقيط.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌀</span><h4>مراوح التدوير</h4></div><p>تحكم سرعة نسبي 0–10V متدرج لكسر تدرج الحرارة والرطوبة والتنسيق التلقائي مع الضباب.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">❄️</span><h4>الباد الرطب ومراوح الشفط (C-Pad)</h4></div><p>مراوح متعددة المراحل مع سرعة 0–10V، قفل المحتوى الحراري (الإنثالبي)، وفتح مسبق للغطاء لمنع الشفط الفراغي.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🫧</span><h4>جرعات CO2 وأمان غازات المداخن</h4></div><p>دعم الأسطوانات وغاز المداخن والمولدات، أهداف ديناميكية بالإشعاع، قفل CO/الإيثيلين، وتهوية الطوارئ.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🔥</span><h4>المراجل ومصادر الحرارة والخزان الحراري</h4></div><p>غاز ووقود سائل وصلب وطاقة حرارية أرضية؛ حرارة مرجل ديناميكية، تخفيف الأحمال بالأولوية، وشحن/تفريغ الخزان الحراري.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌡️</span><h4>دوائر التدفئة وأنواع المجمعات</h4></div><p>دوائر السكك والجذور وإذابة الثلوج؛ صمام خلط ثلاثي، صمام ثنائي، ومضخة مباشرة مع حماية المضخة والمساعدة المتبادلة.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">💧</span><h4>الري والتسميد والخزانات والصرف والزراعة المائية</h4></div><p>وصفات بالوقت والحجم والإشعاع، PID Auto-Tune، تشخيص الانسداد والانفجار، حتى 16 خزاناً، إعادة تدوير الصرف، UV والزراعة الهوائية والمد والجزر.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">💡</span><h4>إضاءة DLI والأرصاد ومحرك الأسباب</h4></div><p>هدف الإضاءة اليومي DLI مع حماية الحرارة، محطة أرصاد بمتوسط المستشعرات، 8 فترات متدرجة، وشرح واضح لكل قرار.</p></div></div>
+        </div></div>
     </section>
 
     <!-- AGRINEXUS -->
     <section id="agrinexus" class="section section-agrinexus">
         <div class="agrinexus-grid">
-            <div class="agrinexus-content reveal-up" id="agrinexusContent"></div>
+            <div class="agrinexus-content reveal-up" id="agrinexusContent">
+        <p class="section-eyebrow eyebrow-light">منظومة برمجيات الدفيئات المعيارية</p>
+        <h2>AgriNexus<br><span class="text-light">جميع برمجيات الدفيئة تحت سقف واحد</span></h2>
+        <div class="anx-modular-badge">🧩 نظام وحدات مرن — اختر وحدات البرمجيات التي يحتاجها مشروعك فقط</div>
+        <p class="agrinexus-desc">ينقل AgriNexus كافة قدرات GROVIA في الري والتسميد والمناخ إلى بنية PC مركزية مع وحدات I/O بعيدة للاستفادة من قوة الحوسبة العالية. يعمل على Windows وLinux والويب وAndroid، ويتيح لك اختيار وتوسيع الوحدات البرمجية حسب حاجة مشروعك.</p>
+        <div class="anx-features-grid"><div class="anx-feature"><div class="anx-icon">🖥️</div><div><h4>نواة تحكم PC مركزية مع I/O بعيد</h4><p>تشغيل كافة قدرات GROVIA للمناخ والمراجل والمجمعات والري وPID Auto-Tune بقوة الحاسوب لعدد غير محدود من الدفيئات.</p></div></div><div class="anx-feature"><div class="anx-icon">📷</div><div><h4>متابعة نمو النباتات والثمار بالكاميرا</h4><p>مراقبة نمو النبات ونضج الثمار مثل الطماطم عبر كاميرات داخل الدفيئة مع توثيق بصري منتظم.</p></div></div><div class="anx-feature"><div class="anx-icon">📍</div><div><h4>تتبع موقع الموظفين وحالة الأنفاق لحظياً</h4><p>تسجيل لحظي لمواقع العاملين ووقت دخول كل نفق ومدة إنجاز العمل وحالة المهام داخل الدفيئة.</p></div></div><div class="anx-feature"><div class="anx-icon">⚖️</div><div><h4>نظام تسجيل الحصاد والميزان لكل نفق</h4><p>ربط الموازين لتسجيل كميات الإنتاج المستخرجة من كل نفق ولكل عامل بدقة عالية.</p></div></div><div class="anx-feature"><div class="anx-icon">💰</div><div><h4>محاسبة استهلاك الطاقة والمياه والتكاليف</h4><p>متابعة استهلاك المياه والأسمدة والكهرباء والوقود والعمالة وحساب التكاليف والمصاريف التشغيلية.</p></div></div><div class="anx-feature"><div class="anx-icon">📊</div><div><h4>عرض 3D واقعي ومنحنيات عمل حية</h4><p>متابعة بصرية واقعية لعمل النوافذ والستائر والمراوح والصمامات والمراجل عبر شاشات متعددة.</p></div></div><div class="anx-feature"><div class="anx-icon">🧩</div><div><h4>توسع مرن بوحدات مستقلة تحت سقف واحد</h4><p>جمع كافة برمجيات الدفيئة في منصة واحدة مع حرية اختيار الوحدات الملائمة لميزانية كل مزرعة.</p></div></div><div class="anx-feature"><div class="anx-icon">📱</div><div><h4>يعمل على Windows وLinux والويب وAndroid</h4><p>تجربة موحدة على الكمبيوتر والمتصفح والجوال دون أي رسوم اشتراك شهرية.</p></div></div></div></div>
             <div class="agrinexus-visual reveal-up delay-1">
                 <img src="agrinexus-dashboard.png" alt="AgriNexus SCADA Sera İzleme ve Kontrol Yazılımı Dashboard" width="800" height="500" loading="lazy">
                 <div class="anx-data-overlay">
@@ -182,26 +333,26 @@
 
     <!-- İKLİMLENDİRME -->
     <section id="iklimlendirme" class="section section-gray">
-        <div class="section-header reveal-up" id="climateHeader"></div>
-        <div class="climate-products-grid" id="climateGrid"></div>
+        <div class="section-header reveal-up" id="climateHeader"><p class="section-eyebrow">مناخ الدفيئة</p><h2>أنظمة<br><span class="text-accent">التحكم بالمناخ</span></h2><p class="section-desc">أنظمة مناخ معيارية من 1 إلى 6 مناطق تشمل التدفئة والتهوية والستائر والترطيب وباد-فان، متوفرة بلوحات HMI/PLC أو خلية GROVIA ARM مع خيارات VPD وDLI والإشعاع وCO2 والتحكم عبر PC وAndroid APK.</p><a href="/sera-iklimlendirme" class="section-guide-link">← طلب عرض</a></div>
+        <div class="climate-products-grid" id="climateGrid"><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-1sektor.png" alt="نظام منطقة واحدة" width="280" height="200" loading="lazy"><span class="climate-badge">أساسي</span></div><div class="climate-product-body"><h3>نظام منطقة واحدة</h3><p class="climate-product-desc">إدارة مناخ منطقة واحدة للدفيئات الصغيرة والمتوسطة. تحكم بالتدفئة والتهوية والتظليل والترطيب من لوحة Flexem واحدة.</p><ul class="climate-specs"><li>منطقة مناخ مستقلة واحدة</li><li>لوحة Flexem HMI</li><li>تحكم Delta AS218 PLC</li><li>محطة أرصاد مضمنة</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-1sektor.png" alt="نظام منطقتين" width="280" height="200" loading="lazy"><span class="climate-badge">مدمج</span></div><div class="climate-product-body"><h3>نظام منطقتين</h3><p class="climate-product-desc">إدارة منطقتين مختلفتين بملفات مناخ مستقلة. نباتات مختلفة ومتطلبات مختلفة — كل منطقة في ظروفها المثالية.</p><ul class="climate-specs"><li>منطقتا مناخ مستقلتان</li><li>لوحة Flexem HMI</li><li>تحكم Delta AS218 PLC</li><li>تحكم مستقل بالحرارة/الرطوبة</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-3sektor.png" alt="نظام 3 مناطق" width="280" height="200" loading="lazy"><span class="climate-badge">شائع</span></div><div class="climate-product-body"><h3>نظام 3 مناطق</h3><p class="climate-product-desc">إدارة ثلاث مناطق مستقلة للمنشآت المتوسطة والكبيرة. كل منطقة بملف مناخ خاص. حل متكامل مع محطة أرصاد وأجهزة استشعار.</p><ul class="climate-specs"><li>3 مناطق مناخ مستقلة</li><li>لوحة Flexem HMI</li><li>لوحة تحكم موسعة</li><li>3 مجموعات أجهزة استشعار</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-3sektor.png" alt="نظام 4 مناطق" width="280" height="200" loading="lazy"><span class="climate-badge">احترافي</span></div><div class="climate-product-body"><h3>نظام 4 مناطق</h3><p class="climate-product-desc">إدارة مجمعات دفيئات كبيرة بأربع مناطق مستقلة. تحكم احترافي مع استراتيجيات انتقال وبرامج زمنية وسيناريوهات إنذار.</p><ul class="climate-specs"><li>4 مناطق مناخ مستقلة</li><li>لوحة Flexem HMI</li><li>لوحة تحكم موسعة</li><li>4 مجموعات أجهزة استشعار</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-6sektor.png" alt="نظام 5 مناطق" width="280" height="200" loading="lazy"><span class="climate-badge">صناعي</span></div><div class="climate-product-body"><h3>نظام 5 مناطق</h3><p class="climate-product-desc">خمس مناطق مناخ مستقلة للدفيئات الصناعية الكبيرة. تكامل كامل مع AgriNexus SCADA. كل منطقة تعمل بشكل مستقل.</p><ul class="climate-specs"><li>5 مناطق مناخ مستقلة</li><li>لوحة Flexem HMI</li><li>خزانة تحكم صناعية</li><li>5 مجموعات استشعار + محطة أرصاد</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-6sektor.png" alt="نظام 6 مناطق" width="280" height="200" loading="lazy"><span class="climate-badge">الرائد</span></div><div class="climate-product-body"><h3>نظام 6 مناطق</h3><p class="climate-product-desc">أقصى سعة — تحكم كامل بست مناطق مناخ مستقلة. خزانة تحكم صناعية وشاشة HMI كبيرة وحزمة أجهزة استشعار كاملة.</p><ul class="climate-specs"><li>6 مناطق مناخ مستقلة</li><li>لوحة Flexem HMI</li><li>خزانة تحكم صناعية</li><li>6 مجموعات استشعار + محطة أرصاد</li></ul></div></div></div>
     </section>
 
     <!-- SENSÖR & ÖLÇÜM -->
     <section id="sensorler" class="section">
-        <div class="section-header reveal-up" id="sensorsHeader"></div>
+        <div class="section-header reveal-up" id="sensorsHeader"><p class="section-eyebrow">أجهزة الاستشعار والقياس</p><h2>EC / pH<br><span class="text-accent">أنظمة القياس</span></h2><p class="section-desc">أجهزة قياس EC وpH عالية الدقة ومحولات وأجهزة استشعار ومحاليل معايرة للتطبيقات الصناعية والزراعية. بالشراكة مع SANELSİS.</p><a href="/ec-ph-olcum" class="section-guide-link">← استفسار</a></div>
         <div class="sensors-filter" id="sensorsFilter"></div>
-        <div class="sensors-grid" id="sensorsGrid"></div>
+        <div class="sensors-grid" id="sensorsGrid"><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="minimix.png" alt="آلة التسميد بالري" width="220" height="180" loading="lazy"><span class="sensor-badge">آلة</span></div><div class="sensor-card-body"><h3>آلة التسميد بالري</h3><p class="sensor-tagline">وحدة أتمتة مصممة للتحكم الدقيق في الري والتسميد.</p><ul class="sensor-specs"><li>✓ تحكم دقيق في الري</li><li>✓ تحكم دقيق في التسميد</li><li>✓ وحدة أتمتة</li><li>✓ شاشة HMI لمسية</li><li>✓ تصميم مدمج</li><li>✓ تكامل سهل</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-kontrol-pano.png" alt="وحدة تحكم التسميد بالري" width="220" height="180" loading="lazy"><span class="sensor-badge">لوحة تحكم</span></div><div class="sensor-card-body"><h3>وحدة تحكم التسميد بالري</h3><p class="sensor-tagline">وحدة أتمتة مصممة للتحكم الدقيق في الري والتسميد.</p><ul class="sensor-specs"><li>✓ تحكم دقيق في الري</li><li>✓ تحكم دقيق في التسميد</li><li>✓ وحدة أتمتة</li><li>✓ شاشة HMI لمسية</li><li>✓ تصميم مدمج</li><li>✓ تكامل سهل</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-transmitter.png" alt="EC Transmitter (4-20mA)" width="220" height="180" loading="lazy"><span class="sensor-badge">صناعي</span></div><div class="sensor-card-body"><h3>EC Transmitter (4-20mA)</h3><p class="sensor-tagline">جهاز إرسال EC — صناعي وزراعي</p><ul class="sensor-specs"><li>✓ التغذية: 12 - 24 VDC</li><li>✓ النطاق: 0.0 - 10.00 mS/cm</li><li>✓ الدقة: 0.01 mS/cm</li><li>✓ الخرج: 4-20mA</li><li>✓ تعويض حرارة تلقائي</li><li>✓ حماية IP65</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-transmitter.png" alt="pH Transmitter (4-20mA)" width="220" height="180" loading="lazy"><span class="sensor-badge">صناعي</span></div><div class="sensor-card-body"><h3>pH Transmitter (4-20mA)</h3><p class="sensor-tagline">جهاز إرسال pH — صناعي وزراعي</p><ul class="sensor-specs"><li>✓ التغذية: 12 - 24 VDC</li><li>✓ النطاق: 0.00 - 14.00 pH</li><li>✓ الدقة: 0.01 pH</li><li>✓ الخرج: 4-20mA</li><li>✓ تعويض حرارة تلقائي</li><li>✓ حماية IP65</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-metre.png" alt="EC Metre (RS485 Modbus)" width="220" height="180" loading="lazy"><span class="sensor-badge">رقمي</span></div><div class="sensor-card-body"><h3>EC Metre (RS485 Modbus)</h3><p class="sensor-tagline">جهاز EC — RS485 Modbus RTU</p><ul class="sensor-specs"><li>✓ النطاق: 0 - 10 mS/cm</li><li>✓ اتصال RS485 Modbus RTU</li><li>✓ مستشعر عالي الدقة</li><li>✓ تكامل PLC / SCADA</li><li>✓ جسم إيبوكسي، قطب جرافيت</li><li>✓ زراعي وصناعي</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-metre.png" alt="pH Metre (RS485 Modbus)" width="220" height="180" loading="lazy"><span class="sensor-badge">رقمي</span></div><div class="sensor-card-body"><h3>pH Metre (RS485 Modbus)</h3><p class="sensor-tagline">جهاز pH — RS485 Modbus RTU</p><ul class="sensor-specs"><li>✓ النطاق: 0.00 - 14.00 pH</li><li>✓ اتصال RS485 Modbus RTU</li><li>✓ قياس عالي الدقة</li><li>✓ تكامل PLC / SCADA</li><li>✓ متوافق مع أنظمة الأتمتة</li><li>✓ زراعي وصناعي</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-probu.png" alt="مسبار EC" width="220" height="180" loading="lazy"><span class="sensor-badge">قطعة غيار</span></div><div class="sensor-card-body"><h3>مسبار EC</h3><p class="sensor-tagline">مسبار EC الزراعي</p><ul class="sensor-specs"><li>✓ جسم إيبوكسي</li><li>✓ قطب جرافيت</li><li>✓ قياس سريع وموثوق</li><li>✓ متوافق مع جميع أجهزة EC</li><li>✓ مصمم للزراعة</li><li>✓ بناء طويل العمر</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-probu.png" alt="مسبار pH" width="220" height="180" loading="lazy"><span class="sensor-badge">قطعة غيار</span></div><div class="sensor-card-body"><h3>مسبار pH</h3><p class="sensor-tagline">مسبار pH — مرجع Ag-AgCl</p><ul class="sensor-specs"><li>✓ المرجع: Ag-AgCl</li><li>✓ الجسم: إيبوكسي</li><li>✓ النطاق: 0-13 pH</li><li>✓ غشاء GX2</li><li>✓ توصيل BNC</li><li>✓ دقة عالية</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-metre-taski.png" alt="جهاز EC خطي" width="220" height="180" loading="lazy"><span class="sensor-badge">خطي</span></div><div class="sensor-card-body"><h3>جهاز EC خطي</h3><p class="sensor-tagline">جهاز EC TDS خطي ومقياس حرارة</p><ul class="sensor-specs"><li>✓ تغذية 220V</li><li>✓ قياس خطي</li><li>✓ EC + TDS + حرارة</li><li>✓ شاشة رقمية</li><li>✓ خطي أو خزان</li><li>✓ دفيئة وصناعة</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-metre-taski.png" alt="جهاز pH خطي" width="220" height="180" loading="lazy"><span class="sensor-badge">خطي</span></div><div class="sensor-card-body"><h3>جهاز pH خطي</h3><p class="sensor-tagline">جهاز pH خطي</p><ul class="sensor-specs"><li>✓ تغذية 220V</li><li>✓ قياس خطي</li><li>✓ النطاق: 0.00 - 14.00 pH</li><li>✓ شاشة رقمية</li><li>✓ خطي أو خزان</li><li>✓ دفيئة وصناعة</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-vana-fib.jpg" alt="صمام الأسمدة (FIB)" width="220" height="180" loading="lazy"><span class="sensor-badge">ملحق</span></div><div class="sensor-card-body"><h3>صمام الأسمدة (FIB)</h3><p class="sensor-tagline">صمام كهربائي — جرعات كيميائية</p><ul class="sensor-specs"><li>✓ متوافق مع الجرعات الكيميائية</li><li>✓ متوافق مع تحكم pH وEC</li><li>✓ تحكم كهربائي</li><li>✓ مقاوم للأحماض والأسمدة</li><li>✓ متكامل مع الأتمتة</li><li>✓ بناء طويل العمر</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-vana-baccara.jpg" alt="صمام الأسمدة (BACCARA)" width="220" height="180" loading="lazy"><span class="sensor-badge">بريميوم</span></div><div class="sensor-card-body"><h3>صمام الأسمدة (BACCARA)</h3><p class="sensor-tagline">صمام BACCARA GEM-SOL مباشر</p><ul class="sensor-specs"><li>✓ علامة BACCARA GEM-SOL</li><li>✓ صمام مباشر</li><li>✓ لأنظمة جرعات pH وEC</li><li>✓ مقاومة عالية للأحماض</li><li>✓ تكامل كامل مع الأتمتة</li><li>✓ جودة احترافية</li></ul></div></div></div>
     </section>
 
     <!-- MÜHENDİSLİK -->
     <section class="section">
-        <div class="section-header reveal-up" id="engineeringHeader"></div>
-        <div class="about-features" id="engineeringGrid" style="max-width:900px;margin:0 auto"></div>
+        <div class="section-header reveal-up" id="engineeringHeader"><p class="section-eyebrow">نهجنا</p><h2>الفرق<br><span class="text-accent">الهندسي</span></h2></div>
+        <div class="about-features" id="engineeringGrid" style="max-width:900px;margin:0 auto"><div class="about-feature reveal-up visible"><div class="feature-icon">📐</div><div><h4>تصميم مخصص لكل مشروع</h4><p>حل هندسي مخصص لكل مشروع دفيئة. لا نبيع منتجات قياسية — نصمم وننتج خصيصاً لمشروعك.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">🏭</div><div><h4>مصنعنا الخاص</h4><p>جميع الآلات ولوحات التحكم تُنتج من فريقنا في منشأتنا الحديثة في أنطاليا.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">💻</div><div><h4>تطوير البرمجيات</h4><p>جميع برمجيات الأتمتة بما في ذلك AgriNexus مطورة داخلياً. تخصيص حسب احتياجات العميل.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">🔧</div><div><h4>دعم ميداني وصيانة</h4><p>دعم فني 24/7، تدخل عن بعد، عقود صيانة دورية وضمان قطع الغيار.</p></div></div></div>
     </section>
 
     <!-- İLETİŞİM -->
     <section id="iletisim" class="section section-gray">
-        <div class="section-header reveal-up" id="contactHeader"></div>
+        <div class="section-header reveal-up" id="contactHeader"><p class="section-eyebrow">اتصل بنا</p><h2>لنتحدث عن<br><span class="text-accent">مشروعك</span></h2><p class="section-desc">املأ النموذج لمناقشة مشروع أتمتة الدفيئة أو الحصول على معلومات حول منتجاتنا. سنتواصل معك في أقرب وقت.</p></div>
         <div class="contact-grid" id="contactGrid"></div>
     </section>
 
@@ -253,15 +404,15 @@
         <div class="product-modal" id="productModal" onclick="event.stopPropagation()"></div>
     </div>
 
-    <script src="siteData.js?v=20261218a"></script>
-    <script src="script.js?v=20261218a"></script>
+    <script src="siteData.js?v=20261218b"></script>
+    <script src="script.js?v=20261218b"></script>
 
     <!-- Firebase SDK -->
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
 
-    <script src="tracker.js?v=20261218a"></script>
+    <script src="tracker.js?v=20261218b"></script>
 
         <!-- SEO Noscript Fallback (AR) -->
     <noscript>

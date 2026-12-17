@@ -93,6 +93,26 @@
               "@type": "Question",
               "name": "Sera iklimlendirmeyi tek başına GROVIA ile kurabilir miyim?",
               "acceptedAnswer": { "@type": "Answer", "text": "Evet. GROVIA otomasyon hücresi tek başına sera iklimlendirme kontrolcüsü olarak kurulabildiği gibi, sulama + iklimlendirme birleşik olarak da çalışır ve büyük seralarda ek CPU eklenerek tek merkezden yönetilir." }
+            },
+            {
+              "@type": "Question",
+              "name": "Pencere otomasyonunda rüzgâr ve yağmur koruması nasıl çalışır?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Doğu ve batı kanatlar rüzgâr yön açısına göre ayrı ayrı konumlandırılır. Rüzgâr üstü kanat önce kapatılırken rüzgâr altı kanat havalandırmayı sürdürür; fırtına ve yağmur şiddetine göre çok kademeli güvenlik matrisi devreye girer." }
+            },
+            {
+              "@type": "Question",
+              "name": "C-Pad ve yüksek basınçlı sisleme hangi durumlarda su ve enerji tasarrufu sağlar?",
+              "acceptedAnswer": { "@type": "Answer", "text": "C-Pad ünitesi dış havanın ıslak termometre (entalpi) hesabını yaparak dış nem çok yüksekse ped pompasını boşuna çalıştırmaz. Yüksek basınçlı sisleme ise yaprak ıslaklığı ve çiğ noktası kilidiyle mantar oluşumunu engeller." }
+            },
+            {
+              "@type": "Question",
+              "name": "Hangi kazan ve ısıtma kolektörü tipleri destekleniyor?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Gaz, sıvı/katı yakıtlı kazanlar, eşanjörlü jeotermal, sürücülü direkt jeotermal ve ısı deposu desteklenir. Ray, bitki/kök bölgesi ve kar eritme devrelerinde 3 yollu karışım vanası, 2 yollu vana ve doğrudan pompalı kolektörler yönetilir." }
+            },
+            {
+              "@type": "Question",
+              "name": "Telefon ve bilgisayardan izleme için aylık ücret var mı?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Hayır. HMI VNC, Windows, Linux, Web ve Android APK erişimi için herhangi bir aylık veya yıllık abonelik ücreti alınmaz." }
             }
           ]
         }
@@ -103,7 +123,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218a">
+    <link rel="stylesheet" href="styles.css?v=20261218b">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -204,16 +224,52 @@
             </div>
         </div>
 
+        <h2>Mühendislik Derinliği: İklimlendirme Birimleri Nasıl Eşgüdümlü Çalışır?</h2>
+        <p>Kaliteli bir sera iklimlendirme sistemi yalnızca sıcaklığı okuyup ısıtmayı veya pencereyi açmaktan ibaret değildir. Yanlış zamanlanmış havalandırma ısıtma enerjisini boşa harcar; nem dengesi gözetilmeden çalıştırılan sisleme ise külleme ve mildiyö gibi mantar hastalıklarını tetikler. OK Otomasyon iklim kontrol mimarisi, seranızdaki 10 temel birimi tek bir fizyoloji merkezinden yönetir:</p>
+
+        <h3>Pencere, Rüzgâr Yönü ve Yağmur Güvenlik Matrisi</h3>
+        <p>Çatı pencereleri doğu ve batı kanat olarak bağımsız kontrol edilir. Meteoroloji istasyonundan gelen rüzgâr hızı ve yön bilgisi seranızın pusula açısıyla eşleştirilerek <strong>rüzgâr altı kanat önceliği</strong> uygulanır. Fırtına veya sağanak yağış başladığında rüzgâr üstü kanatlar hızlıca kapanırken bitki boğulmasını önlemek için rüzgâr altı kanat kontrollü aralıkta bırakılır. Kış gecelerinde ise don + yüksek nem çakışmasında pencereler yoğuşmayı kıracak darbeli nem tahliye çevrimine geçer.</p>
+
+        <h3>Termal Perde, Gölgeleme Perdesi ve Yoğuşma Önleme</h3>
+        <p>Sisteme bağımsız ısı (termal) perdesi, gölgeleme perdesi veya birleşik perde tanımlanabilir. Gündüz yüksek güneş ışınımında yaprak yanmasını önlemek için oransal gölgeleme yapılır; gece ısı perdesi kapatıldığında içeride biriken nemi atmak üzere otomatik akıllı nem aralığı uygulanır. Sabah güneş doğduğunda ise soğuk üst havanın bitki üzerine aniden çökmesini engelleyen kademeli perde açma ve ısıtma senkronizasyonu çalışır.</p>
+
+        <h3>Sisleme, Sirkülasyon, C-Pad ve CO2 Eşgüdümü</h3>
+        <p>Yüksek basınçlı sisleme birimi VPD (Buhar Basıncı Açığı) ve mutlak nem açığına göre tetiklenir; hat tahliye vanasıyla damlama önlenir. Sirkülasyon fanları 0–10 V oransal hız kontrolüyle sera içi sıcaklık farkını ortadan kaldırır. C-Pad (ıslak ped) ve emiş fanlarında ise fan kalkmadan kapaklar ön açılır ve dış hava nemi evaporatif soğutmaya elverişli değilse ped pompası kilitlenir. <a href="/sulama-otomasyonu" style="color:#16a34a;font-weight:700;">Sulama otomasyonu</a> ve <a href="/agrinexus-sera-scada" style="color:#16a34a;font-weight:700;">AgriNexus SCADA</a> ile tam bütünleşik çalışarak tüm sera tüketim ve maliyet verilerini de kayıt altına alır.</p>
+
         <h2>Sıkça Sorulan Sorular</h2>
         <div class="seo-faq">
             <div class="seo-faq-item">
                 <h4>İklimlendirme sistemini telefon ve bilgisayardan yönetebilir miyim?</h4>
-                <p>Evet. HMI VNC bağlantısına ek olarak Windows PC yazılımı, gömülü Web arayüzü ve Android APK üzerinden seranızı aboneliksiz izleyip ayarlayabilirsiniz.</p>
+                <p>Evet. HMI VNC bağlantısına ek olarak Windows, Linux, Web ve Android APK üzerinden seranızı aboneliksiz izleyip yönetebilirsiniz.</p>
             </div>
             <div class="seo-faq-item">
                 <h4>Sulama ve iklimlendirmeyi tek cihazda birleştirebilir miyim?</h4>
                 <p>Evet. <a href="/grovia-sera-otomasyon" style="color:#16a34a;font-weight:700;">GROVIA Otomasyon Hücresi</a> ile tek birleşik ana kart üzerinde 1 sulama makinesi + 1 iklimlendirme sektörünü birlikte çalıştırabilirsiniz.</p>
             </div>
+            <div class="seo-faq-item">
+                <h4>Pencere otomasyonunda rüzgâr ve yağmur koruması nasıl çalışır?</h4>
+                <p>Sera pusula yönüne göre rüzgâr üstü kanatlar kapatılır, rüzgâr altı kanat önceliklendirilir; yağmur ve şiddetli rüzgâr için çok kademeli güvenlik matrisi uygulanır.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>C-Pad ve yüksek basınçlı sislemede mantar/vakum koruması var mı?</h4>
+                <p>Evet. C-Pad dış hava entalpi kontrolü ile gereksiz nem basmaz ve fan öncesi kapak ön açma uygular; sisleme ise VPD ve çiğ noktası kilidiyle yaprağı ıslatmaz.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>Kazan, jeotermal ve ısı deposu nasıl yönetilir?</h4>
+                <p>Gaz, sıvı, katı yakıt, eşanjörlü/sürücülü jeotermal kaynaklar ve ısı deposu; ray, bitki ve kar eritme devrelerinin anlık talebine göre dinamik kazan sıcaklığı ve yük atma sıralamasıyla yönetilir.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>VPD ve DLI özellikleri standart fiyata dahil mi?</h4>
+                <p>1–6 sektörlü iklim sistemlerimiz standart ısıtma, havalandırma, perde, nemlendirme ve pad-fan kontrollerini içerir. Radyasyon, VPD, DLI ve CO2 sensörüne bağlı modüller ihtiyaca göre opsiyonel olarak eklenir.</p>
+            </div>
+        </div>
+        <div class="seo-related">
+            <a href="/grovia-sera-otomasyon">GROVIA Otomasyon Hücresi</a>
+            <a href="/sulama-otomasyonu">Sulama Otomasyonu</a>
+            <a href="/agrinexus-sera-scada">AgriNexus Sera SCADA</a>
+            <a href="/sera-sulama-makinesi">Sulama &amp; Gübreleme Makineleri</a>
+            <a href="/bitki-gelisim-kontrol">VPD, DLI &amp; Bitki Gelişim</a>
+            <a href="/sera-otomasyon">Genel Sera Otomasyonu</a>
         </div>
 
         <div class="cta-section">
@@ -241,7 +297,7 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218a"></script>
-    <script src="tracker.js?v=20261218a"></script>
+    <script src="seo-shell.js?v=20261218b"></script>
+    <script src="tracker.js?v=20261218b"></script>
 </body>
 </html>

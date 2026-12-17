@@ -1,0 +1,57 @@
+# OK Otomasyon (www.okotomasyon.com)
+
+OK Otomasyon, 2000 yılından beri Antalya merkezli kendi Ar-Ge ve üretim tesisinde sera otomasyonu, sulama ve gübreleme makineleri, sera iklimlendirme sistemleri, GROVIA modüler otomasyon hücresi ve AgriNexus modüler sera SCADA yazılımı üreten Türk mühendislik firmasıdır. Türkiye ile birlikte Azerbaycan, Gürcistan, Kazakistan, Özbekistan, Kırgızistan, Türkmenistan, Rusya, Ukrayna, Irak, İran, Suudi Arabistan, BAE, Ürdün, Mısır, Fas, Cezayir ve Tunus dahil 20'den fazla ülkeye doğrudan üreticiden hizmet verir.
+
+## Sera Sulama ve Gübreleme Makineleri (Standart Donanım ve Ortak Tam Yazılım)
+Hidrolik yapı ve kapasite modelden modele değişse de tüm makinelerimizde aynı gelişmiş kontrol yazılımı (PID + Auto-Tune, HMI VNC, Windows PC yazılımı ve Android APK kontrolü) abonelik ücreti olmadan standarttır.
+
+- **MİNİMİX ($5.000 USD):** 30 m³/saat @2bar, 2+1 gübre kanalı, 8 vana, 1 sulama pompası, 1 dozaj pompası, krom gövde, bypass.
+- **PROMİX ($7.200 USD):** 85 m³/saat @2bar, 2+1 gübre kanalı, 8 vana, 1 sulama pompası, 1 dozaj pompası, mix tanklı tam krom gövde.
+- **PROMAX ($8.950 USD):** Endüstriyel yüksek debi, 4+1 gübre kanalı, 8 vana, 1 sulama pompası, 1 dozaj pompası, bypass + mix + çoklu hat.
+- **ALP 2017 ($18.000 USD):** Maksimum endüstriyel Inline debi, 4+1 gübre kanalı, Inline çift sulama pompası (2 sulama pompası) + 1 dozaj pompası + 8 vana.
+
+### Opsiyonel Otomasyon Modülleri (Projeye Göre Fiyatlandırılır)
+1. **Radyasyon Bazlı Sulama (J/cm²):** Güneş ışınımını toplayarak bitkinin terlediği anda sulamayı tetikler.
+2. **VPD (Buhar Basıncı Açığı) Analizi ve Kontrolü:** Yaprak terlemesi ve stoma açıklığı dengesine göre sisleme, nem ve havalandırmayı yönetir.
+3. **DLI (Günlük Işık İntegrali - mol/m²):** Yapay bitki aydınlatması ve gölgeleme perdelerini günlük ışık bütçesine göre yönetir.
+4. **Drenaj Ölçümü ve EC Korumalı Geri Dönüş:** Süzülme oranına göre sulamayı kalibre eder ve suyu EC güvenlik sınırıyla geri kazandırır (%30'a kadar tasarruf).
+5. **Solüsyon Tankı Yönetimi (Maks. 16 Tank):** 16 adede kadar hazır besin çözeltisi tankında tam/boş alarmı ve sıralı dolum.
+6. **Dinamik Tank Başına Pompa & Vana Grubu + Bağımsız Reçete / Temiz Su Yönetimi:** Tek makineden her tank için dinamik pompa/vana grubu ve gübresiz temiz su hatları.
+7. **Gübre & Ham Su Tankı Boş Alarmları:** Kuru çalışma koruması ve stok seviyesi uyarısı.
+8. **Kapasite, Vana, Pompa & Kanal Genişletmeleri:** Standart 8 vana / pompa / kanal üzerine projeye özel ölçeklendirme.
+
+## GROVIA Modüler Sera Otomasyon Hücresi
+Endüstriyel ARM ve ağ işlemcisi birleşik ana kartı üzerinde çalışır; yeni/mevcut sulama makinesi içine kontrolcü olarak kurulabilir, tek başına iklimlendirme yönetebilir veya tek kartta 1 sulama + 1 iklimlendirme çalıştırıp ek CPU ve 26 modellik dağınık I/O ile çoklu seraya ölçeklenir. Windows, Linux, Web SCADA ve Android (telefon/tablet/TV) platformlarında gerçekçi 3B ve canlı grafik takibi sunar.
+- **Yönettiği 10 Sera Birimi:** Pencere (Doğu/Batı rüzgâr-yağmur koruma matrisi), Termal/Gölge Perde tipleri, Yüksek Basınçlı Sisleme (VPD ve çiğ noktası kilidi), Sirkülasyon Fanları (0-10V), C-Pad ve Emiş Fanı (entalpi ve kapak korumalı), CO2 Dozajı ve Baca Gazı Güvenliği, Kazan/Jeotermal ve Isı Deposu, Isıtma Devreleri ve Kolektör Tipleri (3-yollu, 2-yollu, pompalı), Sulama/Gübreleme/Drenaj/Hidroponik (UV, Aeroponik, Medcezir), DLI Aydınlatma ve Neden Motoru.
+
+## AgriNexus Modüler Sera SCADA Yazılım Çatısı
+PC merkezli uzak I/O mimarisiyle çalışan, modül modül seçilebilen kurumsal sera yazılım platformudur:
+- PC merkezli uzak I/O tam iklim ve sulama otomasyonu
+- Kamera ile bitki ve meyve büyüme takibi
+- Personel anlık konum ve tünel iş süresi kaydı
+- Tünel bazlı hasat ve tartı verim kayıt sistemi
+- Sera tüketim, enerji ve maliyet muhasebesi
+
+## Sera İklimlendirme Sistemleri
+1–6 bağımsız sektörlü modüler sistemler ($4.200 – $12.000 USD standart aralık).
+
+## Resmi Sayfalar
+- Ana Sayfa (TR): https://www.okotomasyon.com/
+- Sera Sulama ve Gübreleme Makineleri: https://www.okotomasyon.com/sera-sulama-makinesi
+- Sulama Otomasyonu: https://www.okotomasyon.com/sulama-otomasyonu
+- GROVIA Otomasyon Hücresi: https://www.okotomasyon.com/grovia-sera-otomasyon
+- AgriNexus Sera SCADA: https://www.okotomasyon.com/agrinexus-sera-scada
+- Sera İklimlendirme Sistemleri: https://www.okotomasyon.com/sera-iklimlendirme
+- Sera Otomasyon Sistemleri: https://www.okotomasyon.com/sera-otomasyon
+- EC / pH Ölçüm Sistemleri: https://www.okotomasyon.com/ec-ph-olcum
+- Bitki Gelişim Kontrol & Hidroponik: https://www.okotomasyon.com/bitki-gelisim-kontrol
+- English: https://www.okotomasyon.com/en
+- Русский: https://www.okotomasyon.com/ru
+- Azərbaycanca: https://www.okotomasyon.com/az
+- العربية: https://www.okotomasyon.com/ar
+- فارسی: https://www.okotomasyon.com/fa
+
+## İletişim
+- Adres: Akdeniz Sanayi Sitesi 5040 Sokak No:54, Kepez / Antalya, Türkiye
+- Kürşat Sunar: +90 533 494 71 93 | kursatsunar@gmail.com
+- Muharrem Okan Akça: +90 506 680 05 25 | muharremokanakca@gmail.com

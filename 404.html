@@ -61,6 +61,8 @@
                 target = '/az';
             } else if (path.indexOf('grovia') !== -1) {
                 target = '/grovia-sera-otomasyon';
+            } else if (path.indexOf('sulama-otomasyon') !== -1) {
+                target = '/sulama-otomasyonu';
             } else if (path.indexOf('sulama') !== -1 || path.indexOf('gubre') !== -1 || path.indexOf('minimix') !== -1 || path.indexOf('promix') !== -1 || path.indexOf('promax') !== -1 || path.indexOf('alp') !== -1) {
                 target = '/sera-sulama-makinesi';
             } else if (path.indexOf('iklim') !== -1 || path.indexOf('climate') !== -1) {
@@ -75,7 +77,9 @@
                 target = '/#hakkimizda';
             } else if (path.indexOf('iletisim') !== -1 || path.indexOf('contact') !== -1) {
                 target = '/#iletisim';
-            } else if (path.indexOf('agrinexus') !== -1 || path.indexOf('scada') !== -1) {
+            } else if (path.indexOf('agrinexus') !== -1) {
+                target = '/agrinexus-sera-scada';
+            } else if (path.indexOf('scada') !== -1) {
                 target = '/#agrinexus';
             }
             if (target !== '/') {

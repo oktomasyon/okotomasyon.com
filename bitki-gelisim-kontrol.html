@@ -82,6 +82,26 @@
               "@type": "Question",
               "name": "DLI (Günlük Işık İntegrali) ve VPD neden önemlidir?",
               "acceptedAnswer": { "@type": "Answer", "text": "DLI, bitkinin gün boyunca aldığı toplam fotosentetik ışığı (mol/m²) ölçerek yapay aydınlatma ve gölgelemeyi optimize eder. VPD (Buhar Basıncı Açığı) ise yaprak terlemesini ve stoma açıklığını sağlıklı aralıkta tutar." }
+            },
+            {
+              "@type": "Question",
+              "name": "Farklı bitkiler için tek makinede bağımsız solüsyon tankı ve reçete kurabilir miyim?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Evet. Opsiyonel Solüsyon Tankı modülüyle maksimum 16 tanka kadar tam/boş alarmı, bağımsız temiz su hatları, bağımsız reçeteler ve tank başına dinamik pompa/vana grupları tanımlanabilir." }
+            },
+            {
+              "@type": "Question",
+              "name": "Drenaj geri dönüşü su ve gübreden ne kadar tasarruf sağlar?",
+              "acceptedAnswer": { "@type": "Answer", "text": "EC korumalı drenaj geri kazanımı ve UV dezenfeksiyonu sayesinde seralarda su ve gübre tüketiminde %30'a varan tasarruf sağlanır ve kök çevresinde tuz birikimi önlenir." }
+            },
+            {
+              "@type": "Question",
+              "name": "Topraksız tarımda hangi yetiştirme teknikleri destekleniyor?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Kokopit, kaya yünü, perlit, NFT, DWC, Aeroponik yüksek basınçlı kök sisleme ve Medcezir (Ebb-Flow) tava sulamalarının tamamı için özelleştirilmiş zamanlama, basınç ve tahliye güvenliği modülleri desteklenir." }
+            },
+            {
+              "@type": "Question",
+              "name": "Kamera ile bitki büyüme ve tünel bazlı hasat takibi yapılabiliyor mu?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Evet. AgriNexus modüler yazılım çatısı altında kamera destekli domates/bitki büyüme takibi, personel tünel konum ve süre kaydı ile tünel bazlı hasat tartı raporlaması modülleri sunulmaktadır." }
             }
           ]
         }
@@ -92,7 +112,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218a">
+    <link rel="stylesheet" href="styles.css?v=20261218b">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -158,16 +178,49 @@
             <li><strong>EC Korumalı Drenaj Geri Dönüşü:</strong> Drenaj suyunu yeni sulamaya karıştırırken drenaj EC'si yükselirse karışım oranını otomatik kısarak kök bölgesini tuzlanmaya karşı korur.</li>
         </ul>
 
+        <h2>Radyasyon, VPD ve DLI Parametrelerinin Yetiştiriciliğe Somut Etkisi</h2>
+        <p>Yüksek verimli modern seracılıkta yalnızca "saat başı şu kadar dakika sula" veya "sıcaklık 24 °C olsun" yaklaşımı artık yetersizdir. Bitkinin kökünden yaprağına kesintisiz su ve kalsiyum taşıyabilmesi için ışık, nem ve sulama birbirine bağlı yönetilmelidir. OK Otomasyon <a href="/sulama-otomasyonu" style="color:#16a34a;font-weight:700;">sulama otomasyonu</a> ve <a href="/sera-iklimlendirme" style="color:#16a34a;font-weight:700;">iklimlendirme sistemleri</a> bunu üç temel fizyolojik parametreyle çözer:</p>
+        <ul>
+            <li><strong>Radyasyon (J/cm²) + Drenaj Otomasyonu:</strong> Güneş kuvvetlendikçe sulamalar sıklaşır; drenaj yüzdesi %20–30 hedefine göre otomatik kalibre edilerek kök çürüklüğü ve su israfı biter.</li>
+            <li><strong>VPD (0,8–1,2 kPa Hedef Bölgesi):</strong> Yaprakların gözeneklerini kapatmadan sağlıklı terleme yapmasını sağlar; çiçek burnu çürüklüğü ve mantar hastalıklarını dramatik şekilde azaltır.</li>
+            <li><strong>DLI (Günlük Işık İntegrali mol/m²):</strong> Kış aylarında eksik doğal ışığı bitki lambalarıyla tamamlar, hedef ışık dolduğunda elektriği keserek faturayı düşürür.</li>
+            <li><strong>AgriNexus Kamera Büyüme &amp; Hasat Takibi:</strong> <a href="/agrinexus-sera-scada" style="color:#16a34a;font-weight:700;">AgriNexus SCADA</a> modülleriyle bitki gelişimi kameralarla izlenir, personel tünel çalışma süreleri ve hasat/tartı tonajı tek panelde birleştirilir.</li>
+        </ul>
+
         <h2>Sıkça Sorulan Sorular</h2>
         <div class="seo-faq">
             <div class="seo-faq-item">
                 <h4>Radyasyon, VPD ve DLI özellikleri tüm makinelerde var mı?</h4>
-                <p>Yazılım altyapımız bu modülleri destekler; sensör ve saha donanımı gerektirdiği için standart makine fiyatının dışında opsiyonel modül olarak sunulur ve ihtiyaca göre eklenir.</p>
+                <p>Yazılım altyapımız tüm modellerde hazırdır; sensör ve saha donanımı gerektirdiği için standart makine fiyatının dışında opsiyonel modül olarak sunulur ve ihtiyaca göre eklenir.</p>
             </div>
             <div class="seo-faq-item">
                 <h4>Farklı bitkiler için bağımsız tank ve pompa grupları kurabilir miyim?</h4>
                 <p>Evet. Maksimum 16 solüsyon tankına kadar tam/boş seviye alarmı, bağımsız reçete, bağımsız temiz su yönetimi ve tank başına dinamik pompa/vana grubu tanımlayabilirsiniz.</p>
             </div>
+            <div class="seo-faq-item">
+                <h4>Drenaj geri dönüşü ne kadar gübre tasarrufu sağlar?</h4>
+                <p>EC korumalı geri dönüş ve UV dezenfeksiyon ile gübre ve su tüketiminde %30'a kadar tasarruf elde edilir.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>Aeroponik ve Medcezir (Ebb-Flow) sistemlerinde güvenlik kilidi var mı?</h4>
+                <p>Evet. Ön basınç kurma, tahliye vanası kapalı geri bildirimi, taşma şamandırası kesmesi ve elektrik kesintisi dönüşünde güvenli boşaltma adımları standarttır.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>Domates büyümesi ve hasat verimi aynı yazılımda takip edilebilir mi?</h4>
+                <p>Evet. <a href="/agrinexus-sera-scada" style="color:#16a34a;font-weight:700;">AgriNexus modüler yazılım çatısı</a> içinde kamera büyüme takibi, personel konum/tünel kaydı ve hasat tartı modülleri doğrudan mevcuttur.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>Bu özellikleri telefonumdan izleyebilir miyim?</h4>
+                <p>Evet. Windows, Linux, Web ve Android APK üzerinden hem anlık VPD/DLI/radyasyon grafiklerini hem reçeteleri aboneliksiz izleyebilirsiniz.</p>
+            </div>
+        </div>
+        <div class="seo-related">
+            <a href="/sulama-otomasyonu">Sulama Otomasyonu Rehberi</a>
+            <a href="/ec-ph-olcum">EC / pH Ölçüm &amp; PID Dozaj</a>
+            <a href="/sera-iklimlendirme">Sera İklimlendirme Sistemleri</a>
+            <a href="/grovia-sera-otomasyon">GROVIA Otomasyon Hücresi</a>
+            <a href="/agrinexus-sera-scada">AgriNexus Sera SCADA</a>
+            <a href="/sera-sulama-makinesi">Sulama Gübreleme Makineleri</a>
         </div>
 
         <div class="cta-section">
@@ -195,7 +248,7 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218a"></script>
-    <script src="tracker.js?v=20261218a"></script>
+    <script src="seo-shell.js?v=20261218b"></script>
+    <script src="tracker.js?v=20261218b"></script>
 </body>
 </html>

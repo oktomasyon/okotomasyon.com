@@ -376,13 +376,13 @@ function renderPage(lang) {
 function renderNav(L) {
     const n = SITE.nav[L];
     const seoLinks = {
-        tr: { grovia: 'GROVIA Hücresi Rehberi', sulama: 'Sulama Makineleri Rehberi', iklim: 'İklimlendirme Rehberi', ecph: 'EC / pH Ölçüm Rehberi', bitki: 'Bitki Gelişim & Hidroponik', otomasyon: 'Genel Sera Otomasyonu' },
-        en: { grovia: 'GROVIA Cell Guide', sulama: 'Irrigation Machines Guide', iklim: 'Climate Control Guide', ecph: 'EC / pH Measurement Guide', bitki: 'Plant Growth & Hydroponics', otomasyon: 'Greenhouse Automation' },
-        ru: { grovia: 'Гид по GROVIA', sulama: 'Системы полива (Гид)', iklim: 'Климат-контроль (Гид)', ecph: 'Измерение EC / pH', bitki: 'Гидропоника и рост', otomasyon: 'Автоматизация теплиц' },
-        ar: { grovia: 'دليل خلية GROVIA', sulama: 'دليل آلات الري', iklim: 'دليل التحكم بالمناخ', ecph: 'دليل قياس EC / pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' },
-        fa: { grovia: 'راهنمای سلول GROVIA', sulama: 'راهنمای دستگاه‌های آبیاری', iklim: 'راهنمای کنترل اقلیم', ecph: 'راهنمای سنجش EC / pH', bitki: 'رشد گیاه و هیدروپونیک', otomasyon: 'اتوماسیون گلخانه' },
-        az: { grovia: 'GROVIA Hüceyrəsi Bələdçisi', sulama: 'Suvarma Aparatları Bələdçisi', iklim: 'İqlim Nəzarəti Bələdçisi', ecph: 'EC / pH Ölçüm Bələdçisi', bitki: 'Bitki İnkişafı və Hidroponika', otomasyon: 'İstixana Avtomatikası' }
-    }[L] || { grovia: 'GROVIA', sulama: 'Sulama', iklim: 'İklimlendirme', ecph: 'EC/pH', bitki: 'Bitki Gelişim', otomasyon: 'Otomasyon' };
+        tr: { grovia: 'GROVIA Hücresi Rehberi', sulama: 'Sulama Makineleri Rehberi', sulamaAuto: 'Sulama Otomasyonu Rehberi', agrinexus: 'AgriNexus Sera SCADA', iklim: 'İklimlendirme Rehberi', ecph: 'EC / pH Ölçüm Rehberi', bitki: 'Bitki Gelişim & Hidroponik', otomasyon: 'Genel Sera Otomasyonu' },
+        en: { grovia: 'GROVIA Cell Guide', sulama: 'Irrigation Machines Guide', sulamaAuto: 'Irrigation Automation Guide', agrinexus: 'AgriNexus Greenhouse SCADA', iklim: 'Climate Control Guide', ecph: 'EC / pH Measurement Guide', bitki: 'Plant Growth & Hydroponics', otomasyon: 'Greenhouse Automation' },
+        ru: { grovia: 'Гид по GROVIA', sulama: 'Системы полива (Гид)', sulamaAuto: 'Автоматизация полива', agrinexus: 'AgriNexus SCADA', iklim: 'Климат-контроль (Гид)', ecph: 'Измерение EC / pH', bitki: 'Гидропоника и рост', otomasyon: 'Автоматизация теплиц' },
+        ar: { grovia: 'دليل خلية GROVIA', sulama: 'دليل آلات الري', sulamaAuto: 'أتمتة الري والتسميد', agrinexus: 'AgriNexus SCADA', iklim: 'دليل التحكم بالمناخ', ecph: 'دليل قياس EC / pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' },
+        fa: { grovia: 'راهنمای سلول GROVIA', sulama: 'راهنمای دستگاه‌های آبیاری', sulamaAuto: 'اتوماسیون آبیاری گلخانه', agrinexus: 'اسکادای AgriNexus', iklim: 'راهنمای کنترل اقلیم', ecph: 'راهنمای سنجش EC / pH', bitki: 'رشد گیاه و هیدروپونیک', otomasyon: 'اتوماسیون گلخانه' },
+        az: { grovia: 'GROVIA Hüceyrəsi Bələdçisi', sulama: 'Suvarma Aparatları Bələdçisi', sulamaAuto: 'Suvarma Avtomatikası', agrinexus: 'AgriNexus SCADA', iklim: 'İqlim Nəzarəti Bələdçisi', ecph: 'EC / pH Ölçüm Bələdçisi', bitki: 'Bitki İnkişafı və Hidroponika', otomasyon: 'İstixana Avtomatikası' }
+    }[L] || { grovia: 'GROVIA', sulama: 'Sulama', sulamaAuto: 'Sulama Otomasyonu', agrinexus: 'AgriNexus', iklim: 'İklimlendirme', ecph: 'EC/pH', bitki: 'Bitki Gelişim', otomasyon: 'Otomasyon' };
     const intlLinks = `<hr class="nav-dd-sep"><a href="/" onclick="event.preventDefault(); setLang('tr'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇹🇷 Türkçe</a><a href="/en" onclick="event.preventDefault(); setLang('en'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇬🇧 English</a><a href="/ru" onclick="event.preventDefault(); setLang('ru'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇷🇺 Русский</a><a href="/ar" onclick="event.preventDefault(); setLang('ar'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇸🇦 العربية</a><a href="/fa" onclick="event.preventDefault(); setLang('fa'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇮🇷 فارسی</a><a href="/az" onclick="event.preventDefault(); setLang('az'); document.querySelector('.hamburger')?.classList.remove('active'); document.getElementById('mobileMenu')?.classList.remove('active');">🇦🇿 Azərbaycanca</a>`;
     document.getElementById('navLinks').innerHTML = `
         <li><a href="#hakkimizda">${n.about}</a></li>
@@ -396,6 +396,8 @@ function renderNav(L) {
                 <hr class="nav-dd-sep">
                 <a href="/grovia-sera-otomasyon">${seoLinks.grovia}</a>
                 <a href="/sera-sulama-makinesi">${seoLinks.sulama}</a>
+                <a href="/sulama-otomasyonu">${seoLinks.sulamaAuto}</a>
+                <a href="/agrinexus-sera-scada">${seoLinks.agrinexus}</a>
                 <a href="/sera-iklimlendirme">${seoLinks.iklim}</a>
                 <a href="/ec-ph-olcum">${seoLinks.ecph}</a>
                 <a href="/bitki-gelisim-kontrol">${seoLinks.bitki}</a>
@@ -416,6 +418,8 @@ function renderNav(L) {
         <a href="#sensorler">${n.sensors}</a>
         <a href="/grovia-sera-otomasyon">${seoLinks.grovia}</a>
         <a href="/sera-sulama-makinesi">${seoLinks.sulama}</a>
+        <a href="/sulama-otomasyonu">${seoLinks.sulamaAuto}</a>
+        <a href="/agrinexus-sera-scada">${seoLinks.agrinexus}</a>
         <a href="/sera-otomasyon">${seoLinks.otomasyon}</a>
         <a href="#iletisim">${n.contact}</a>
         ${intlLinks}`;
@@ -1039,12 +1043,12 @@ function renderFooter(L) {
     const c = SITE.contact[L];
     const vb = (SITE.visitorBar && SITE.visitorBar[L]) || {};
     const guideLabels = {
-        tr: { grovia: 'GROVIA Otomasyon Hücresi', sulama: 'Sera Sulama Makinesi', iklim: 'Sera İklimlendirme', ecph: 'EC / pH Ölçüm Sistemleri', bitki: 'Bitki Gelişim & Hidroponik', otomasyon: 'Sera Otomasyon Sistemleri' },
-        en: { grovia: 'GROVIA Automation Cell', sulama: 'Irrigation Machines', iklim: 'Greenhouse Climate', ecph: 'EC / pH Measurement', bitki: 'Plant Growth & Hydroponics', otomasyon: 'Greenhouse Automation' },
-        ru: { grovia: 'Ячейка GROVIA', sulama: 'Системы полива', iklim: 'Климат-контроль', ecph: 'Измерение EC / pH', bitki: 'Гидропоника и рост', otomasyon: 'Автоматизация теплиц' },
-        ar: { grovia: 'خلية GROVIA', sulama: 'آلات الري والتسميد', iklim: 'مناخ الدفيئة', ecph: 'قياس EC و pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' },
-        fa: { grovia: 'سلول اتوماسیون GROVIA', sulama: 'دستگاه آبیاری گلخانه', iklim: 'کنترل اقلیم گلخانه', ecph: 'سیستم‌های سنجش EC / pH', bitki: 'رشد گیاه و هیدروپونیک', otomasyon: 'سیستم‌های اتوماسیون گلخانه' },
-        az: { grovia: 'GROVIA Avtomatika Hüceyrəsi', sulama: 'İstixana Suvarma Aparatı', iklim: 'İstixana İqlim Nəzarəti', ecph: 'EC / pH Ölçüm Sistemləri', bitki: 'Bitki İnkişafı və Hidroponika', otomasyon: 'İstixana Avtomatika Sistemləri' }
+        tr: { grovia: 'GROVIA Otomasyon Hücresi', sulama: 'Sera Sulama Makinesi', sulamaAuto: 'Sulama Otomasyonu', agrinexus: 'AgriNexus Sera SCADA', iklim: 'Sera İklimlendirme', ecph: 'EC / pH Ölçüm Sistemleri', bitki: 'Bitki Gelişim & Hidroponik', otomasyon: 'Sera Otomasyon Sistemleri' },
+        en: { grovia: 'GROVIA Automation Cell', sulama: 'Irrigation Machines', sulamaAuto: 'Irrigation Automation', agrinexus: 'AgriNexus Greenhouse SCADA', iklim: 'Greenhouse Climate', ecph: 'EC / pH Measurement', bitki: 'Plant Growth & Hydroponics', otomasyon: 'Greenhouse Automation' },
+        ru: { grovia: 'Ячейка GROVIA', sulama: 'Системы полива', sulamaAuto: 'Автоматизация полива', agrinexus: 'AgriNexus SCADA', iklim: 'Климат-контроль', ecph: 'Измерение EC / pH', bitki: 'Гидропоника и рост', otomasyon: 'Автоматизация теплиц' },
+        ar: { grovia: 'خلية GROVIA', sulama: 'آلات الري والتسميد', sulamaAuto: 'أتمتة الري والتسميد', agrinexus: 'AgriNexus SCADA', iklim: 'مناخ الدفيئة', ecph: 'قياس EC و pH', bitki: 'نمو النبات والزراعة المائية', otomasyon: 'أتمتة الدفيئات' },
+        fa: { grovia: 'سلول اتوماسیون GROVIA', sulama: 'دستگاه آبیاری گلخانه', sulamaAuto: 'اتوماسیون آبیاری گلخانه', agrinexus: 'اسکادای AgriNexus', iklim: 'کنترل اقلیم گلخانه', ecph: 'سیستم‌های سنجش EC / pH', bitki: 'رشد گیاه و هیدروپونیک', otomasyon: 'سیستم‌های اتوماسیون گلخانه' },
+        az: { grovia: 'GROVIA Avtomatika Hüceyrəsi', sulama: 'İstixana Suvarma Aparatı', sulamaAuto: 'Suvarma Avtomatikası', agrinexus: 'AgriNexus SCADA', iklim: 'İstixana İqlim Nəzarəti', ecph: 'EC / pH Ölçüm Sistemləri', bitki: 'Bitki İnkişafı və Hidroponika', otomasyon: 'İstixana Avtomatika Sistemləri' }
     }[L];
     document.getElementById('footerSection').innerHTML = `
         <div class="footer-inner footer-inner-5">
@@ -1073,6 +1077,8 @@ function renderFooter(L) {
                 <h4>${f.solutionsTitle || 'Çözüm Rehberleri'}</h4>
                 <a href="/grovia-sera-otomasyon">${guideLabels.grovia}</a>
                 <a href="/sera-sulama-makinesi">${guideLabels.sulama}</a>
+                <a href="/sulama-otomasyonu">${guideLabels.sulamaAuto}</a>
+                <a href="/agrinexus-sera-scada">${guideLabels.agrinexus}</a>
                 <a href="/sera-iklimlendirme">${guideLabels.iklim}</a>
                 <a href="/ec-ph-olcum">${guideLabels.ecph}</a>
                 <a href="/bitki-gelisim-kontrol">${guideLabels.bitki}</a>

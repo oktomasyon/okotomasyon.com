@@ -53,32 +53,83 @@
 
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "İstixana Avtomatlaşdırılması, Suvarma Aparatı və GROVIA — OK Otomasyon",
+      "url": "https://www.okotomasyon.com/az",
+      "inLanguage": "az",
+      "publisher": {
+        "@type": "Organization",
+        "name": "OK Otomasyon",
+        "url": "https://www.okotomasyon.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
         {
-          "@type": "WebPage",
-          "name": "İstixana Avtomatlaşdırılması, Suvarma Aparatı və GROVIA — OK Otomasyon",
-          "url": "https://www.okotomasyon.com/az",
-          "inLanguage": "az",
-          "publisher": { "@type": "Organization", "name": "OK Otomasyon", "url": "https://www.okotomasyon.com" }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana Səhifə",
+          "item": "https://www.okotomasyon.com/"
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Ana Səhifə", "item": "https://www.okotomasyon.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Azərbaycan", "item": "https://www.okotomasyon.com/az" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Azərbaycan",
+          "item": "https://www.okotomasyon.com/az"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "İstixana suvarma və gübrələmə aparatlarında standart və opsional xüsusiyyətlər hansılardır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MİNİMİX və PROMİX modellərində 2+1 kanal, PROMAX modelində 4+1 kanal ilə 8 klapan, 1 suvarma nasosu və 1 dozaj nasosu standartdır. ALP 2017 Inline modeldə isə 4+1 kanal, qoşa suvarma nasosu, 1 dozaj nasosu və 8 klapan standartdır. Radiasiya, VPD, DLI, drenaj və 16-ya qədər məhlul çəni opsionaldır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bütün modellərdə proqram təminatı eynidirmi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bəli. Hidravlik tutum dəyişsə də MİNİMİX-dən ALP 2017-yə və GROVIA-ya qədər bütün aparatlar eyni PID Auto-Tune, PC və Android APK proqram gücü ilə təqdim olunur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GROVIA Avtomatlaşdırma Hüceyrəsi necə tətbiq olunur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Birləşdirilmiş ARM ana platası mövcud aparatların içinə yerləşdirilə, təkbaşına iqlim nəzarəti edə və ya tək platada 1 suvarma + 1 iqlimi birlikdə idarə edə bilər; əlavə CPU və dağınıq I/O ilə çoxlu istixanalara böyüyür."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Azərbaycana satış, quraşdırma və abunəsiz uzaqdan idarəetmə varmı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bəli. Antalya zavodumuzdan birbaşa ixrac, uzaqdan dəstək və aylıq abunə haqqı olmadan Windows, Linux, Veb və Android APK idarəetməsi təqdim edirik."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218a">
-    <link rel="preload" href="siteData.js?v=20261218a" as="script">
-    <link rel="preload" href="script.js?v=20261218a" as="script">
+    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="preload" href="siteData.js?v=20261218b" as="script">
+    <link rel="preload" href="script.js?v=20261218b" as="script">
     <script>window.OK_INITIAL_LANG = 'az';</script>
 </head>
 
@@ -120,7 +171,15 @@
     <!-- HERO -->
     <section class="hero">
         <div class="hero-inner">
-            <div class="hero-content reveal-up" id="heroContent"></div>
+            <div class="hero-content reveal-up" id="heroContent">
+        <p class="hero-eyebrow">2000-ci İldən Bəri — Birbaşa İstehsalçıdan Ağıllı İstixana Texnologiyaları</p>
+        <h1>Qlobal Texnologiya.<br><span class="text-accent">İstehsalçı Qiyməti.</span></h1>
+        <p class="hero-desc">Suvarma-gübrələmə aparatlarından GROVIA avtomatlaşdırma hüceyrəsinə və iqlim nəzarəti sistemlərinə qədər bütün avadanlıq və proqram təminatını öz daxilimizdə hazırlayırıq. Dünya nəhəngləri ilə rəqabət aparan PID Auto-Tune, Radiasiya, VPD, DLI, PC və Android APK idarəetməsi — abunə haqqı olmadan, birbaşa istehsalçı qiyməti ilə.</p>
+        <div class="hero-buttons">
+            <a href="#urunler" class="btn-primary">Aparatları İncələ</a>
+            <a href="#grovia" class="btn-outline">GROVIA-nı Kəşf Et</a>
+            <a href="#iletisim" class="btn-ghost-link">Layihə Təklifi Al →</a>
+        </div></div>
             <div class="hero-visual reveal-up delay-1">
                 <img src="smart-greenhouse.png" alt="Akıllı Sera Otomasyon Sistemi - Sulama ve Gübreleme Makinesi" class="hero-img" width="600" height="400">
             </div>
@@ -129,13 +188,36 @@
 
     <!-- STATS -->
     <section class="stats">
-        <div class="stats-inner" id="statsInner"></div>
+        <div class="stats-inner" id="statsInner">
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="25" data-suffix="+">25+</div>
+            <div class="stat-label">İllik Təcrübə</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="500" data-suffix="+">500+</div>
+            <div class="stat-label">Tamamlanmış Layihə</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="120" data-suffix="+">120+</div>
+            <div class="stat-label">Aktiv Müştəri</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="7" data-suffix="">7</div>
+            <div class="stat-label">Ölkədə Xidmət</div>
+        </div></div>
     </section>
 
     <!-- HAKKIMIZDA -->
     <section id="hakkimizda" class="section">
         <div class="about-grid">
-            <div class="about-content reveal-up" id="aboutContent"></div>
+            <div class="about-content reveal-up" id="aboutContent">
+        <p class="section-eyebrow">Korporativ</p>
+        <h2>Mühəndisliyə Əsaslanan<br><span class="text-accent">Həll Tərəfdaşınız</span></h2>
+        <p>2000-ci ildən etibarən kənd təsərrüfatı və sənaye avtomatlaşdırılması sahəsində açar təslim layihələr həyata keçiririk. Suvarma, gübrələmə, iqlim nəzarəti və SCADA sistemlərinin hamısı öz Ar-Ge komandamız tərəfindən layihələndirilir və istehsal olunur.</p>
+        <p>Bazardakı hazır həllərdən asılı qalmadan, hər layihəni müştərimizin istixanasına və istehsal şərtlərinə uyğun fərdi mühəndisliklə qururuq. Antalya mərkəzli istehsalatımızdan Türkiyəyə və 7 müxtəlif ölkəyə xidmət göstəririk.</p>
+        <div class="about-features">
+            <div class="about-feature"><div class="feature-icon">🔬</div><div><h4>Öz Ar-Ge və İstehsalımız</h4><p>Bütün avadanlıq və proqram təminatı öz daxilimizdə hazırlanır və istehsal olunur</p></div></div><div class="about-feature"><div class="feature-icon">⚡</div><div><h4>Açar Təslim Layihə</h4><p>Layihələndirmədən quraşdırmaya, proqramdan texniki xidmətə qədər tam xidmət</p></div></div><div class="about-feature"><div class="feature-icon">🌍</div><div><h4>Beynəlxalq Təcrübə</h4><p>7 ölkədə uğurla tamamlanmış istixana avtomatlaşdırma layihələri</p></div></div>
+        </div></div>
             <div class="about-visual reveal-up delay-1">
                 <img src="smart-greenhouse.png" alt="OK Otomasyon - 25 Yıllık Sera Otomasyon Deneyimi" width="600" height="400" loading="lazy">
             </div>
@@ -144,26 +226,95 @@
 
     <!-- NEDEN OK OTOMASYON (DEĞER & İKNA) -->
     <section id="neden-ok" class="section section-value">
-        <div class="section-header reveal-up" id="valueHeader"></div>
-        <div class="value-compare-grid" id="valueGrid"></div>
+        <div class="section-header reveal-up" id="valueHeader"><p class="section-eyebrow">Niyə OK Otomasyon?</p><h2>İdxal Sistemlərlə Eyni Güc.<br><span class="text-accent">Çox Daha Əlverişli İnvestisiya.</span></h2><p class="section-desc">Böyük beynəlxalq avtomatlaşdırma markalarının təqdim etdiyi qabaqcıl mühəndisliyi yerli istehsal üstünlüyü və şəffaf qiymət siyasəti ilə birbaşa istehsalçıdan təklif edirik.</p></div>
+        <div class="value-compare-grid" id="valueGrid"><div class="value-card reveal-up visible"><div class="value-icon">🧠</div><h3>Hər Aparatda Eyni Tam Proqram Təminatı</h3><p>Başlanğıc səviyyəli MİNİMİX-dən flaqman ALP 2017 və GROVIA-ya qədər proqram qabiliyyəti heç vaxt azaldılmır. Hidravlik tutum dəyişsə də eyni ağıllı idarəetmə gücü sizinlədir.</p></div><div class="value-card reveal-up visible"><div class="value-icon">🧾</div><h3>Şəffaf Standart və Ehtiyaca Görə Opsionlar</h3><p>Siyahı qiymətinə daxil olan standart avadanlıq dəqiqdir. Radiasiya, DLI, VPD, drenaj və ya çoxlu çən kimi opsionları yalnız ehtiyacınız qədər seçir, artıq ödəniş etmirsiniz.</p></div><div class="value-card reveal-up visible"><div class="value-icon">📱</div><h3>HMI VNC + PC + Android APK İdarəetməsi</h3><p>Sensorlu HMI VNC bağlantısına əlavə olaraq birbaşa Windows PC proqramı, daxili Veb interfeysi və Android APK ilə istixananızı abunə haqqı olmadan idarə edin.</p></div><div class="value-card reveal-up visible"><div class="value-icon">🏭</div><h3>26 İllik Antalya İstehsalı və Sahə Dəstəyi</h3><p>Vasitəçisiz istehsalçı qiyməti, 7/24 əlçatan mühəndis heyəti, hazır ehtiyat hissə anbarı və 7 ölkədə 500+ işləyən layihə zəmanəti.</p></div></div>
     </section>
 
     <!-- ÜRÜNLER -->
     <section id="urunler" class="section section-gray">
-        <div class="section-header reveal-up" id="productsHeader"></div>
-        <div class="products-grid" id="productsGrid"></div>
-        <div class="shared-options-box reveal-up" id="sharedOptionsBox"></div>
+        <div class="section-header reveal-up" id="productsHeader"><p class="section-eyebrow">Məhsul Ailəmiz</p><h2>Suvarma və Gübrələmə<br><span class="text-accent">Aparatları</span></h2><p class="section-desc">Bütün aparatlarımızda hidravlik quruluş və tutum dəyişsə də proqram təminatı eyni yüksək qabiliyyətə malikdir: PID + Auto-Tune, HMI VNC, PC proqramı və Android APK idarəetməsi hər modeldə standartdır.</p><a href="/sera-sulama-makinesi" class="section-guide-link">Texniki Detallar →</a></div>
+        <div class="products-grid" id="productsGrid"><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="minimix.png" alt="MİNİMİX" width="320" height="240" loading="lazy"><span class="product-badge ">Başlanğıc Səviyyə</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ Standart Paket (Siyahı Qiymətinə Daxil)</div>
+                    <h3>MİNİMİX</h3>
+                    <p class="product-tagline">Kompakt Suvarma və Gübrələmə Aparatı — Tam Proqram Standart</p>
+                    <ul class="product-specs"><li><strong>Tutum:</strong> Saatda 2 barda 30m³ suvarma</li><li><strong>Gübrə Kanalı:</strong> 2+1 kanallı standart dozajlama</li><li><strong>Nasos və Klapan:</strong> 8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart</li><li><strong>Təzyiq:</strong> 4 bara qədər işləmə aralığı</li><li><strong>Gövdə:</strong> Xrom nasos, xrom gövdə</li><li><strong>Bağlantı:</strong> Baypas bağlantı sistemi</li><li><strong>Ortaq Proqram:</strong> PID Auto-Tune, HMI VNC + PC və Android APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$5,000 USD</div></div>
+            </div>
+        </div><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="promix.png" alt="PROMİX" width="320" height="240" loading="lazy"><span class="product-badge badge-popular">Ən Çox Seçilən</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ Standart Paket (Siyahı Qiymətinə Daxil)</div>
+                    <h3>PROMİX</h3>
+                    <p class="product-tagline">Peşəkar Suvarma və Gübrələmə Aparatı — Miks Çənli</p>
+                    <ul class="product-specs"><li><strong>Tutum:</strong> Saatda 2 barda 85m³ suvarma</li><li><strong>Gübrə Kanalı:</strong> 2+1 kanallı standart dozajlama</li><li><strong>Nasos və Klapan:</strong> 8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart</li><li><strong>Təzyiq:</strong> 5 bara qədər işləmə aralığı</li><li><strong>Gövdə:</strong> Xrom nasos, tam xrom gövdə</li><li><strong>Bağlantı:</strong> Baypas bağlantı + Miks çənli</li><li><strong>Ortaq Proqram:</strong> PID Auto-Tune, HMI VNC + PC və Android APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$7,200 USD</div></div>
+            </div>
+        </div><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="promax.png" alt="PROMAX" width="320" height="240" loading="lazy"><span class="product-badge badge-pro">Yüksək Tutum</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ Standart Paket (Siyahı Qiymətinə Daxil)</div>
+                    <h3>PROMAX</h3>
+                    <p class="product-tagline">Yüksək Tutumlu Sənaye 4+1 Aparatı</p>
+                    <ul class="product-specs"><li><strong>Tutum:</strong> Sənaye miqyaslı yüksək sərfiyyat</li><li><strong>Gübrə Kanalı:</strong> 4+1 kanallı standart dozajlama</li><li><strong>Nasos və Klapan:</strong> 8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart</li><li><strong>Təzyiq:</strong> Yüksək təzyiqli fasiləsiz işləmə</li><li><strong>Gövdə:</strong> Tam xrom sənaye konstruksiyası</li><li><strong>Bağlantı:</strong> Baypas + Miks + Çoxlu xətt</li><li><strong>Ortaq Proqram:</strong> PID Auto-Tune, HMI VNC + PC və Android APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$8,950 USD</div></div>
+            </div>
+        </div><div class="product-card product-card-wide reveal-up visible">
+            <div class="product-img-wrap"><img src="alp2017.png" alt="ALP 2017" width="320" height="240" loading="lazy"><span class="product-badge badge-flagship">Flaqman — Inline</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ Standart Paket (Siyahı Qiymətinə Daxil)</div>
+                    <h3>ALP 2017</h3>
+                    <p class="product-tagline">Inline Qoşa Nasoslu Sənaye Suvarma və Gübrələmə Sistemi</p>
+                    <ul class="product-specs"><li><strong>Tutum:</strong> Maksimum sənaye sərfi, irimiqyaslı istixana layihələri üçün</li><li><strong>Gübrə Kanalı:</strong> 4+1 kanallı standart tam avtomatik dozajlama sistemi</li><li><strong>Nasos və Klapan:</strong> Inline qoşa suvarma nasosu (2 nasos) + 1 dozaj nasosu + 8 klapan standart</li><li><strong>Gövdə:</strong> Tam xrom sənaye sinifli material</li><li><strong>Ortaq Proqram:</strong> PID Auto-Tune, HMI VNC + PC və Android APK + SCADA tam inteqrasiyalı</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$18,000 USD</div></div>
+            </div>
+        </div></div>
+        <div class="shared-options-box reveal-up" id="sharedOptionsBox">
+        <div class="shared-software-banner"><div class="ssb-icon">🚀</div><div><h4>Hidravlik Quruluş Dəyişsə də Proqram Hamısında Eyni Qabiliyyətdədir</h4><p>MİNİMİX, PROMİX, PROMAX, ALP 2017 və GROVIA modellərinin hamısı eyni qabaqcıl idarəetmə nüvəsindən istifadə edir. Başlanğıc model aldıqda belə proqramdan güzəştə getmirsiniz.</p></div></div>
+        <div class="shared-brochure-strip" id="opsiyonel-moduller">
+            <div class="sbs-head"><div><h3>Qabaqcıl Avtomatlaşdırma İmkanları və Opsional Modullar</h3><p>Aparatların standart avadanlığı yuxarıdakı siyahı qiymətinə daxildir. Aşağıdakı opsional modullar isə istixananızın məhsuldarlığını və avtomatlaşdırma gücünü artırmaq üçün seçdiyiniz sensor və avadanlığa uyğun layihələndirilərək ayrıca qiymətləndirilir.</p></div><span class="opt-price-pill">Opsional — Layihəyə Görə Qiymətləndirilir</span></div>
+            <ul class="pm-opt-list"><li><span>🎯</span><div><strong>PID + Auto-Tune (Avtomatik Tənzimləmə) — Proporsional–İnteqral–Diferensial Nəzarət + Tək Düymə ilə Sistem Tanıma</strong><small>Klassik aç-bağla klapanlar gübrəni ya əskik verir, ya da həddindən artıq yüksəldərək dalğalanma yaradır. PID hədəf EC (duzluluq) və pH dəyərinə yaxınlaşdıqca dozaj sürətini millimetrik yavaşladır; borudakı suyun sensora çatma gecikməsini belə hesablayır. Auto-Tune isə aparat quraşdırıldıqda tək düymə ilə sisteminizin reaksiyasını ölçüb ideal parametrləri avtomatik çıxarır. Turşu və gübrə artıqlığı yaşanmır, bitki kökləri yanmır; texnikin günlərlə incə tənzimləmə aparmasına ehtiyac qalmadan hər suvarmada eyni qida resepti verilir.</small></div></li><li><span>☀️</span><div><strong>Radiasiya Əsaslı Suvarma — Günəş Şüalanmasına (J/cm²) Görə Ağıllı Suvarma Başlatma</strong><small>Sabit saatla suvarma buludlu gündə istixananı palçığa çevirir, qızmar günəşdə isə bitkini susuz qoyur. Radiasiya sensoru istixanaya düşən real günəş enerjisini anlıq toplayır; günəş güclü olduqda suvarmanı avtomatik sıxlaşdırır, hava tutqun olduqda gözləyir. Bitki məhz tərləyib su sərf etdiyi anda suvarılır; kök çürüməsi bitir, su və gübrə israfı aradan qalxır, meyvə keyfiyyəti və tonnaj nəzərəçarpacaq dərəcədə artır.</small></div></li><li><span>💨</span><div><strong>VPD Analizi və İdarəetməsi — Buxar Təzyiqi Çatışmazlığı — Yarpaq Tərləmə və Stoma Balansı</strong><small>VPD (Vapor Pressure Deficit) istixana daxilindəki temperatur və nisbi rütubətin bitki üzərindəki real çəkim gücünü hesablayır. Temperatur normal görünsə belə VPD pozularsa, bitki yarpaq məsamələrini (stoma) bağlayır və kökdən kalsium/qida çəkə bilmir. Sistem dumanlama, havalandırma və rütubəti VPD hədəfinə görə tarazlayır. Çiçək burnu çürüməsi, yarpaq kənarı yanığı və göbələk xəstəlikləri azalır; bitki fasiləsiz fotosintez edərək daha sürətli və sağlam böyüyür.</small></div></li><li><span>💡</span><div><strong>DLI İzləmə və İdarəetmə — Gündəlik İşıq İnteqralı (mol/m²) — Bitkinin Gündəlik İşıq Büdcəsi</strong><small>DLI (Daily Light Integral) bitkinin gün doğuşundan batışına qədər aldığı ümumi faydalı işıq miqdarıdır. Sistem təbii günəş işığını anlıq toplayır; hədəf işıq tamamlandıqda süni bitki lampalarını söndürür, həddindən artıq günəşdə kölgə pərdəsini işə salır. Lazımsız yerə yanan lampaların elektrik xərcini ciddi şəkildə azaldır; qış aylarında isə əskik işığı tamamlayaraq ilboyu sabit məhsuldarlıq təmin edir.</small></div></li><li><span>♻️</span><div><strong>Drenaj Ölçümü və Geri Dönüş — Kök Altı Süzülmə İzləmə və EC Qorumalı Su Geri Qazanımı</strong><small>Bitki altından süzülən artıq gübrəli suyun miqdarını və EC dəyərini ölçür. Drenaj nisbəti azalarsa növbəti radiasiya suvarma həddini avtomatik sıxlaşdırır; süzülən suyu isə EC təhlükəsizlik sərhədini aşmayacaq şəkildə təmiz su ilə qarışdırıb sistemə qaytarır. Gübrə və su sərfiyyatında 30%-ə qədər qənaət yaradır; kök zonasında duz yığılmasının qarşısını alaraq uzun mövsümlərdə bitkini canlı saxlayır.</small></div></li><li><span>🛢️</span><div><strong>Məhlul Çəni İdarəetməsi (Maks. 16 Çən) — Çoxlu Qida Məhlulu Çəni Dolu/Boş Siqnalı və Ardıcıl Avtomatik Dolum</strong><small>Eyni təsərrüfatda şitil, tərəvəz, gül və ya fərqli dövrlər üçün 16 ədədə qədər ayrı hazır məhlul çənini idarə edir. Hər çənin dolu/boş səviyyəsini izləyir; azalan çənləri tək aparat üzərindən toqquşmasız növbəyə qoyub gübrəli və pH balanslı şəkildə avtomatik doldurur və qarışdırır. 7/24 insan xətasına yer qoymadan müxtəlif bitki qrupları üçün xüsusi hazır qida çənləri yaradır; gecə növbəsində belə çən boş qalmır.</small></div></li><li><span>⚙️</span><div><strong>Dinamik Çən Başına Nasos & Klapan Qrupu + Müstəqil Resept — Çevik Hidravlik Uyğunlaşdırma və Müstəqil Təmiz Su Xətti İdarəetməsi</strong><small>Aparata qoşulu hər məhlul çəni üçün ayrı suvarma nasosu və ayrı klapan qrupları dinamik olaraq təyin edilə bilər. Həmçinin gübrəsiz müstəqil təmiz su yuma xətləri və bir-birindən asılı olmayan suvarma reseptləri eyni anda və ya ardıcıl işlədilə bilər. Fərqli istixanalar və ya fərqli bitkilər üçün ikinci-üçüncü aparat alma xərcindən xilas edir; tək mərkəzdən hər zonaya xüsusi hidravlik xətt və resept işlədilir.</small></div></li><li><span>🚨</span><div><strong>Gübrə və Xam Su Çəni Boş Siqnalları — Anlıq Ehtiyat Səviyyəsi İzləmə və Quru İşləmə Təhlükəsizlik Kilidi</strong><small>Əsas xam su anbarı ilə A/B/C gübrə və turşu çənlərindəki səviyyə sensorlarını daim izləyir. Su və ya gübrə bitmək üzrə olduqda operatora telefon/ekran xəbərdarlığı göndərir; xam su bitərsə nasosu qoruyur, gübrə bitərsə əskik dozajla bitki balansının pozulmasının qarşısını alır. Nasos yanması kimi bahalı mexaniki nasazlıqları və fərq edilməyən boş gübrə çəni səbəbindən yaranan gizli məhsul itkilərini önləyir.</small></div></li><li><span>➕</span><div><strong>Tutum, Klapan, Nasos və Kanal Genişləndirmələri — Standart Avadanlıq Üzərinə Layihəyə Xüsusi Miqyaslandırma</strong><small>Standart paketdəki 8 suvarma klapanı, 1 suvarma nasosu (ALP 2017-də qoşa nasos) və 2+1 / 4+1 gübrə kanalı üzərinə ehtiyacınıza görə əlavə klapan çıxışları, köməkçi nasoslar və əlavə gübrə/iz element kanalları əlavə olunur. Bu gün ehtiyacınız olan standart aparatla başlayıb, istixananız böyüdükcə eyni idarəetmə sistemi üzərindən əlavə klapan və kanallarla asanlıqla genişlənə bilərsiniz.</small></div></li></ul>
+        </div></div>
     </section>
 
     <!-- GROVIA OTOMASYON HÜCRESİ -->
     <section id="grovia" class="section section-grovia">
-        <div class="grovia-container" id="groviaContent"></div>
+        <div class="grovia-container" id="groviaContent">
+        <div class="grovia-top-grid">
+            <div class="grovia-intro reveal-up visible">
+                <p class="section-eyebrow eyebrow-light">Yeni Nəsil Avtomatlaşdırma Hüceyrəsi</p>
+                <h2>GROVIA<br><span class="text-light">Tək Nüvədə Suvarma, İqlim və Çoxlu İstixana</span></h2>
+                <p class="grovia-desc">GROVIA sabit tək bir aparat deyil; bir istixana və avtomatlaşdırma mühəndisinin tələb etdiyi bütün sahə bölmələrini idarə edən ağıllı avtomatlaşdırma hüceyrəsidir. Sənaye ARM və şəbəkə prosessoru vahid ana plata üzərində birləşdirilib. Mövcud aparatların içinə kontroller kimi quraşdırıla, təkbaşına iqlimi idarə edə və ya tək platada 1 suvarma + 1 iqlim nəzarətini eyni anda işlədə bilər.</p>
+                <div class="grovia-price-pill">📐 Layihə və Konfiqurasiyaya Görə Təklif Verilir</div>
+            </div>
+            <div class="grovia-visual-col reveal-up visible"><img src="grovia-showcase.png" alt="GROVIA Modüler Sera Otomasyon Hücresi" class="grovia-showcase-img" width="760" height="440" loading="lazy"></div>
+        </div>
+        <div class="grovia-modes-grid reveal-up visible"><div class="grovia-mode-card"><div class="gmc-icon">💧</div><h4>Suvarma Aparatı Kontrolleri</h4><p>Yeni və ya mövcud suvarma-gübrələmə aparatlarının içinə beyin kimi yerləşir. 10+1 kanala qədər öyrənən EC/pH PID + Auto-Tune və 32 klapan idarəetməsi təmin edir.</p></div><div class="grovia-mode-card"><div class="gmc-icon">🌡️</div><h4>Müstəqil İqlim Nəzarəti Hüceyrəsi</h4><p>Təkbaşına istixana iqlim kontrolleri kimi işləyir. Pəncərə, pərdə, dumanlama, sirkulyasiya, pad-fan, CO2, qazanxana, istilik anbarı və bütün istilik dövrələrini idarə edir.</p></div><div class="grovia-mode-card"><div class="gmc-icon">🔗</div><h4>İkisi Bir Arada + Çoxlu CPU Birləşdirmə</h4><p>Tək platada 1 suvarma + 1 iqlim qura bilər; birdən çox istixana və ya sektor üçün əlavə ARM CPU artıraraq dağınıq I/O modulları ilə tək mərkəzdə birləşdirərsiniz.</p></div></div>
+        <div class="grovia-features-grid reveal-up visible"><div class="anx-feature grovia-feature-card"><div class="anx-icon">⚡</div><div><h4>Birləşdirilmiş ARM + Şəbəkə Prosessoru Memarlığı</h4><p>Real vaxtlı sənaye ARM nüvəsi bütün avtomatlaşdırma qərarlarını təkbaşına icra edir; şəbəkə prosessoru isə quraşdırmasız Veb SCADA və daxili tarixçə qeydiyyatı təqdim edir.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔌</div><div><h4>26 Modelli Dağınıq G/Ç (Distributed I/O)</h4><p>Sahəyə yaxın rəqəmsal, sürətli dozaj, analoq (4–20 mA / 0–10 V) və PT100 modulları. Qalvanik izolyasiyalı RS485 + Ethernet ehtiyat xətti ilə kabelləşmə xərcində böyük qənaət.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🧩</div><div><h4>Çoxlu İstixana / Sektor Əlavə CPU Memarlığı</h4><p>Hər yeni istixana və ya sektor üçün sistemə əlavə CPU qoşulur. Qazanxana, meteorologiya, istilik anbarı və suvarma mərkəzi kimi ortaq bölmələr tək mərkəzdən paylaşılır.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🧪</div><div><h4>Öyrənən EC/pH PID + Tək Düymə Auto-Tune</h4><p>Boru içi daşınma gecikməsini hesablayır, pH bufer reaksiyasına uyğunlaşır, kanal tutumunda gübrə nisbətini qoruyur və ideal başlanğıc sərfini yaddaşında öyrənir.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔍</div><div><h4>Aktiv Nasazlıq Diaqnostikası və Səbəb Mühərriki</h4><p>Tutulmuş xətt, partlamış boru, boş çən, ilişmiş sensor və qızmayan klapan reaksiyasını yaxalayır. Hər bölmə o an nəyi niyə etdiyini bütün ekranlarda sadə dildə izah edir.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🛡️</div><div><h4>PC və İnternet Kəsilsə də 7/24 Müstəqil</h4><p>Donma və yaddaş sızıntısı olmayan daxili nüvə, batareyalı saat, qorunan daimi yaddaş, sensor qopmasında avtomatik ehtiyat davranış və elektrik kəsintisi təhlükəsizliyi.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🖥️</div><div><h4>Windows, Linux, Veb və Android Çoxlu Ekran</h4><p>Çoxlu monitor, bölünmüş ekran, 3D istixana/aparat/qazanxana səhnəsi, canlı trend qrafikləri və abunə haqqı olmadan şifrəli uzaqdan idarəetmə.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔒</div><div><h4>İmzalı və Təhlükəsiz Uzaqdan Yeniləmə</h4><p>Kriptoqrafik imzalı uzaqdan proqram yeniləməsi, suvarma gedərkən təhlükəsizlik kilidi və gözlənilməz halda əvvəlki təsdiqli versiyaya avtomatik qayıdış.</p></div></div></div>
+        <div class="grovia-units-block reveal-up visible">
+            <div class="grovia-units-header"><h3>Bütün İstixana Bölmələri — Mühəndislik Avtomatlaşdırma Dərinliyi</h3><p>GROVIA bir istixana mühəndisinin sahədə ehtiyac duyacağı bütün mexaniki və hidravlik bölmələri tam koordinasiya ilə idarə edir:</p></div>
+            <div class="grovia-units-grid"><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🪟</span><h4>Pəncərə, Külək və Yağış İdarəetməsi</h4></div><p>Şərq/Qərb qoşa qanad proporsional nəzarət; küləkaltı qanad üstünlüyü, çoxmərhələli külək-yağış qoruma matrisi, fırtına kilidi, şeh nöqtəsi rütubət boşaltması və şaxtada nəzarətli impulslu havalandırma.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🎭</span><h4>Pərdə Sistemləri və Növləri</h4></div><p>Müstəqil Termal (İstilik) Pərdə, Kölgələmə Pərdəsi və ya tək birləşdirilmiş pərdə dəstəyi. Şüalanmaya görə proporsional kölgələmə, qapalı pərdədə kondensasiya əleyhinə ağıllı rütubət aralığı.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌫️</span><h4>Yüksək Təzyiqli Dumanlama (Rütubət & Soyutma)</h4></div><p>Temperatur/rütubət, mütləq rütubət çatışmazlığı və VPD başlatma rejimləri. Yarpaq islanması və şeh nöqtəsi kilidi ilə göbələk qorunması, damcılama əleyhinə boşaltma klapanı və fan uyğunlaşması.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌀</span><h4>Sirkulyasiya Fanları</h4></div><p>İstixana daxili temperatur və rütubət təbəqələşməsini qıran 0–10 V proporsional sürət nəzarəti və yumşaq sürətlənmə. Dumanlama, rütubət boşaltması və təcili hallarda avtomatik sürət artımı.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">❄️</span><h4>C-Pad (Yaş Ped) və Sorma Fanı (Pad-Fan)</h4></div><p>Çoxmərhələli sorma fanları və 0–10 V sürət nəzarəti. Xarici hava rütubətli olduqda ped nasosunu boş yerə açmayan entalpiya qoruması, fan qalxmadan qapağı ön açaraq vakuum zədəsinin qarşısını alma.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🫧</span><h4>CO2 Dozajı və Baca Qazı Təhlükəsizliyi</h4></div><p>Balon/maye CO2, qazan baca qazı və generator dəstəyi. Şüalanmaya görə dinamik hədəf, proporsional və ya impulslu klapan, baca qazında CO/etilen kilidi, qazanın istiliyini anbara ötürmə və təcili boşaltma.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🔥</span><h4>Qazanxana, İstilik Mənbələri və İstilik Anbarı</h4></div><p>Qaz, maye, bərk yanacaq, istilik dəyişdiricili geotermal və sürücülü birbaşa geotermal dəstəyi. Dövrə tələbinə görə dinamik qazan temperaturu, yük atma ardıcıllığı və istilik anbarı doldurma/boşaltma.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌡️</span><h4>İstilik Dövrələri və Kollektor Növləri</h4></div><p>Rels, bitki/kök zonası və qar əritmə dövrələri; 3-yollu qarışım klapanı, 2-yollu klapan və birbaşa nasos kollektor növləri. Bağlı klapana qarşı nasos qorunması və köməkçi dövrə dəstəyi.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">💧</span><h4>Suvarma, Gübrələmə, Çən, Drenaj və Hidroponika</h4></div><p>Vaxt, həcm və radiasiya reseptləri; öyrənən EC/pH PID Auto-Tune, tutulmuş/partlamış xətt diaqnostikası, çoxlu məhlul çəni və dinamik nasos/klapan qrupu, EC qorumalı drenaj, UV, Aeroponika və Qabarma-çəkilmə.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">💡</span><h4>DLI İşıqlandırma, Meteorologiya və Səbəb Mühərriki</h4></div><p>Gündəlik İşıq İnteqralı (DLI) hədəfli lampa nəzarəti, çoxsensorlu xarici meteorologiya stansiyası, 8 dövrlü keçidlər, sensorsuz ehtiyat qoruma və bütün ekranları bəsləyən şəffaf Səbəb Mühərriki.</p></div></div>
+        </div></div>
     </section>
 
     <!-- AGRINEXUS -->
     <section id="agrinexus" class="section section-agrinexus">
         <div class="agrinexus-grid">
-            <div class="agrinexus-content reveal-up" id="agrinexusContent"></div>
+            <div class="agrinexus-content reveal-up" id="agrinexusContent">
+        <p class="section-eyebrow eyebrow-light">Modulyar Korporativ İstixana Proqram Çətiri</p>
+        <h2>AgriNexus<br><span class="text-light">Bütün İstixana Proqramları Tək Çətirdə</span></h2>
+        <div class="anx-modular-badge">🧩 Modul-Modul Satılır və Miqyaslanır — Hər Tələbə Uyğun Çevik Çətir</div>
+        <p class="agrinexus-desc">AgriNexus; GROVIA-nın bütün suvarma, gübrələmə və iqlim nəzarəti imkanlarını PC mərkəzli uzaq I/O memarlığı və kompüterin yüksək hesablama gücü ilə birləşdirən korporativ proqram çətiridir. Windows, Linux, Veb və Android-də işləyir; hər təsərrüfat yalnız ehtiyac duyduğu proqram modullarını seçərək öz büdcəsinə uyğun sistemi qurur.</p>
+        <div class="anx-features-grid"><div class="anx-feature"><div class="anx-icon">🖥️</div><div><h4>PC Mərkəzli Uzaq I/O Avtomatlaşdırma Nüvəsi</h4><p>GROVIA-nın bütün iqlim, qazanxana, kollektor, suvarma və EC/pH PID Auto-Tune imkanlarını yüksək güclü PC + uzaq I/O memarlığı ilə limitsiz istixana və sektorda idarə edir.</p></div></div><div class="anx-feature"><div class="anx-icon">📷</div><div><h4>Kamera ilə Bitki və Meyvə Böyümə İzləmə</h4><p>İstixana daxili kameralar üzərindən bitki inkişafını və meyvə (pomidor və s.) böyümə/yetişmə prosesini müntəzəm izləyib vizual qeydiyyat altında saxlayan ağıllı analiz modulu.</p></div></div><div class="anx-feature"><div class="anx-icon">📍</div><div><h4>Heyətin Anlıq Mövqe və Tunel İş İzləməsi</h4><p>Sahə işçilərinin anlıq mövqe hərəkətlərini, hansı tunelə nə vaxt girdiyini, nə qədər müddətə sona çatdığını və tunel içi iş vəziyyətini avtomatik qeyd edir.</p></div></div><div class="anx-feature"><div class="anx-icon">⚖️</div><div><h4>Tunel Əsaslı Məhsul Yığımı və Tərəzi Qeydiyyatı</h4><p>Yığım prosesində hansı işçinin hansı tuneldən nə qədər məhsul çıxardığını tərəzi məlumatları ilə uyğunlaşdırıb tunel və işçi məhsuldarlığını hesabatlaşdırır.</p></div></div><div class="anx-feature"><div class="anx-icon">💰</div><div><h4>İstixana Sərfiyyat, Enerji və Xərc Mühasibatı</h4><p>Su, gübrə, elektrik, istilik yanacağı və əmək sərfiyyatlarını izləyir; xərc maddələrini, vahid maya dəyərini və istixana xərc mühasibatını tək paneldə təqdim edir.</p></div></div><div class="anx-feature"><div class="anx-icon">📊</div><div><h4>Real 3D Görüntü və Canlı Qrafik İzləmə</h4><p>Pəncərə, pərdə, fan, klapan və qazanxanaların real 3D və sinoptik canlı işləmə izlənməsi, ətraflı tarixçə trend qrafikləri və çoxlu monitor dəstəyi.</p></div></div><div class="anx-feature"><div class="anx-icon">🧩</div><div><h4>Modul-Modul Ehtiyaca Xüsusi Quraşdırma</h4><p>Bütün istixana proqramları tək çətir altındadır. İstər yalnız avtomatlaşdırma ilə başlayın, istər böyümə izləmə, işçi-yığım və mühasibat modullarını əlavə edin.</p></div></div><div class="anx-feature"><div class="anx-icon">📱</div><div><h4>Windows, Linux, Veb və Android Çıxışı</h4><p>Bütün masaüstü və mobil platformalarda tam uyğunluq, yerli şəbəkədə yüksək sürət və abunə haqqı olmadan dünyanın hər yerindən idarəetmə.</p></div></div></div></div>
             <div class="agrinexus-visual reveal-up delay-1">
                 <img src="agrinexus-dashboard.png" alt="AgriNexus SCADA Sera İzleme ve Kontrol Yazılımı Dashboard" width="800" height="500" loading="lazy">
                 <div class="anx-data-overlay">
@@ -182,26 +333,26 @@
 
     <!-- İKLİMLENDİRME -->
     <section id="iklimlendirme" class="section section-gray">
-        <div class="section-header reveal-up" id="climateHeader"></div>
-        <div class="climate-products-grid" id="climateGrid"></div>
+        <div class="section-header reveal-up" id="climateHeader"><p class="section-eyebrow">İstixana İqlim Nəzarəti</p><h2>İqlim Kontrol<br><span class="text-accent">Sistemləri</span></h2><p class="section-desc">Modulyar quruluşda 1-dən 6 sektora qədər genişlənən istixana iqlim nəzarəti sistemləri; standart istilik, havalandırma, pərdələmə, rütubətləndirmə və pad-fan idarəetməsini əhatə edir. Ehtiyaca görə PLC/HMI və ya GROVIA ARM kontroller memarlığı ilə təqdim olunur; VPD, DLI, Radiasiya və CO2 modulları opsional əlavə edilə, PC və Android APK üzərindən idarə oluna bilər.</p><a href="/sera-iklimlendirme" class="section-guide-link">Təklif Al →</a></div>
+        <div class="climate-products-grid" id="climateGrid"><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-1sektor.png" alt="1 Sektorlu Sistem" width="280" height="200" loading="lazy"><span class="climate-badge">Başlanğıc</span></div><div class="climate-product-body"><h3>1 Sektorlu Sistem</h3><p class="climate-product-desc">Kiçik və orta ölçülü istixanalar üçün tək zonalı iqlim idarəetməsi. İstilik, havalandırma, pərdələmə və rütubət tək Flexem sensor panelindən və Delta AS218 PLC ilə etibarlı idarə olunur.</p><ul class="climate-specs"><li>1 müstəqil iqlim sektoru</li><li>Flexem HMI sensor panel</li><li>Delta AS218 PLC nəzarət</li><li>Meteorologiya stansiyası daxil</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-1sektor.png" alt="2 Sektorlu Sistem" width="280" height="200" loading="lazy"><span class="climate-badge">Kompakt</span></div><div class="climate-product-body"><h3>2 Sektorlu Sistem</h3><p class="climate-product-desc">İki fərqli istixana zonasını müstəqil iqlim profilləri ilə idarə edin. Eyni istixanada fərqli bitkilər üçün hər sektor öz optimal şəraitində.</p><ul class="climate-specs"><li>2 müstəqil iqlim sektoru</li><li>Flexem HMI sensor panel</li><li>Delta AS218 PLC nəzarət</li><li>Müstəqil temperatur/rütubət nəzarəti</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-3sektor.png" alt="3 Sektorlu Sistem" width="280" height="200" loading="lazy"><span class="climate-badge">Populyar</span></div><div class="climate-product-body"><h3>3 Sektorlu Sistem</h3><p class="climate-product-desc">Orta-böyük müəssisələr üçün üç müstəqil zona idarəetməsi. Meteorologiya stansiyası, sensor dəsti və idarəetmə şkafı daxil tam həll.</p><ul class="climate-specs"><li>3 müstəqil iqlim sektoru</li><li>Flexem HMI sensor panel</li><li>Genişləndirilmiş idarəetmə şkafı</li><li>3 ədəd istixana sensor dəsti</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-3sektor.png" alt="4 Sektorlu Sistem" width="280" height="200" loading="lazy"><span class="climate-badge">Peşəkar</span></div><div class="climate-product-body"><h3>4 Sektorlu Sistem</h3><p class="climate-product-desc">Dörd müstəqil iqlim zonası ilə iri istixana komplekslərini idarə edin. Sektorlararası keçid strategiyaları və siqnal ssenariləri ilə peşəkar nəzarət.</p><ul class="climate-specs"><li>4 müstəqil iqlim sektoru</li><li>Flexem HMI sensor panel</li><li>Genişləndirilmiş idarəetmə şkafı</li><li>4 ədəd istixana sensor dəsti</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-6sektor.png" alt="5 Sektorlu Sistem" width="280" height="200" loading="lazy"><span class="climate-badge">Sənaye</span></div><div class="climate-product-body"><h3>5 Sektorlu Sistem</h3><p class="climate-product-desc">İri sənaye istixanaları üçün beş müstəqil iqlim zonası. AgriNexus SCADA ilə tam inteqrasiyalı; uzaqdan izləmə və qabaqcıl hesabatlılıq.</p><ul class="climate-specs"><li>5 müstəqil iqlim sektoru</li><li>Flexem HMI sensor panel</li><li>Sənaye idarəetmə şkafı</li><li>5 ədəd sensor dəsti + meteorologiya</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-6sektor.png" alt="6 Sektorlu Sistem" width="280" height="200" loading="lazy"><span class="climate-badge">Flaqman</span></div><div class="climate-product-body"><h3>6 Sektorlu Sistem</h3><p class="climate-product-desc">Maksimum tutum — altı müstəqil iqlim zonasının tam idarəetməsi. Sənaye idarəetmə şkafı, geniş ekranlı HMI və tam sensor paketi.</p><ul class="climate-specs"><li>6 müstəqil iqlim sektoru</li><li>Flexem HMI sensor panel</li><li>Sənaye idarəetmə şkafı</li><li>6 ədəd sensor dəsti + meteorologiya</li></ul></div></div></div>
     </section>
 
     <!-- SENSÖR & ÖLÇÜM -->
     <section id="sensorler" class="section">
-        <div class="section-header reveal-up" id="sensorsHeader"></div>
+        <div class="section-header reveal-up" id="sensorsHeader"><p class="section-eyebrow">Sensor və Ölçü Cihazları</p><h2>EC / pH<br><span class="text-accent">Ölçüm Sistemləri</span></h2><p class="section-desc">Sənaye və kənd təsərrüfatı tətbiqləri üçün yüksək dəqiqlikli EC və pH ölçüm cihazları, transmitterlər, problar və kalibrasiya məhlulları. SANELSİS əməkdaşlığı ilə.</p><a href="/ec-ph-olcum" class="section-guide-link">Məlumat Al →</a></div>
         <div class="sensors-filter" id="sensorsFilter"></div>
-        <div class="sensors-grid" id="sensorsGrid"></div>
+        <div class="sensors-grid" id="sensorsGrid"><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="minimix.png" alt="Suvarma Gübrələmə Aparatı" width="220" height="180" loading="lazy"><span class="sensor-badge">Aparat</span></div><div class="sensor-card-body"><h3>Suvarma Gübrələmə Aparatı</h3><p class="sensor-tagline">Həssas suvarma və gübrələmə nəzarəti üçün hazırlanmış avtomatlaşdırma vahidi.</p><ul class="sensor-specs"><li>✓ Həssas suvarma nəzarəti</li><li>✓ Həssas gübrələmə nəzarəti</li><li>✓ Avtomatlaşdırma vahidi</li><li>✓ Sensorlu HMI ekran</li><li>✓ Kompakt pano dizaynı</li><li>✓ Asan inteqrasiya</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-kontrol-pano.png" alt="Suvarma Gübrələmə İdarəetmə Vahidi" width="220" height="180" loading="lazy"><span class="sensor-badge">İdarəetmə Panosu</span></div><div class="sensor-card-body"><h3>Suvarma Gübrələmə İdarəetmə Vahidi</h3><p class="sensor-tagline">Həssas suvarma və gübrələmə nəzarəti üçün hazırlanmış avtomatlaşdırma panosu.</p><ul class="sensor-specs"><li>✓ Həssas suvarma nəzarəti</li><li>✓ Həssas gübrələmə nəzarəti</li><li>✓ Avtomatlaşdırma vahidi</li><li>✓ Sensorlu HMI ekran</li><li>✓ Kompakt pano dizaynı</li><li>✓ Asan inteqrasiya</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-transmitter.png" alt="EC Transmitter (4-20mA)" width="220" height="180" loading="lazy"><span class="sensor-badge">Sənaye</span></div><div class="sensor-card-body"><h3>EC Transmitter (4-20mA)</h3><p class="sensor-tagline">Keçiricilik (EC) Transmitteri — Sənaye və Kənd Təsərrüfatı</p><ul class="sensor-specs"><li>✓ Qidalanma: 12 - 24 VDC</li><li>✓ Ölçüm: 0.0 - 10.00 mS/cm</li><li>✓ Dəqiqlik: 0.01 mS/cm</li><li>✓ Çıxış: 4-20mA analoq</li><li>✓ Avtomatik temperatur kompensasiyası</li><li>✓ IP65 qoruma sinfi</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-transmitter.png" alt="pH Transmitter (4-20mA)" width="220" height="180" loading="lazy"><span class="sensor-badge">Sənaye</span></div><div class="sensor-card-body"><h3>pH Transmitter (4-20mA)</h3><p class="sensor-tagline">pH Transmitteri — Sənaye və Kənd Təsərrüfatı</p><ul class="sensor-specs"><li>✓ Qidalanma: 12 - 24 VDC</li><li>✓ Ölçüm: 0.00 - 14.00 pH</li><li>✓ Dəqiqlik: 0.01 pH</li><li>✓ Çıxış: 4-20mA analoq</li><li>✓ Avtomatik temperatur kompensasiyası</li><li>✓ IP65 qoruma sinfi</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-metre.png" alt="EC Metre (RS485 Modbus)" width="220" height="180" loading="lazy"><span class="sensor-badge">Rəqəmsal</span></div><div class="sensor-card-body"><h3>EC Metre (RS485 Modbus)</h3><p class="sensor-tagline">EC Metr Transmitter — RS485 Modbus RTU</p><ul class="sensor-specs"><li>✓ Ölçüm: 0 - 10 mS/cm</li><li>✓ RS485 Modbus RTU rabitəsi</li><li>✓ Yüksək həssaslıqlı sensor</li><li>✓ PLC / SCADA inteqrasiyası</li><li>✓ Epoksid gövdə, qrafit elektrod</li><li>✓ Aqrar və sənaye uyğun</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-metre.png" alt="pH Metre (RS485 Modbus)" width="220" height="180" loading="lazy"><span class="sensor-badge">Rəqəmsal</span></div><div class="sensor-card-body"><h3>pH Metre (RS485 Modbus)</h3><p class="sensor-tagline">pH Metr Transmitter — RS485 Modbus RTU</p><ul class="sensor-specs"><li>✓ Ölçüm: 0.00 - 14.00 pH</li><li>✓ RS485 Modbus RTU rabitəsi</li><li>✓ Yüksək dəqiqlikli ölçüm</li><li>✓ PLC / SCADA inteqrasiyası</li><li>✓ Avtomatlaşdırmaya uyğun</li><li>✓ Aqrar və sənaye uyğun</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-probu.png" alt="EC Probu" width="220" height="180" loading="lazy"><span class="sensor-badge">Ehtiyat Hissə</span></div><div class="sensor-card-body"><h3>EC Probu</h3><p class="sensor-tagline">Kənd Təsərrüfatı EC Ölçüm Probu</p><ul class="sensor-specs"><li>✓ Epoksid gövdə</li><li>✓ Qrafit elektrod</li><li>✓ Sürətli və etibarlı ölçüm</li><li>✓ Bütün EC cihazları ilə uyğun</li><li>✓ Aqrar tətbiqlərə xüsusi</li><li>✓ Uzunömürlü quruluş</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-probu.png" alt="pH Probu" width="220" height="180" loading="lazy"><span class="sensor-badge">Ehtiyat Hissə</span></div><div class="sensor-card-body"><h3>pH Probu</h3><p class="sensor-tagline">pH Ölçüm Probu — Ag-AgCl Referans</p><ul class="sensor-specs"><li>✓ Referans: Ag-AgCl</li><li>✓ Gövdə: Epoksid</li><li>✓ Ölçüm: 0-13 pH</li><li>✓ GX2 Membran</li><li>✓ BNC bağlantı</li><li>✓ Yüksək həssaslıq</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-metre-taski.png" alt="Xətt Üstü EC Metr" width="220" height="180" loading="lazy"><span class="sensor-badge">Çən Tipi</span></div><div class="sensor-card-body"><h3>Xətt Üstü EC Metr</h3><p class="sensor-tagline">Xətt Üstü / Çən Tipi EC TDS Metr və Temperatur Ölçər</p><ul class="sensor-specs"><li>✓ 220V ilə işləyir</li><li>✓ Boruya qoşularaq ölçüm</li><li>✓ EC + TDS + Temperatur</li><li>✓ Rəqəmsal ekranlı göstərici</li><li>✓ Xətt üstü və ya çən tipi</li><li>✓ İstixana və sənaye uyğun</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-metre-taski.png" alt="Xətt Üstü pH Metr" width="220" height="180" loading="lazy"><span class="sensor-badge">Çən Tipi</span></div><div class="sensor-card-body"><h3>Xətt Üstü pH Metr</h3><p class="sensor-tagline">Xətt Üstü / Çən Tipi pH Metr</p><ul class="sensor-specs"><li>✓ 220V ilə işləyir</li><li>✓ Boruya qoşularaq ölçüm</li><li>✓ Ölçüm: 0.00 - 14.00 pH</li><li>✓ Rəqəmsal ekranlı göstərici</li><li>✓ Xətt üstü və ya çən tipi</li><li>✓ İstixana və sənaye uyğun</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-vana-fib.jpg" alt="Gübrə/Turşu Klapanı (FIB)" width="220" height="180" loading="lazy"><span class="sensor-badge">Aksesuar</span></div><div class="sensor-card-body"><h3>Gübrə/Turşu Klapanı (FIB)</h3><p class="sensor-tagline">Elektrikli Gübrə və Turşu Klapanı — Kimyəvi Dozaj</p><ul class="sensor-specs"><li>✓ Kimyəvi dozajlamaya uyğun</li><li>✓ pH və EC nəzarəti uyğun</li><li>✓ Elektrikli idarəetmə</li><li>✓ Turşu və gübrəyə davamlı</li><li>✓ Avtomatlaşdırmaya inteqrasiyalı</li><li>✓ Uzunömürlü quruluş</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-vana-baccara.jpg" alt="Gübrə/Turşu Klapanı (BACCARA)" width="220" height="180" loading="lazy"><span class="sensor-badge">Premium</span></div><div class="sensor-card-body"><h3>Gübrə/Turşu Klapanı (BACCARA)</h3><p class="sensor-tagline">BACCARA GEM-SOL Birbaşa Təsirli Klapan</p><ul class="sensor-specs"><li>✓ BACCARA GEM-SOL markası</li><li>✓ Birbaşa təsirli klapan</li><li>✓ pH və EC dozaj sistemləri üçün</li><li>✓ Turşu və gübrəyə yüksək davamlılıq</li><li>✓ Avtomatlaşdırmaya tam inteqrasiyalı</li><li>✓ Peşəkar keyfiyyət</li></ul></div></div></div>
     </section>
 
     <!-- MÜHENDİSLİK -->
     <section class="section">
-        <div class="section-header reveal-up" id="engineeringHeader"></div>
-        <div class="about-features" id="engineeringGrid" style="max-width:900px;margin:0 auto"></div>
+        <div class="section-header reveal-up" id="engineeringHeader"><p class="section-eyebrow">Yanaşmamız</p><h2>Mühəndislik<br><span class="text-accent">Fərqimiz</span></h2></div>
+        <div class="about-features" id="engineeringGrid" style="max-width:900px;margin:0 auto"><div class="about-feature reveal-up visible"><div class="feature-icon">📐</div><div><h4>Layihəyə Xüsusi Dizayn</h4><p>Hər istixana layihəsi üçün fərdi mühəndislik həlli. Standart məhsul satmırıq — layihənizə uyğun dizayn edib istehsal edirik.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">🏭</div><div><h4>Öz İstehsalat Müəssisəmiz</h4><p>Antalyadakı müasir istehsalat müəssisəmizdə bütün aparatlar və idarəetmə panoları öz komandamız tərəfindən hazırlanır.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">💻</div><div><h4>Proqram Təminatı İnkişafı</h4><p>AgriNexus daxil olmaqla bütün avtomatlaşdırma proqramları öz daxilimizdə hazırlanır və müştəri tələbinə uyğunlaşdırılır.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">🔧</div><div><h4>Sahə Dəstəyi və Texniki Xidmət</h4><p>7/24 texniki dəstək xətti, uzaqdan anlıq müdaxilə, dövri texniki xidmət müqavilələri və ehtiyat hissə zəmanəti.</p></div></div></div>
     </section>
 
     <!-- İLETİŞİM -->
     <section id="iletisim" class="section section-gray">
-        <div class="section-header reveal-up" id="contactHeader"></div>
+        <div class="section-header reveal-up" id="contactHeader"><p class="section-eyebrow">Əlaqə</p><h2>Layihənizi<br><span class="text-accent">Müzakirə Edək</span></h2><p class="section-desc">İstixana avtomatlaşdırma layihəniz haqqında danışmaq və ya məhsullarımız barədə məlumat almaq üçün formu doldurun. Ən qısa zamanda sizə dönüş edəcəyik.</p></div>
         <div class="contact-grid" id="contactGrid"></div>
     </section>
 
@@ -253,15 +404,15 @@
         <div class="product-modal" id="productModal" onclick="event.stopPropagation()"></div>
     </div>
 
-    <script src="siteData.js?v=20261218a"></script>
-    <script src="script.js?v=20261218a"></script>
+    <script src="siteData.js?v=20261218b"></script>
+    <script src="script.js?v=20261218b"></script>
 
     <!-- Firebase SDK -->
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
 
-    <script src="tracker.js?v=20261218a"></script>
+    <script src="tracker.js?v=20261218b"></script>
 
         <!-- SEO Noscript Fallback (AZ) -->
     <noscript>

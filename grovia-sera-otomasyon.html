@@ -94,6 +94,16 @@
               "@type": "Question",
               "name": "Bilgisayar veya internet kesilirse GROVIA serayı yönetmeye devam eder mi?",
               "acceptedAnswer": { "@type": "Answer", "text": "Evet. Tüm kontrol kararları gömülü endüstriyel ARM işlemcide otonom yürür. PC kapansa veya internet kesilse bile pil destekli saat, korumalı kalıcı hafıza ve sensör yedek stratejileriyle 7/24 kesintisiz çalışır." }
+            },
+            {
+              "@type": "Question",
+              "name": "GROVIA hem sulama hem iklimlendirmeyi aynı anda yönetebilir mi?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Evet. Tek birleşik ana kart üzerinde 1 tam kapsamlı sulama-gübreleme makinesi + 1 iklimlendirme sektörü kurulabileceği gibi, yalnızca sulama kontrolcüsü veya yalnızca iklimlendirme kontrolcüsü olarak da çalışır." }
+            },
+            {
+              "@type": "Question",
+              "name": "Birden fazla sera ve sektör tek merkezden nasıl birleştirilir?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Her ek sera veya sektör için sisteme yeni bir ARM CPU modülü ve dağıtık I/O üniteleri eklenir; kazan, meteoroloji ve sulama merkezi gibi ortak kaynaklar tek kurulum merkezinden paylaşılır." }
             }
           ]
         }
@@ -104,7 +114,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218a">
+    <link rel="stylesheet" href="styles.css?v=20261218b">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -316,8 +326,24 @@
             </div>
             <div class="seo-faq-item">
                 <h4>Büyük tesisler için PC merkezli ekstra modüllere nasıl geçebilirim?</h4>
-                <p>Aynı mühendislik çekirdeğini PC işlem gücüyle büyüten <a href="/sera-otomasyon#agrinexus-cati" style="color:#16a34a;font-weight:700;">AgriNexus Modüler Yazılım Çatısı</a> ile kamera destekli büyüme takibi, personel konum/tünel izleme, hasat tartı ve maliyet muhasebesi modüllerini ekleyebilirsiniz.</p>
+                <p>Aynı mühendislik çekirdeğini PC işlem gücüyle büyüten <a href="/agrinexus-sera-scada" style="color:#16a34a;font-weight:700;">AgriNexus Modüler Yazılım Çatısı</a> ile kamera destekli büyüme takibi, personel konum/tünel izleme, hasat tartı ve maliyet muhasebesi modüllerini ekleyebilirsiniz.</p>
             </div>
+            <div class="seo-faq-item">
+                <h4>Birden fazla sera ve sektör tek merkezden nasıl birleştirilir?</h4>
+                <p>Her yeni sera veya sektör için ek ARM CPU ve 26 modellik dağınık I/O modülleri eklenir; kazan, meteoroloji ve sulama merkezi tek kurulumda paylaşılır.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>Bilgisayar veya internet kesilirse sistem durur mu?</h4>
+                <p>Hayır. Tüm kararlar gömülü ARM işlemcide 7/24 özerk yürütülür.</p>
+            </div>
+        </div>
+        <div class="seo-related">
+            <a href="/sulama-otomasyonu">Sulama Otomasyonu Rehberi</a>
+            <a href="/agrinexus-sera-scada">AgriNexus Sera SCADA</a>
+            <a href="/sera-sulama-makinesi">Sulama &amp; Gübreleme Makineleri</a>
+            <a href="/sera-iklimlendirme">Sera İklimlendirme Sistemleri</a>
+            <a href="/ec-ph-olcum">EC / pH Ölçüm &amp; PID Dozaj</a>
+            <a href="/bitki-gelisim-kontrol">Radyasyon, VPD, DLI &amp; Topraksız Tarım</a>
         </div>
 
         <div class="cta-section">
@@ -345,7 +371,7 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218a"></script>
-    <script src="tracker.js?v=20261218a"></script>
+    <script src="seo-shell.js?v=20261218b"></script>
+    <script src="tracker.js?v=20261218b"></script>
 </body>
 </html>

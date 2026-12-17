@@ -3,6 +3,7 @@
 
 User-agent: *
 Allow: /
+Allow: /llms.txt
 Disallow: /admin.html
 Disallow: /teklif.html
 

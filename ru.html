@@ -83,9 +83,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218a">
-    <link rel="preload" href="siteData.js?v=20261218a" as="script">
-    <link rel="preload" href="script.js?v=20261218a" as="script">
+    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="preload" href="siteData.js?v=20261218b" as="script">
+    <link rel="preload" href="script.js?v=20261218b" as="script">
     <script>window.OK_INITIAL_LANG = 'ru';</script>
 </head>
 
@@ -127,7 +127,15 @@
     <!-- HERO -->
     <section class="hero">
         <div class="hero-inner">
-            <div class="hero-content reveal-up" id="heroContent"></div>
+            <div class="hero-content reveal-up" id="heroContent">
+        <p class="hero-eyebrow">С 2000 года — Умные тепличные технологии напрямую от производителя</p>
+        <h1>Мировой уровень.<br><span class="text-accent">Цена завода.</span></h1>
+        <p class="hero-desc">От машин фертигации до ячейки автоматизации GROVIA и систем климат-контроля — всё оборудование и ПО собственной разработки. PID Auto-Tune, Радиация, VPD, DLI, управление с ПК и Android APK — без абонентской платы.</p>
+        <div class="hero-buttons">
+            <a href="#urunler" class="btn-primary">Смотреть машины</a>
+            <a href="#grovia" class="btn-outline">Открыть GROVIA</a>
+            <a href="#iletisim" class="btn-ghost-link">Запросить расчёт →</a>
+        </div></div>
             <div class="hero-visual reveal-up delay-1">
                 <img src="smart-greenhouse.png" alt="Akıllı Sera Otomasyon Sistemi - Sulama ve Gübreleme Makinesi" class="hero-img" width="600" height="400">
             </div>
@@ -136,13 +144,36 @@
 
     <!-- STATS -->
     <section class="stats">
-        <div class="stats-inner" id="statsInner"></div>
+        <div class="stats-inner" id="statsInner">
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="25" data-suffix="+">25+</div>
+            <div class="stat-label">Лет опыта</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="500" data-suffix="+">500+</div>
+            <div class="stat-label">Завершённых проектов</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="120" data-suffix="+">120+</div>
+            <div class="stat-label">Активных клиентов</div>
+        </div>
+        <div class="stat-item reveal-up visible">
+            <div class="stat-number" data-count="7" data-suffix="">7</div>
+            <div class="stat-label">Стран обслуживания</div>
+        </div></div>
     </section>
 
     <!-- HAKKIMIZDA -->
     <section id="hakkimizda" class="section">
         <div class="about-grid">
-            <div class="about-content reveal-up" id="aboutContent"></div>
+            <div class="about-content reveal-up" id="aboutContent">
+        <p class="section-eyebrow">О компании</p>
+        <h2>Инженерный<br><span class="text-accent">партнёр решений</span></h2>
+        <p>С 2000 года мы реализуем проекты автоматизации в сельском хозяйстве и промышленности под ключ. Все системы полива, удобрений, климат-контроля и SCADA разработаны и произведены нашей R&D командой.</p>
+        <p>Не завися от готовых решений, мы проектируем каждый проект индивидуально для теплицы и условий клиента. Из нашего центра в Анталии мы обслуживаем Турцию и 7 стран.</p>
+        <div class="about-features">
+            <div class="about-feature"><div class="feature-icon">🔬</div><div><h4>Собственные НИОКР</h4><p>Всё оборудование и ПО разработано и произведено собственными силами</p></div></div><div class="about-feature"><div class="feature-icon">⚡</div><div><h4>Проекты под ключ</h4><p>Полный сервис: от проекта до монтажа, от ПО до обслуживания</p></div></div><div class="about-feature"><div class="feature-icon">🌍</div><div><h4>Международный опыт</h4><p>Успешные проекты автоматизации теплиц в 7 странах</p></div></div>
+        </div></div>
             <div class="about-visual reveal-up delay-1">
                 <img src="smart-greenhouse.png" alt="OK Otomasyon - 25 Yıllık Sera Otomasyon Deneyimi" width="600" height="400" loading="lazy">
             </div>
@@ -151,26 +182,95 @@
 
     <!-- NEDEN OK OTOMASYON (DEĞER & İKNA) -->
     <section id="neden-ok" class="section section-value">
-        <div class="section-header reveal-up" id="valueHeader"></div>
-        <div class="value-compare-grid" id="valueGrid"></div>
+        <div class="section-header reveal-up" id="valueHeader"><p class="section-eyebrow">Почему OK Otomasyon?</p><h2>Технологии мировых брендов.<br><span class="text-accent">Выгодная цена производителя.</span></h2><p class="section-desc">Мы предлагаем передовую тепличную автоматизацию уровня крупнейших мировых компаний напрямую с завода — с прозрачной комплектацией и без подписок.</p></div>
+        <div class="value-compare-grid" id="valueGrid"><div class="value-card reveal-up visible"><div class="value-icon">🧠</div><h3>Единое мощное ПО на всех моделях</h3><p>От компактного MİNİMİX до флагмана ALP 2017 и GROVIA — программные функции не урезаются. Меняется только гидравлика.</p></div><div class="value-card reveal-up visible"><div class="value-icon">🧾</div><h3>Честный стандарт и гибкие опции</h3><p>Стандартная комплектация чётко зафиксирована в цене. Радиацию, DLI, VPD, дренаж и до 16 баков вы добавляете только при необходимости.</p></div><div class="value-card reveal-up visible"><div class="value-icon">📱</div><h3>HMI VNC + ПК + Android APK</h3><p>Помимо HMI VNC, управляйте теплицей напрямую через программу для ПК, встроенный Web SCADA и приложение Android APK без абонентской платы.</p></div><div class="value-card reveal-up visible"><div class="value-icon">🏭</div><h3>26 лет производства и сервиса</h3><p>Прямая цена с завода в Анталии, быстрая техподдержка инженеров, склад запчастей и 500+ проектов в 7 странах.</p></div></div>
     </section>
 
     <!-- ÜRÜNLER -->
     <section id="urunler" class="section section-gray">
-        <div class="section-header reveal-up" id="productsHeader"></div>
-        <div class="products-grid" id="productsGrid"></div>
-        <div class="shared-options-box reveal-up" id="sharedOptionsBox"></div>
+        <div class="section-header reveal-up" id="productsHeader"><p class="section-eyebrow">Линейка оборудования</p><h2>Системы полива и<br><span class="text-accent">внесения удобрений</span></h2><p class="section-desc">Во всех моделях при изменении гидравлики программное обеспечение обладает одинаковыми максимальными возможностями: PID + Auto-Tune EC/pH, HMI VNC, управление с ПК и Android APK.</p><a href="/sera-sulama-makinesi" class="section-guide-link">Подробнее →</a></div>
+        <div class="products-grid" id="productsGrid"><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="minimix.png" alt="MİNİMİX" width="320" height="240" loading="lazy"><span class="product-badge ">Начальный</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ Стандартная комплектация (в цене)</div>
+                    <h3>MİNİMİX</h3>
+                    <p class="product-tagline">Компактная система полива и удобрений — Полное ПО в стандарте</p>
+                    <ul class="product-specs"><li><strong>Производительность:</strong> 30 м³/ч при 2 бар</li><li><strong>Каналы дозации:</strong> 2+1 канала дозации (стандарт)</li><li><strong>Насосы и клапаны:</strong> 8 клапанов + 1 насос полива + 1 насос дозации</li><li><strong>Давление:</strong> Рабочий диапазон до 4 бар</li><li><strong>Корпус:</strong> Хромированный насос и корпус</li><li><strong>Подключение:</strong> Байпасная система подключения</li><li><strong>Единое ПО:</strong> PID Auto-Tune, HMI VNC + ПК и Android APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$5,000 USD</div></div>
+            </div>
+        </div><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="promix.png" alt="PROMİX" width="320" height="240" loading="lazy"><span class="product-badge badge-popular">Популярный</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ Стандартная комплектация (в цене)</div>
+                    <h3>PROMİX</h3>
+                    <p class="product-tagline">Профессиональная система полива и удобрений — с миксером</p>
+                    <ul class="product-specs"><li><strong>Производительность:</strong> 85 м³/ч при 2 бар</li><li><strong>Каналы дозации:</strong> 2+1 канала дозации (стандарт)</li><li><strong>Насосы и клапаны:</strong> 8 клапанов + 1 насос полива + 1 насос дозации</li><li><strong>Давление:</strong> Рабочий диапазон до 5 бар</li><li><strong>Корпус:</strong> Полностью хромированный корпус</li><li><strong>Подключение:</strong> Байпас + миксерный бак</li><li><strong>Единое ПО:</strong> PID Auto-Tune, HMI VNC + ПК и Android APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$7,200 USD</div></div>
+            </div>
+        </div><div class="product-card  reveal-up visible">
+            <div class="product-img-wrap"><img src="promax.png" alt="PROMAX" width="320" height="240" loading="lazy"><span class="product-badge badge-pro">Высокая мощность</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ Стандартная комплектация (в цене)</div>
+                    <h3>PROMAX</h3>
+                    <p class="product-tagline">Промышленная система 4+1 высокой мощности</p>
+                    <ul class="product-specs"><li><strong>Производительность:</strong> Высокий промышленный расход</li><li><strong>Каналы дозации:</strong> 4+1 канала дозации (стандарт)</li><li><strong>Насосы и клапаны:</strong> 8 клапанов + 1 насос полива + 1 насос дозации</li><li><strong>Давление:</strong> Высокое рабочее давление</li><li><strong>Корпус:</strong> Хромированный промышленный корпус</li><li><strong>Подключение:</strong> Байпас + Микс + Многолинейный</li><li><strong>Единое ПО:</strong> PID Auto-Tune, HMI VNC + ПК и Android APK</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$8,950 USD</div></div>
+            </div>
+        </div><div class="product-card product-card-wide reveal-up visible">
+            <div class="product-img-wrap"><img src="alp2017.png" alt="ALP 2017" width="320" height="240" loading="lazy"><span class="product-badge badge-flagship">Флагман — Inline</span></div>
+            <div class="product-body">
+                <div class="product-main-col">
+                    <div class="product-std-badge">✓ Стандартная комплектация (в цене)</div>
+                    <h3>ALP 2017</h3>
+                    <p class="product-tagline">Промышленная система Inline с двойным насосом</p>
+                    <ul class="product-specs"><li><strong>Производительность:</strong> Максимальный промышленный расход для крупных тепличных комплексов</li><li><strong>Каналы дозации:</strong> 4+1 канала автоматического дозирования в стандарте</li><li><strong>Насосы и клапаны:</strong> Inline двойной насос полива (2 насоса) + 1 насос дозации + 8 клапанов</li><li><strong>Корпус:</strong> Полностью хромированная промышленная конструкция</li><li><strong>Единое ПО:</strong> PID Auto-Tune, HMI VNC + ПК и Android APK + полная SCADA</li></ul>
+                </div>
+                <div class="product-footer"><div class="product-price">$18,000 USD</div></div>
+            </div>
+        </div></div>
+        <div class="shared-options-box reveal-up" id="sharedOptionsBox">
+        <div class="shared-software-banner"><div class="ssb-icon">🚀</div><div><h4>Одинаковые возможности ПО при любой гидравлике</h4><p>MİNİMİX, PROMİX, PROMAX, ALP 2017 и GROVIA работают на одном профессиональном программном ядре без искусственных ограничений.</p></div></div>
+        <div class="shared-brochure-strip" id="opsiyonel-moduller">
+            <div class="sbs-head"><div><h3>Продвинутые функции и опциональные модули</h3><p>Базовая комплектация включена в цену выше. Опциональные модули подбираются под задачи вашей теплицы и рассчитываются отдельно.</p></div><span class="opt-price-pill">Опция — расчёт по проекту</span></div>
+            <ul class="pm-opt-list"><li><span>🎯</span><div><strong>PID + Auto-Tune (Автонастройка) — ПИД-регулирование + автоматическая калибровка одним нажатием</strong><small>В отличие от обычных клапанов, ПИД-алгоритм учитывает задержку трубы и плавно выходит на точный EC и pH без колебаний. Auto-Tune сам измеряет реакцию гидравлики за один тест. Исключает перерасход кислоты и удобрений, защищает корни и гарантирует стабильный раствор без долгой ручной настройки.</small></div></li><li><span>☀️</span><div><strong>Полив по солнечной радиации — Запуск полива по накопленной солнечной энергии (Дж/см²)</strong><small>Накапливает реальную солнечную энергию: учащает полив в жару и автоматически ждёт в пасмурную погоду. Защищает от перелива и засухи, повышает качество плодов и урожайность.</small></div></li><li><span>💨</span><div><strong>Анализ и контроль VPD — Дефицит давления пара — баланс транспирации листа</strong><small>Оценивает реальную силу испарения по температуре и влажности, согласуя туман и вентиляцию для открытых устьиц растения. Снижает вершинную гниль, ожоги листьев и риск грибковых заболеваний.</small></div></li><li><span>💡</span><div><strong>Контроль и учёт DLI — Дневной интеграл освещённости (моль/м²)</strong><small>Суммирует естественный и искусственный свет за день, выключая досветку по достижении суточной нормы. Существенно экономит электроэнергию и выравнивает рост круглый год.</small></div></li><li><span>♻️</span><div><strong>Учёт дренажа и возврат воды — Анализ стока и безопасное повторное смешивание по EC</strong><small>Измеряет процент дренажа, корректирует порог радиации и возвращает дренаж в полив в безопасных пределах EC. Экономия воды и удобрений до 30% без засоления субстрата.</small></div></li><li><span>🛢️</span><div><strong>Растворные баки (до 16 баков) — Сигналы полный/пустой и очерёдное автонаполнение</strong><small>Контролирует уровень до 16 баков и автоматически по очереди готовит и перемешивает в них раствор с нужным EC/pH. Готовые питательные баки под разные культуры и фазы роста 24/7.</small></div></li><li><span>⚙️</span><div><strong>Динамические группы насосов и клапанов — Гибкая привязка по бакам, раздельные рецепты и чистая вода</strong><small>Назначает отдельный насос и группу клапанов на каждый бак, а также независимые рецепты и промывку чистой водой. Одна машина обслуживает несколько отделений вместо покупки лишних установок.</small></div></li><li><span>🚨</span><div><strong>Аварии пустых баков удобрений и воды — Контроль остатка и защита от сухого хода</strong><small>Предупреждает о низком уровне маточных баков и исходной воды и блокирует насосы при угрозе сухого хода. Защищает насосы от поломки и предотвращает скрытую потерю урожая.</small></div></li><li><span>➕</span><div><strong>Расширение клапанов, насосов и каналов — Масштабирование сверх стандартной комплектации</strong><small>Добавление дополнительных клапанов, насосов и каналов дозации удобрений по требованиям вашего проекта. Начните с базовой модели и легко расширяйтесь с ростом теплицы.</small></div></li></ul>
+        </div></div>
     </section>
 
     <!-- GROVIA OTOMASYON HÜCRESİ -->
     <section id="grovia" class="section section-grovia">
-        <div class="grovia-container" id="groviaContent"></div>
+        <div class="grovia-container" id="groviaContent">
+        <div class="grovia-top-grid">
+            <div class="grovia-intro reveal-up visible">
+                <p class="section-eyebrow eyebrow-light">Ячейка автоматизации нового поколения</p>
+                <h2>GROVIA<br><span class="text-light">Полив, климат и мульти-теплица в одном ядре</span></h2>
+                <p class="grovia-desc">GROVIA — это полноценная модульная ячейка автоматизации для всех инженерных узлов теплицы. Промышленный ARM и сетевой модуль объединены на одной плате: установка внутрь машины полива, автономный климат-контроль или 1 полив + 1 климат одновременно.</p>
+                <div class="grovia-price-pill">📐 Конфигурация и расчёт по проекту</div>
+            </div>
+            <div class="grovia-visual-col reveal-up visible"><img src="grovia-showcase.png" alt="GROVIA Modüler Sera Otomasyon Hücresi" class="grovia-showcase-img" width="760" height="440" loading="lazy"></div>
+        </div>
+        <div class="grovia-modes-grid reveal-up visible"><div class="grovia-mode-card"><div class="gmc-icon">💧</div><h4>Контроллер машины фертигации</h4><p>Встраивается в новые или существующие машины полива: самообучающийся EC/pH PID + Auto-Tune до 10+1 каналов и 32 клапана.</p></div><div class="grovia-mode-card"><div class="gmc-icon">🌡️</div><h4>Автономный климат-контроллер</h4><p>Полное управление климатом: форточки, шторы, туман, циркуляция, pad-fan, CO2, котёл, буферный бак и контуры обогрева.</p></div><div class="grovia-mode-card"><div class="gmc-icon">🔗</div><h4>2 в 1 + объединение нескольких CPU</h4><p>1 полив + 1 климат на одной плате, а при расширении дополнительные CPU объединяются в едином центре настройки.</p></div></div>
+        <div class="grovia-features-grid reveal-up visible"><div class="anx-feature grovia-feature-card"><div class="anx-icon">⚡</div><div><h4>Единая плата ARM + сетевой процессор</h4><p>Промышленное ядро ARM выполняет все алгоритмы автономно, а сетевой модуль обеспечивает Web SCADA и архив событий.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔌</div><div><h4>Распределённый ввод-вывод (26 моделей)</h4><p>Выносные модули DI/DO, быстрой дозации, 4–20 мА / 0–10 В и PT100 по изолированному RS485 и резервному Ethernet.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🧩</div><div><h4>Масштабирование на много теплиц</h4><p>Добавляйте CPU на каждый сектор, разделяя общую метеостанцию, котёл, теплоаккумулятор и узел полива из одного центра.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🧪</div><div><h4>Обучаемый EC/pH PID + Auto-Tune</h4><p>Учитывает задержку трубы, адаптирует усиление pH, сохраняет пропорции удобрений и запоминает стартовые расходы.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔍</div><div><h4>Активная диагностика и объяснение причин</h4><p>Выявляет засоры, прорыв трубы, пустые баки и зависшие датчики; каждое решение понятно объясняется на всех экранах.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🛡️</div><div><h4>Автономность 24/7 без ПК и интернета</h4><p>Промышленная прошивка без утечек памяти, часы на батарее, резервные кривые при обрыве датчиков и защита от сбоев питания.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🖥️</div><div><h4>Windows, Linux, Web и Android 3D-мониторинг</h4><p>Мультимониторные панели, реалистичная 3D-визуализация теплицы и котельной, графики и доступ без абонентской платы.</p></div></div><div class="anx-feature grovia-feature-card"><div class="anx-icon">🔒</div><div><h4>Защищённые OTA-обновления</h4><p>Криптографическая подпись прошивок, блокировка во время полива и автоматический откат при сбое.</p></div></div></div>
+        <div class="grovia-units-block reveal-up visible">
+            <div class="grovia-units-header"><h3>Инженерная глубина всех узлов теплицы</h3><p>GROVIA координирует работу всех климатических, тепловых и гидропонных подсистем:</p></div>
+            <div class="grovia-units-grid"><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🪟</span><h4>Форточки, ветер и дождь</h4></div><p>Восток/Запад с приоритетом подветренной стороны, матрица ветер/дождь, штормовая защита, точка росы и импульсное проветривание в мороз.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🎭</span><h4>Шторы (тепловая и затеняющая)</h4></div><p>Раздельные или комбинированные шторы, пропорциональное затенение по радиации, зазор от конденсата и синхронизация с морозом.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌫️</span><h4>Туман высокого давления</h4></div><p>Режимы по температуре/влажности, дефициту влаги и VPD; блокировка по точке росы, клапан сброса давления и связь с вентиляторами.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌀</span><h4>Циркуляционные вентиляторы</h4></div><p>Плавный 0–10 В контроль скорости по рампе, устранение расслоения воздуха и форсирование при тумане.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">❄️</span><h4>C-Pad и вытяжные вентиляторы</h4></div><p>Многоступенчатые вентиляторы + 0–10 В, блокировка по энтальпии мокрого термометра и пред-открытие заслонки от вакуума.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🫧</span><h4>Дозация CO2 и защита по дыму</h4></div><p>Баллонный/жидкий CO2, дымовые газы котла и ГПУ; датчики CO/этилена, сброс тепла в буфер и аварийное проветривание.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🔥</span><h4>Котлы, геотермия и теплоаккумулятор</h4></div><p>Газ, жидкотопливный, твердотопливный, теплообменник и приводная геотермия; динамическая температура котла, разгрузка и буферный бак.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">🌡️</span><h4>Контуры обогрева и коллекторы</h4></div><p>Рельсовый, прикорневой обогрев и снеготаяние; 3-ходовой смеситель, 2-ходовой клапан и прямой насос, взаимопомощь контуров.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">💧</span><h4>Полив, дозация, баки и гидропоника</h4></div><p>Время, объём и радиация; обучаемый EC/pH PID Auto-Tune, до 16 баков с группами насосов/клапанов, возврат дренажа, УФ, аэропоника и прилив-отлив.</p></div><div class="grovia-unit-card"><div class="guc-head"><span class="guc-icon">💡</span><h4>Досветка DLI, метео и причины</h4></div><p>Контроль DLI с защитой от перегрева, усреднение метеодатчиков, 8 периодов в сутки и единые понятные причины каждого действия.</p></div></div>
+        </div></div>
     </section>
 
     <!-- AGRINEXUS -->
     <section id="agrinexus" class="section section-agrinexus">
         <div class="agrinexus-grid">
-            <div class="agrinexus-content reveal-up" id="agrinexusContent"></div>
+            <div class="agrinexus-content reveal-up" id="agrinexusContent">
+        <p class="section-eyebrow eyebrow-light">Модульная программная платформа для теплиц</p>
+        <h2>AgriNexus<br><span class="text-light">Все программы для теплицы под одной крышей</span></h2>
+        <div class="anx-modular-badge">🧩 Модульный выбор — платите только за нужные вашей теплице модули</div>
+        <p class="agrinexus-desc">AgriNexus переносит все возможности автоматизации GROVIA на архитектуру с центральным ПК и удалённым I/O, раскрывая полную вычислительную мощность компьютера. Работает на Windows, Linux, Web и Android; приобретайте и подключайте только нужные модули.</p>
+        <div class="anx-features-grid"><div class="anx-feature"><div class="anx-icon">🖥️</div><div><h4>Ядро ПК с удалённым I/O</h4><p>Все функции климата, котельной, коллекторов, полива и EC/pH PID Auto-Tune от GROVIA на мощном ПК для неограниченного числа теплиц.</p></div></div><div class="anx-feature"><div class="anx-icon">📷</div><div><h4>Контроль роста растений по камерам</h4><p>Наблюдение за ростом и созреванием плодов (например, томатов) через тепличные камеры с визуальным архивом развития.</p></div></div><div class="anx-feature"><div class="anx-icon">📍</div><div><h4>Онлайн-локация персонала и учёт по тоннелям</h4><p>Фиксация перемещений сотрудников, времени входа в тоннель, длительности прохода и статуса выполненных работ.</p></div></div><div class="anx-feature"><div class="anx-icon">⚖️</div><div><h4>Учёт сбора урожая и взвешивания по тоннелям</h4><p>Интеграция с весами для точного учёта собранного урожая по каждому тоннелю и сотруднику.</p></div></div><div class="anx-feature"><div class="anx-icon">💰</div><div><h4>Учёт расхода ресурсов, энергии и финансов</h4><p>Контроль расхода воды, удобрений, электричества, топлива и труда с расчётом себестоимости и бухгалтерией затрат.</p></div></div><div class="anx-feature"><div class="anx-icon">📊</div><div><h4>Реалистичная 3D-визуализация и графики</h4><p>Живое отображение работы форточек, штор, вентиляторов, клапанов и котлов на нескольких мониторах с архивом трендов.</p></div></div><div class="anx-feature"><div class="anx-icon">🧩</div><div><h4>Единая крыша и модульное расширение</h4><p>Все тепличные программы объединены в одном интерфейсе — гибкий подбор модулей под любой масштаб хозяйства.</p></div></div><div class="anx-feature"><div class="anx-icon">📱</div><div><h4>Windows, Linux, Web и Android</h4><p>Единая работа на всех настольных и мобильных платформах без абонентской платы.</p></div></div></div></div>
             <div class="agrinexus-visual reveal-up delay-1">
                 <img src="agrinexus-dashboard.png" alt="AgriNexus SCADA Sera İzleme ve Kontrol Yazılımı Dashboard" width="800" height="500" loading="lazy">
                 <div class="anx-data-overlay">
@@ -189,26 +289,26 @@
 
     <!-- İKLİMLENDİRME -->
     <section id="iklimlendirme" class="section section-gray">
-        <div class="section-header reveal-up" id="climateHeader"></div>
-        <div class="climate-products-grid" id="climateGrid"></div>
+        <div class="section-header reveal-up" id="climateHeader"><p class="section-eyebrow">Климат теплицы</p><h2>Системы<br><span class="text-accent">Климат-контроля</span></h2><p class="section-desc">Модульные системы климат-контроля от 1 до 6 зон: отопление, вентиляция, шторы, увлажнение и pad-fan. Доступны на базе PLC/HMI или ячейки GROVIA ARM, с опциями VPD, DLI, радиации, CO2 и управлением с ПК и Android APK.</p><a href="/sera-iklimlendirme" class="section-guide-link">Запрос →</a></div>
+        <div class="climate-products-grid" id="climateGrid"><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-1sektor.png" alt="Система 1 зоны" width="280" height="200" loading="lazy"><span class="climate-badge">Начальный</span></div><div class="climate-product-body"><h3>Система 1 зоны</h3><p class="climate-product-desc">Управление климатом одной зоны для малых и средних теплиц. Отопление, вентиляция, затенение и увлажнение с одной панели Flexem. Надёжное управление Delta AS218.</p><ul class="climate-specs"><li>1 независимая климатическая зона</li><li>Сенсорная панель Flexem HMI</li><li>ПЛК Delta AS218</li><li>Метеостанция в комплекте</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-1sektor.png" alt="Система 2 зон" width="280" height="200" loading="lazy"><span class="climate-badge">Компактная</span></div><div class="climate-product-body"><h3>Система 2 зон</h3><p class="climate-product-desc">Управление двумя отдельными зонами теплицы с независимыми климатическими профилями. Разные растения, разные требования — каждая зона в своём оптимуме.</p><ul class="climate-specs"><li>2 независимые климатические зоны</li><li>Сенсорная панель Flexem HMI</li><li>ПЛК Delta AS218</li><li>Независимый контроль темп./влаж.</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-3sektor.png" alt="Система 3 зон" width="280" height="200" loading="lazy"><span class="climate-badge">Популярная</span></div><div class="climate-product-body"><h3>Система 3 зон</h3><p class="climate-product-desc">Управление тремя независимыми зонами для средних и крупных объектов. Каждая зона со своим климатическим профилем. Полное решение с метеостанцией и датчиками.</p><ul class="climate-specs"><li>3 независимые климатические зоны</li><li>Сенсорная панель Flexem HMI</li><li>Расширенный пульт управления</li><li>3 комплекта датчиков</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-3sektor.png" alt="Система 4 зон" width="280" height="200" loading="lazy"><span class="climate-badge">Профессиональная</span></div><div class="climate-product-body"><h3>Система 4 зон</h3><p class="climate-product-desc">Управление крупными тепличными комплексами с четырьмя независимыми зонами. Профессиональный контроль с межзонными стратегиями, таймерами и сценариями аварий.</p><ul class="climate-specs"><li>4 независимые климатические зоны</li><li>Сенсорная панель Flexem HMI</li><li>Расширенный пульт</li><li>4 комплекта датчиков</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-6sektor.png" alt="Система 5 зон" width="280" height="200" loading="lazy"><span class="climate-badge">Промышленная</span></div><div class="climate-product-body"><h3>Система 5 зон</h3><p class="climate-product-desc">Пять независимых климатических зон для крупных промышленных теплиц. Полная интеграция с AgriNexus SCADA; удалённый мониторинг и отчётность. Каждая зона работает автономно.</p><ul class="climate-specs"><li>5 независимых климатических зон</li><li>Сенсорная панель Flexem HMI</li><li>Промышленный шкаф управления</li><li>5 комплектов датчиков + метеостанция</li></ul></div></div><div class="climate-product-card reveal-up visible"><div class="climate-product-img"><img src="iklim-6sektor.png" alt="Система 6 зон" width="280" height="200" loading="lazy"><span class="climate-badge">Флагман</span></div><div class="climate-product-body"><h3>Система 6 зон</h3><p class="climate-product-desc">Максимальная мощность — полный контроль шести независимых зон. Промышленный шкаф, большой HMI экран, полный пакет датчиков. Безупречное управление климатом даже в крупнейших комплексах.</p><ul class="climate-specs"><li>6 независимых климатических зон</li><li>Сенсорная панель Flexem HMI</li><li>Промышленный шкаф управления</li><li>6 комплектов датчиков + метеостанция</li></ul></div></div></div>
     </section>
 
     <!-- SENSÖR & ÖLÇÜM -->
     <section id="sensorler" class="section">
-        <div class="section-header reveal-up" id="sensorsHeader"></div>
+        <div class="section-header reveal-up" id="sensorsHeader"><p class="section-eyebrow">Датчики и измерение</p><h2>EC / pH<br><span class="text-accent">Системы измерения</span></h2><p class="section-desc">Высокоточные приборы EC и pH, трансмиттеры, датчики и калибровочные растворы для промышленных и сельскохозяйственных применений. В партнёрстве с SANELSİS.</p><a href="/ec-ph-olcum" class="section-guide-link">Запрос →</a></div>
         <div class="sensors-filter" id="sensorsFilter"></div>
-        <div class="sensors-grid" id="sensorsGrid"></div>
+        <div class="sensors-grid" id="sensorsGrid"><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="minimix.png" alt="Машина фертигации" width="220" height="180" loading="lazy"><span class="sensor-badge">Машина</span></div><div class="sensor-card-body"><h3>Машина фертигации</h3><p class="sensor-tagline">Блок автоматизации, разработанный для точного управления поливом и фертигацией.</p><ul class="sensor-specs"><li>✓ Точный контроль полива</li><li>✓ Точный контроль подкормки</li><li>✓ Блок автоматизации</li><li>✓ Сенсорный HMI</li><li>✓ Компактный дизайн</li><li>✓ Лёгкая интеграция</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-kontrol-pano.png" alt="Блок управления фертигацией" width="220" height="180" loading="lazy"><span class="sensor-badge">Панель управления</span></div><div class="sensor-card-body"><h3>Блок управления фертигацией</h3><p class="sensor-tagline">Блок автоматизации, разработанный для точного управления поливом и фертигацией.</p><ul class="sensor-specs"><li>✓ Точный контроль полива</li><li>✓ Точный контроль подкормки</li><li>✓ Блок автоматизации</li><li>✓ Сенсорный HMI</li><li>✓ Компактный дизайн</li><li>✓ Лёгкая интеграция</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-transmitter.png" alt="EC Transmitter (4-20mA)" width="220" height="180" loading="lazy"><span class="sensor-badge">Промышленный</span></div><div class="sensor-card-body"><h3>EC Transmitter (4-20mA)</h3><p class="sensor-tagline">Трансмиттер EC — Промышленный и Сельскохозяйственный</p><ul class="sensor-specs"><li>✓ Питание: 12 - 24 VDC</li><li>✓ Диапазон: 0.0 - 10.00 мС/см</li><li>✓ Разрешение: 0.01 мС/см</li><li>✓ Выход: 4-20мА аналоговый</li><li>✓ Авто температурная компенсация</li><li>✓ Защита IP65</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-transmitter.png" alt="pH Transmitter (4-20mA)" width="220" height="180" loading="lazy"><span class="sensor-badge">Промышленный</span></div><div class="sensor-card-body"><h3>pH Transmitter (4-20mA)</h3><p class="sensor-tagline">Трансмиттер pH — Промышленный и Сельскохозяйственный</p><ul class="sensor-specs"><li>✓ Питание: 12 - 24 VDC</li><li>✓ Диапазон: 0.00 - 14.00 pH</li><li>✓ Разрешение: 0.01 pH</li><li>✓ Выход: 4-20мА аналоговый</li><li>✓ Авто температурная компенсация</li><li>✓ Защита IP65</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-metre.png" alt="EC Metre (RS485 Modbus)" width="220" height="180" loading="lazy"><span class="sensor-badge">Цифровой</span></div><div class="sensor-card-body"><h3>EC Metre (RS485 Modbus)</h3><p class="sensor-tagline">EC Метр Трансмиттер — RS485 Modbus RTU</p><ul class="sensor-specs"><li>✓ Диапазон: 0 - 10 мС/см</li><li>✓ RS485 Modbus RTU связь</li><li>✓ Высокоточный датчик</li><li>✓ Интеграция с ПЛК / SCADA</li><li>✓ Эпоксидный корпус, графитовый электрод</li><li>✓ Сельское хозяйство и промышленность</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-metre.png" alt="pH Metre (RS485 Modbus)" width="220" height="180" loading="lazy"><span class="sensor-badge">Цифровой</span></div><div class="sensor-card-body"><h3>pH Metre (RS485 Modbus)</h3><p class="sensor-tagline">pH Метр Трансмиттер — RS485 Modbus RTU</p><ul class="sensor-specs"><li>✓ Диапазон: 0.00 - 14.00 pH</li><li>✓ RS485 Modbus RTU связь</li><li>✓ Высокоточное измерение</li><li>✓ Интеграция с ПЛК / SCADA</li><li>✓ Совместимость с системами автоматизации</li><li>✓ Сельское хозяйство и промышленность</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-probu.png" alt="EC Датчик" width="220" height="180" loading="lazy"><span class="sensor-badge">Запчасть</span></div><div class="sensor-card-body"><h3>EC Датчик</h3><p class="sensor-tagline">Сельскохозяйственный EC датчик</p><ul class="sensor-specs"><li>✓ Эпоксидный корпус</li><li>✓ Графитовый электрод</li><li>✓ Быстрое и надёжное измерение</li><li>✓ Совместим со всеми EC приборами</li><li>✓ Для сельского хозяйства</li><li>✓ Долговечная конструкция</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-probu.png" alt="pH Датчик" width="220" height="180" loading="lazy"><span class="sensor-badge">Запчасть</span></div><div class="sensor-card-body"><h3>pH Датчик</h3><p class="sensor-tagline">pH Датчик — Ag-AgCl Референс</p><ul class="sensor-specs"><li>✓ Референс: Ag-AgCl</li><li>✓ Корпус: Эпоксид</li><li>✓ Диапазон: 0-13 pH</li><li>✓ Мембрана GX2</li><li>✓ Разъём BNC</li><li>✓ Высокая точность</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ec-metre-taski.png" alt="Проточный EC Метр" width="220" height="180" loading="lazy"><span class="sensor-badge">Проточный</span></div><div class="sensor-card-body"><h3>Проточный EC Метр</h3><p class="sensor-tagline">Проточный EC TDS Метр и Термометр</p><ul class="sensor-specs"><li>✓ Питание 220В</li><li>✓ Проточное измерение</li><li>✓ EC + TDS + Температура</li><li>✓ Цифровой дисплей</li><li>✓ Проточный или баковый</li><li>✓ Теплица и промышленность</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-ph-metre-taski.png" alt="Проточный pH Метр" width="220" height="180" loading="lazy"><span class="sensor-badge">Проточный</span></div><div class="sensor-card-body"><h3>Проточный pH Метр</h3><p class="sensor-tagline">Проточный pH Метр</p><ul class="sensor-specs"><li>✓ Питание 220В</li><li>✓ Проточное измерение</li><li>✓ Диапазон: 0.00 - 14.00 pH</li><li>✓ Цифровой дисплей</li><li>✓ Проточный или баковый</li><li>✓ Теплица и промышленность</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-vana-fib.jpg" alt="Клапан удобрений (FIB)" width="220" height="180" loading="lazy"><span class="sensor-badge">Аксессуар</span></div><div class="sensor-card-body"><h3>Клапан удобрений (FIB)</h3><p class="sensor-tagline">Электрический клапан — Химическое дозирование</p><ul class="sensor-specs"><li>✓ Для химического дозирования</li><li>✓ Совместим с контролем pH и EC</li><li>✓ Электрическое управление</li><li>✓ Устойчив к кислотам и удобрениям</li><li>✓ Интеграция с автоматизацией</li><li>✓ Долговечная конструкция</li></ul></div></div><div class="sensor-card reveal-up visible"><div class="sensor-card-img"><img src="sensor-vana-baccara.jpg" alt="Клапан удобрений (BACCARA)" width="220" height="180" loading="lazy"><span class="sensor-badge">Премиум</span></div><div class="sensor-card-body"><h3>Клапан удобрений (BACCARA)</h3><p class="sensor-tagline">BACCARA GEM-SOL Прямого Действия</p><ul class="sensor-specs"><li>✓ Бренд BACCARA GEM-SOL</li><li>✓ Клапан прямого действия</li><li>✓ Для систем дозирования pH и EC</li><li>✓ Высокая устойчивость к кислотам</li><li>✓ Полная интеграция с автоматизацией</li><li>✓ Профессиональное качество</li></ul></div></div></div>
     </section>
 
     <!-- MÜHENDİSLİK -->
     <section class="section">
-        <div class="section-header reveal-up" id="engineeringHeader"></div>
-        <div class="about-features" id="engineeringGrid" style="max-width:900px;margin:0 auto"></div>
+        <div class="section-header reveal-up" id="engineeringHeader"><p class="section-eyebrow">Наш подход</p><h2>Инженерное<br><span class="text-accent">преимущество</span></h2></div>
+        <div class="about-features" id="engineeringGrid" style="max-width:900px;margin:0 auto"><div class="about-feature reveal-up visible"><div class="feature-icon">📐</div><div><h4>Индивидуальный проект</h4><p>Индивидуальное инженерное решение для каждого тепличного проекта. Мы не продаём стандартные продукты.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">🏭</div><div><h4>Собственное производство</h4><p>Все оборудование и пульты управления производятся нашей командой на современном заводе в Анталии.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">💻</div><div><h4>Разработка ПО</h4><p>Всё ПО, включая AgriNexus, разработано собственными силами. Кастомизация под заказчика.</p></div></div><div class="about-feature reveal-up visible"><div class="feature-icon">🔧</div><div><h4>Полевая поддержка</h4><p>Техподдержка 24/7, удалённое вмешательство, контракты на обслуживание и гарантия на запчасти.</p></div></div></div>
     </section>
 
     <!-- İLETİŞİM -->
     <section id="iletisim" class="section section-gray">
-        <div class="section-header reveal-up" id="contactHeader"></div>
+        <div class="section-header reveal-up" id="contactHeader"><p class="section-eyebrow">Контакты</p><h2>Обсудим<br><span class="text-accent">ваш проект</span></h2><p class="section-desc">Заполните форму, чтобы обсудить проект автоматизации теплицы или получить информацию о продукции. Мы свяжемся с вами в ближайшее время.</p></div>
         <div class="contact-grid" id="contactGrid"></div>
     </section>
 
@@ -260,15 +360,15 @@
         <div class="product-modal" id="productModal" onclick="event.stopPropagation()"></div>
     </div>
 
-    <script src="siteData.js?v=20261218a"></script>
-    <script src="script.js?v=20261218a"></script>
+    <script src="siteData.js?v=20261218b"></script>
+    <script src="script.js?v=20261218b"></script>
 
     <!-- Firebase SDK -->
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
 
-    <script src="tracker.js?v=20261218a"></script>
+    <script src="tracker.js?v=20261218b"></script>
 
         <!-- SEO Noscript Fallback (RU) -->
     <noscript>

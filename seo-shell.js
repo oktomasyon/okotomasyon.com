@@ -118,7 +118,9 @@
                     <a href="/sera-sulama-makinesi" class="nav-dropdown-trigger">${T.products} ▾</a>
                     <div class="nav-dropdown-menu">
                         <a href="/sera-sulama-makinesi">${T.products}</a>
+                        <a href="/sulama-otomasyonu">${T.irrigationAuto || 'Sulama Otomasyonu'}</a>
                         <a href="/grovia-sera-otomasyon">${T.grovia}</a>
+                        <a href="/agrinexus-sera-scada">AgriNexus SCADA</a>
                         <a href="/sera-iklimlendirme">${T.climate}</a>
                         <a href="/ec-ph-olcum">${T.sensors}</a>
                         <a href="/bitki-gelisim-kontrol">${T.growth}</a>
@@ -197,7 +199,9 @@
                 <a href="/az">🇦🇿 Azərbaycanca</a>` : `
                 <a href="/">${T.home}</a>
                 <a href="/sera-sulama-makinesi">${T.products}</a>
+                <a href="/sulama-otomasyonu">${T.irrigationAuto || 'Sulama Otomasyonu'}</a>
                 <a href="/grovia-sera-otomasyon">${T.grovia}</a>
+                <a href="/agrinexus-sera-scada">AgriNexus SCADA</a>
                 <a href="/sera-iklimlendirme">${T.climate}</a>
                 <a href="/ec-ph-olcum">${T.sensors}</a>
                 <a href="/bitki-gelisim-kontrol">${T.growth}</a>
@@ -252,6 +256,8 @@
                     <h4>${T.solutions}</h4>
                     <a href="/grovia-sera-otomasyon">${T.grovia}</a>
                     <a href="/sera-sulama-makinesi">${T.products}</a>
+                    <a href="/sulama-otomasyonu">${T.irrigationAuto || 'Sulama Otomasyonu'}</a>
+                    <a href="/agrinexus-sera-scada">AgriNexus SCADA</a>
                     <a href="/sera-iklimlendirme">${T.climate}</a>
                     <a href="/ec-ph-olcum">${T.sensors}</a>
                     <a href="/bitki-gelisim-kontrol">${T.growth}</a>

@@ -93,6 +93,26 @@
               "@type": "Question",
               "name": "pH nedir ve neden PID Auto-Tune önemlidir?",
               "acceptedAnswer": { "@type": "Answer", "text": "pH, suyun asitlik/bazlık derecesidir (seralarda genellikle 5,5–6,5 aralığı hedeflenir). pH tampon bölgesi doğrusal olmadığı için OK Otomasyon'un bölgesel kazanç uyarlamalı PID + Auto-Tune motoru salınım ve asit aşımı olmadan hızlı denge sağlar." }
+            },
+            {
+              "@type": "Question",
+              "name": "4–20 mA analog transmitter ile RS485 Modbus RTU transmitter arasındaki fark nedir?",
+              "acceptedAnswer": { "@type": "Answer", "text": "4–20 mA analog çıkış uzun mesafede gürültüye dayanıklıdır ve her PLC analog girişine doğrudan bağlanır; kablo kopmasında 3 mA altı arıza algılanır. RS485 Modbus RTU ise tek çift kablo üzerinden birden çok sensörün EC, pH ve sıcaklık verisini dijital doğrulukla aktarır." }
+            },
+            {
+              "@type": "Question",
+              "name": "Drenaj suyunun EC değeri geri dönüşte nasıl kontrol edilir?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Drenaj hattındaki EC transmitterı süzülen suyun tuzluluğunu ölçer. Eğer drenaj EC değeri güvenlik sınırını aşarsa sistem geri dönüş karışım oranını otomatik kısar veya temiz su ile seyrelterek kök bölgesini tuzlanmaya karşı korur." }
+            },
+            {
+              "@type": "Question",
+              "name": "EC ve pH probları ne sıklıkla kalibre edilmeli ve temizlenmelidir?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yoğun seralarda ayda bir standart tampon sıvılarıyla (pH 4.01/7.01 ve EC 1.41/2.76 mS/cm) tek tuş kalibrasyon kontrolü ve kireç/alg birikimine karşı prob temizliği önerilir." }
+            },
+            {
+              "@type": "Question",
+              "name": "Gübre veya asit tankı boşaldığında sistem bunu nasıl anlar?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Tank seviye şamandıralarına ek olarak dozaj aktifken EC/pH sensörü beklenen artışı görmezse aktif arıza teşhis motoru boş gübre tankı veya tıkalı enjeksiyon uyarısı vererek bitkiyi besinsiz bırakmaz." }
             }
           ]
         }
@@ -103,7 +123,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218a">
+    <link rel="stylesheet" href="styles.css?v=20261218b">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -218,6 +238,15 @@
             </div>
         </div>
 
+        <h2>4–20 mA Analog ve RS485 Modbus RTU Seçimi + Drenaj EC Kontrolü</h2>
+        <p>Doğru gübrelemenin ilk şartı kararlı ve gürültüden arınmış ölçümdür. Hem MİNİMİX, PROMİX, PROMAX, ALP 2017 makinelerimizde hem de <a href="/grovia-sera-otomasyon" style="color:#16a34a;font-weight:700;">GROVIA dağıtık I/O</a> sistemlerimizde iki farklı endüstriyel haberleşme altyapısı desteklenir:</p>
+        <ul>
+            <li><strong>4–20 mA Analog Transmitter (Uzun Hat Dayanımı):</strong> Akım döngüsü olduğu için yüzlerce metrelik kablo mesafelerinde voltaj düşümü yaşanmaz. Kontrolcümüz 4–20 mA dışındaki sapmaları anlık izleyerek kablo kopması veya prob arızasını operatöre bildirir.</li>
+            <li><strong>RS485 Modbus RTU Dijital Transmitter:</strong> Çoklu drenaj tankı veya 16 adede kadar <a href="/sulama-otomasyonu" style="color:#16a34a;font-weight:700;">solüsyon tankı</a> bulunan büyük tesislerde tek veri hattı üzerinden birden çok EC, pH ve sıcaklık verisini kayıpsız taşır.</li>
+            <li><strong>Otomatik Sıcaklık Kompanzasyonu (ATC):</strong> Su sıcaklığı değiştikçe elektriksel iletkenlik sapar; ATC devresi tüm ölçümleri 25 °C referansına normalize ederek yaz-kış aynı hassasiyeti korur.</li>
+            <li><strong>EC Korumalı Drenaj Geri Dönüşü:</strong> <a href="/bitki-gelisim-kontrol" style="color:#16a34a;font-weight:700;">Topraksız tarım ve drenaj geri dönüşünde</a> drenaj EC değeri kritik eşiği aşarsa karışım oranı otomatik kısılır ve kök bölgesinde tuz birikmesi engellenir.</li>
+        </ul>
+
         <h2>Sıkça Sorulan Sorular</h2>
         <div class="seo-faq">
             <div class="seo-faq-item">
@@ -226,8 +255,32 @@
             </div>
             <div class="seo-faq-item">
                 <h4>pH kontrolünde neden Auto-Tune ve bölgesel kazanç gerekir?</h4>
-                <p>Suyun pH eğrisi tampon bölgede (pH ~6,5) sert, serbest bölgede hızlı değişir. Akıllı yazılımımız pH tamponunda kazancı artırıp serbest bölgede kısarak salınım olmadan hedefe oturur.</p>
+                <p>Suyun pH eğrisi tampon bölgede sert, serbest bölgede hızlı değişir. Akıllı yazılımımız pH tamponunda kazancı artırıp serbest bölgede kısarak salınım olmadan hedefe oturur.</p>
             </div>
+            <div class="seo-faq-item">
+                <h4>4–20 mA ile RS485 Modbus transmitter arasında hangisini seçmeliyim?</h4>
+                <p>Standart makinelerde hem analog 4–20 mA hem dijital RS485 desteklenir; dağınık çoklu tank veya drenaj istasyonlarında RS485 kablolamayı sadeleştirir.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>Drenaj geri dönüşünde tuzlanma tehlikesi nasıl önlenir?</h4>
+                <p>Drenaj hattındaki EC transmitterı üst sınırı sürekli izler; değer yükseldiğinde geri kazanım oranını düşürerek taze ham suyla güvenli karışıma geçer.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>Problar ne kadar sürede kalibre edilmelidir?</h4>
+                <p>Aylık düzenli kalibrasyon doğrulaması ve sezonda bir temizleme önerilir; transmitterlarımızda tek menüden hızlı 2 nokta kalibrasyon yapılır.</p>
+            </div>
+            <div class="seo-faq-item">
+                <h4>Gübre bidonu boşaldığında veya enjeksiyon tıkandığında uyarı alabilir miyim?</h4>
+                <p>Evet. Tank seviye alarmlarına ek olarak aktif arıza teşhis motoru dozaja rağmen EC/pH tepkisi gelmezse anlık alarm üretir ve PC/Android APK ekranında nedenini açıklar.</p>
+            </div>
+        </div>
+        <div class="seo-related">
+            <a href="/sulama-otomasyonu">Sulama Otomasyonu &amp; PID</a>
+            <a href="/sera-sulama-makinesi">Sulama Gübreleme Makineleri</a>
+            <a href="/bitki-gelisim-kontrol">Radyasyon, VPD, DLI &amp; Drenaj</a>
+            <a href="/grovia-sera-otomasyon">GROVIA Otomasyon Hücresi</a>
+            <a href="/agrinexus-sera-scada">AgriNexus Sera SCADA</a>
+            <a href="/sera-otomasyon">Genel Sera Otomasyonu</a>
         </div>
 
         <div class="cta-section">
@@ -255,7 +308,7 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218a"></script>
-    <script src="tracker.js?v=20261218a"></script>
+    <script src="seo-shell.js?v=20261218b"></script>
+    <script src="tracker.js?v=20261218b"></script>
 </body>
 </html>
