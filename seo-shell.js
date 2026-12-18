@@ -484,6 +484,7 @@
         renderCartUI();
         syncLivePrices();
         initLightbox();
+        window.OKVisualDemos?.hydrateEmbeds(LANG || 'tr');
     }
 
     if (document.readyState === 'loading') {

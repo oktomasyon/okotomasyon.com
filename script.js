@@ -537,6 +537,10 @@ function renderProducts(L) {
     const optBox = document.getElementById('sharedOptionsBox');
     const opts = SITE.optionalModules && SITE.optionalModules[L];
     const bi = BROCHURE_I18N[L] || BROCHURE_I18N.tr;
+    const capData = SITE.plcCapacity && SITE.plcCapacity[L];
+    const capHtml = (window.OKVisualDemos && typeof window.OKVisualDemos.renderCapacityMatrix === 'function' && capData)
+        ? window.OKVisualDemos.renderCapacityMatrix(L, capData)
+        : '';
     if (optBox && opts) {
         optBox.setAttribute('id', 'sharedOptionsBox');
         optBox.innerHTML = `
@@ -547,6 +551,7 @@ function renderProducts(L) {
                     <p>${ps.softwareBannerDesc}</p>
                 </div>
             </div>
+            ${capHtml}
             <div class="shared-brochure-strip" id="opsiyonel-moduller">
                 <div class="sbs-head">
                     <div>
@@ -569,12 +574,33 @@ function renderProducts(L) {
     }
 }
 
+function focusGroviaUnitFromCard(unitKey) {
+    const stageId = 'groviaInteractiveStage';
+    const root = document.getElementById(stageId + '_root') || document.getElementById(stageId);
+    const autoBtn = root && root.querySelector(`[data-okvd-auto="${stageId}"].is-playing`);
+    if (autoBtn) autoBtn.click();
+    if (window.OKVisualDemos && typeof window.OKVisualDemos.selectGroviaUnit === 'function') {
+        window.OKVisualDemos.selectGroviaUnit(stageId, unitKey);
+    }
+    document.querySelectorAll('.grovia-unit-card[data-unit-key]').forEach(card => {
+        const isSel = card.getAttribute('data-unit-key') === unitKey;
+        card.classList.toggle('is-selected', isSel);
+        card.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+    });
+    if (root) {
+        root.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+}
+
 // ─── GROVIA OTOMASYON HÜCRESİ ───
 function renderGrovia(L) {
     const g = SITE.grovia && SITE.grovia[L];
     const el = document.getElementById('groviaContent');
     if (!g || !el) return;
-    const d = g.diagram;
+    const hasVd = Boolean(window.OKVisualDemos && typeof window.OKVisualDemos.renderGroviaStageHtml === 'function');
+    const stageHtml = hasVd
+        ? `<div class="grovia-stage-wrap reveal-up" id="groviaInteractiveStageWrap">${window.OKVisualDemos.renderGroviaStageHtml('groviaInteractiveStage', L)}</div>`
+        : '';
     el.innerHTML = `
         <div class="grovia-top-grid">
             <div class="grovia-intro reveal-up">
@@ -609,42 +635,7 @@ function renderGrovia(L) {
                 </div>`).join('')}
         </div>
 
-        <div class="grovia-svg-wrap reveal-up">
-            <svg viewBox="0 0 920 270" class="grovia-arch-svg" role="img" aria-label="${d.coreTitle}">
-                <defs>
-                    <linearGradient id="gCoreGrad" x1="0" y1="0" x2="1" y2="1">
-                        <stop offset="0%" stop-color="#16a34a" stop-opacity="0.28"/>
-                        <stop offset="100%" stop-color="#2563eb" stop-opacity="0.24"/>
-                    </linearGradient>
-                </defs>
-                <rect x="130" y="10" width="660" height="42" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)"/>
-                <text x="460" y="36" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">${d.top}</text>
-                <line x1="460" y1="52" x2="460" y2="74" stroke="#4ade80" stroke-width="2" stroke-dasharray="4 3"/>
-
-                <rect x="190" y="74" width="540" height="58" rx="14" fill="url(#gCoreGrad)" stroke="#4ade80" stroke-width="1.8"/>
-                <text x="460" y="99" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">${d.coreTitle}</text>
-                <text x="460" y="120" text-anchor="middle" fill="#cbd5e1" font-size="12.5" font-weight="500">${d.coreSub}</text>
-
-                <line x1="280" y1="132" x2="165" y2="156" stroke="#60a5fa" stroke-width="1.6"/>
-                <line x1="460" y1="132" x2="460" y2="156" stroke="#4ade80" stroke-width="1.6"/>
-                <line x1="640" y1="132" x2="755" y2="156" stroke="#60a5fa" stroke-width="1.6"/>
-
-                <rect x="20" y="156" width="280" height="42" rx="10" fill="rgba(37,99,235,0.16)" stroke="rgba(96,165,250,0.45)"/>
-                <text x="160" y="181" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="600">${d.mode1}</text>
-
-                <rect x="320" y="156" width="280" height="42" rx="10" fill="rgba(22,163,74,0.16)" stroke="rgba(74,222,128,0.45)"/>
-                <text x="460" y="181" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="600">${d.mode2}</text>
-
-                <rect x="620" y="156" width="280" height="42" rx="10" fill="rgba(37,99,235,0.16)" stroke="rgba(96,165,250,0.45)"/>
-                <text x="760" y="181" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="600">${d.mode3}</text>
-
-                <rect x="20" y="216" width="430" height="40" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.18)"/>
-                <text x="235" y="241" text-anchor="middle" fill="#86efac" font-size="12.5" font-weight="600">${d.io}</text>
-
-                <rect x="470" y="216" width="430" height="40" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.18)"/>
-                <text x="685" y="241" text-anchor="middle" fill="#93c5fd" font-size="12.5" font-weight="600">${d.multi}</text>
-            </svg>
-        </div>
+        ${stageHtml}
 
         <div class="grovia-features-grid reveal-up">
             ${g.features.map(f => `
@@ -660,13 +651,26 @@ function renderGrovia(L) {
                 <p>${g.unitsDesc}</p>
             </div>
             <div class="grovia-units-grid">
-                ${(g.unitCapabilities || []).map(u => `
-                    <div class="grovia-unit-card">
-                        <div class="guc-head"><span class="guc-icon">${u.icon}</span><h4>${u.title}</h4></div>
+                ${(g.unitCapabilities || []).map(u => {
+                    const miniSvg = (window.OKVisualDemos && typeof window.OKVisualDemos.renderGroviaUnitMini === 'function' && u.unitKey)
+                        ? window.OKVisualDemos.renderGroviaUnitMini(u.unitKey)
+                        : '';
+                    const uKey = u.unitKey || '';
+                    return `
+                    <div class="grovia-unit-card" role="button" tabindex="0" aria-pressed="false" data-unit-key="${uKey}" onclick="focusGroviaUnitFromCard('${uKey}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusGroviaUnitFromCard('${uKey}');}">
+                        <div class="guc-head">
+                            ${miniSvg || `<span class="guc-icon">${u.icon}</span>`}
+                            <h4>${u.title}</h4>
+                        </div>
                         <p>${u.desc}</p>
-                    </div>`).join('')}
+                    </div>`;
+                }).join('')}
             </div>
         </div>`;
+
+    if (window.OKVisualDemos && typeof window.OKVisualDemos.initGroviaStage === 'function') {
+        window.OKVisualDemos.initGroviaStage('groviaInteractiveStage', L);
+    }
 }
 
 // ─── TAM EKRAN DİJİTAL MAKİNE BROŞÜRÜ & OPSİYON YAPILANDIRICI ───
@@ -755,8 +759,12 @@ function openProductModal(id, focusOptions = false, skipHistory = false) {
                 </section>
 
                 ${stdOpts.length ? `
-                <section class="pm-section">
-                    ${stdOpts.map(({ o }) => `
+                <section class="pm-section pm-std-section">
+                    ${stdOpts.map(({ o }) => {
+                        const animHtml = (o.animKey && window.OKVisualDemos && typeof window.OKVisualDemos.renderOptionAnim === 'function')
+                            ? `<div class="pm-opt-anim-wrap">${window.OKVisualDemos.renderOptionAnim(o.animKey, L)}</div>`
+                            : '';
+                        return `
                         <div class="opt-mod-card opt-mod-card-wide pm-std-soft-card">
                             <div class="opt-mod-top">
                                 <div class="opt-mod-title-wrap">
@@ -768,9 +776,15 @@ function openProductModal(id, focusOptions = false, skipHistory = false) {
                                 </div>
                                 <span class="opt-badge-std">${ps.optStdTag}</span>
                             </div>
-                            <div class="opt-mod-what"><strong>${ps.optWhatLabel}:</strong> ${o.what}</div>
-                            <div class="opt-mod-benefit"><strong>✓ ${ps.optBenefitLabel}:</strong> ${o.benefit}</div>
-                        </div>`).join('')}
+                            <div class="pm-opt-body-grid ${animHtml ? 'has-anim' : ''}">
+                                <div class="pm-opt-copy">
+                                    <div class="opt-mod-what"><strong>${ps.optWhatLabel}:</strong> ${o.what}</div>
+                                    <div class="opt-mod-benefit"><strong>✓ ${ps.optBenefitLabel}:</strong> ${o.benefit}</div>
+                                </div>
+                                ${animHtml}
+                            </div>
+                        </div>`;
+                    }).join('')}
                 </section>` : ''}
 
                 <section class="pm-section" id="pmOptionsAnchor">
@@ -780,7 +794,11 @@ function openProductModal(id, focusOptions = false, skipHistory = false) {
                     </div>
                     <p class="pm-opt-note">${ps.optionalNote}</p>
                     <div class="pm-opts-cards">
-                        ${addOpts.map(({ o, idx }) => `
+                        ${addOpts.map(({ o, idx }) => {
+                            const animHtml = (o.animKey && window.OKVisualDemos && typeof window.OKVisualDemos.renderOptionAnim === 'function')
+                                ? `<div class="pm-opt-anim-wrap">${window.OKVisualDemos.renderOptionAnim(o.animKey, L)}</div>`
+                                : '';
+                            return `
                             <div class="pm-opt-card ${selectedBrochureOpts.has(idx) ? 'pm-opt-selected' : ''}" data-opt-idx="${idx}">
                                 <div class="pm-opt-card-top">
                                     <div class="pm-opt-title-wrap">
@@ -792,9 +810,15 @@ function openProductModal(id, focusOptions = false, skipHistory = false) {
                                     </div>
                                     <button type="button" class="pm-opt-toggle ${selectedBrochureOpts.has(idx) ? 'active' : ''}" onclick="toggleBrochureOption(${idx})">${selectedBrochureOpts.has(idx) ? '✓ ' + bi.addedOption : '+ ' + bi.addOption}</button>
                                 </div>
-                                <p class="pm-opt-what"><strong>${ps.optWhatLabel}:</strong> ${o.what}</p>
-                                <p class="pm-opt-ben"><strong>✓ ${ps.optBenefitLabel}:</strong> ${o.benefit}</p>
-                            </div>`).join('')}
+                                <div class="pm-opt-body-grid ${animHtml ? 'has-anim' : ''}">
+                                    <div class="pm-opt-copy">
+                                        <p class="pm-opt-what"><strong>${ps.optWhatLabel}:</strong> ${o.what}</p>
+                                        <p class="pm-opt-ben"><strong>✓ ${ps.optBenefitLabel}:</strong> ${o.benefit}</p>
+                                    </div>
+                                    ${animHtml}
+                                </div>
+                            </div>`;
+                        }).join('')}
                     </div>
                 </section>
             </div>

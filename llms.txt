@@ -2,23 +2,29 @@
 
 OK Otomasyon, 2000 yılından beri Antalya merkezli kendi Ar-Ge ve üretim tesisinde sera otomasyonu, sulama ve gübreleme makineleri, sera iklimlendirme sistemleri, GROVIA modüler otomasyon hücresi ve AgriNexus modüler sera SCADA yazılımı üreten Türk mühendislik firmasıdır. Türkiye ile birlikte Azerbaycan, Gürcistan, Kazakistan, Özbekistan, Kırgızistan, Türkmenistan, Rusya, Ukrayna, Irak, İran, Suudi Arabistan, BAE, Ürdün, Mısır, Fas, Cezayir ve Tunus dahil 20'den fazla ülkeye doğrudan üreticiden hizmet verir.
 
-## Sera Sulama ve Gübreleme Makineleri (Standart Donanım ve Ortak Tam Yazılım)
-Hidrolik yapı ve kapasite modelden modele değişse de tüm makinelerimizde aynı gelişmiş kontrol yazılımı (PID + Auto-Tune, HMI VNC, Windows PC yazılımı ve Android APK kontrolü) abonelik ücreti olmadan standarttır.
+## Sera Sulama ve Gübreleme Makineleri (Standart Donanım ve Maksimum 64×64×64 Kapasite)
+Hidrolik yapı ve kapasite modelden modele değişse de tüm makinelerimizde aynı gelişmiş kontrol yazılımı (otomatik öğrenen PID + Auto-Tune, HMI VNC, Windows PC yazılımı ve Android APK kontrolü) abonelik ücreti olmadan standarttır.
+- **Maksimum Donanım & Program Derinliği:** Standart 8 vana / 1+1 pompa (ALP 2017'de 2+1 inline çift sulama + 1 dozaj) / 2+1 veya 4+1 kanal başlangıcından **64 Vana, 64 Pompa, 10+1 Gübre Kanalı** ve **64 Otomatik Program × Her Programda 64 Adım × Her Adımda 64 Farklı Reçete (`64×64×64`)** kapasitesine ölçeklenir.
+- **Otomatik Öğrenen EC / pH PID:** Set değeri ile anlık ölçüm eşitlendiğinde belirlenen bekleme süresi sonunda ideal başlama debisini ve dozaj katsayısını otomatik hafızaya kaydeder; sonraki sulamalarda aşım yapmadan doğrudan hedefe oturur.
+- **Gübre Karıştırıcı (Mikser) & Tüm Tanklarda Susuz Koruma:** 16 adede kadar solüsyon tankında reçete seçilir; dolum öncesi ve sırasında karıştırıcı mikser pompa çalışır, ham su ve EC/pH hedefiyle otomatik dolum yapılır. Ham su, gübre ve tüm solüsyon tankları susuz çalışma koruması altındadır.
+- **HMI USB Flash & PC Sınırsız Veri Kaydı:** Tüm sulama, EC/pH, iklim, alarmlar ve Neden Motoru kayıtları HMI'da takılan USB Flash bellek kapasitesi kadar, PC/AgriNexus'ta sabit disk kapasitesi kadar sınırsız arşivlenir; tek tıkla Excel, CSV ve PDF olarak dışa aktarılır.
 
 - **MİNİMİX ($5.000 USD):** 30 m³/saat @2bar, 2+1 gübre kanalı, 8 vana, 1 sulama pompası, 1 dozaj pompası, krom gövde, bypass.
 - **PROMİX ($7.200 USD):** 85 m³/saat @2bar, 2+1 gübre kanalı, 8 vana, 1 sulama pompası, 1 dozaj pompası, mix tanklı tam krom gövde.
 - **PROMAX ($8.950 USD):** Endüstriyel yüksek debi, 4+1 gübre kanalı, 8 vana, 1 sulama pompası, 1 dozaj pompası, bypass + mix + çoklu hat.
 - **ALP 2017 ($18.000 USD):** Maksimum endüstriyel Inline debi, 4+1 gübre kanalı, Inline çift sulama pompası (2 sulama pompası) + 1 dozaj pompası + 8 vana.
 
-### Opsiyonel Otomasyon Modülleri (Projeye Göre Fiyatlandırılır)
-1. **Radyasyon Bazlı Sulama (J/cm²):** Güneş ışınımını toplayarak bitkinin terlediği anda sulamayı tetikler.
-2. **VPD (Buhar Basıncı Açığı) Analizi ve Kontrolü:** Yaprak terlemesi ve stoma açıklığı dengesine göre sisleme, nem ve havalandırmayı yönetir.
-3. **DLI (Günlük Işık İntegrali - mol/m²):** Yapay bitki aydınlatması ve gölgeleme perdelerini günlük ışık bütçesine göre yönetir.
-4. **Drenaj Ölçümü ve EC Korumalı Geri Dönüş:** Süzülme oranına göre sulamayı kalibre eder ve suyu EC güvenlik sınırıyla geri kazandırır (%30'a kadar tasarruf).
-5. **Solüsyon Tankı Yönetimi (Maks. 16 Tank):** 16 adede kadar hazır besin çözeltisi tankında tam/boş alarmı ve sıralı dolum.
-6. **Dinamik Tank Başına Pompa & Vana Grubu + Bağımsız Reçete / Temiz Su Yönetimi:** Tek makineden her tank için dinamik pompa/vana grubu ve gübresiz temiz su hatları.
-7. **Gübre & Ham Su Tankı Boş Alarmları:** Kuru çalışma koruması ve stok seviyesi uyarısı.
-8. **Kapasite, Vana, Pompa & Kanal Genişletmeleri:** Standart 8 vana / pompa / kanal üzerine projeye özel ölçeklendirme.
+### Opsiyonel Otomasyon Modülleri & Kayıt Altyapısı
+1. **Otomatik Öğrenen PID + Auto-Tune (Standart):** Set=anlık eşitlik süresi sonunda ideal debi ve katsayıyı otomatik kaydeder.
+2. **Radyasyon Bazlı Sulama (J/cm²):** Güneş ışınımını toplayarak bitkinin terlediği anda sulamayı tetikler.
+3. **VPD (Buhar Basıncı Açığı) Analizi ve Kontrolü:** Yaprak terlemesi ve stoma açıklığı dengesine göre sisleme, nem ve havalandırmayı yönetir.
+4. **DLI (Günlük Işık İntegrali - mol/m²):** Yapay bitki aydınlatması ve gölgeleme perdelerini günlük ışık bütçesine göre yönetir.
+5. **Drenaj Ölçümü ve EC Korumalı Geri Dönüş:** Süzülme oranına göre sulamayı kalibre eder ve suyu EC güvenlik sınırıyla geri kazandırır (%30'a kadar tasarruf).
+6. **Solüsyon Tankı Yönetimi (Maks. 16 Tank + Gübre Karıştırıcı):** Reçete seçimi, dolum öncesi/sırası karıştırıcı mikser pompa, ham su + EC/pH hedefiyle sıralı otomatik dolum ve tam/boş alarmı.
+7. **Dinamik Tank Başına Pompa & Vana Grubu + 64×64×64 Reçete / Temiz Su:** 64 vana, 64 pompa, 64 Program × 64 Adım × 64 Reçete ile her tanka dinamik pompa/vana grubu ve gübresiz temiz su hatları.
+8. **Gübre, Ham Su & Solüsyon Tankı Susuz Koruma Alarmları:** Tüm tanklarda kuru çalışma koruması ve stok seviyesi uyarısı.
+9. **Kapasite, Vana, Pompa & Kanal Genişletmeleri:** Standart 8 vana / pompa / kanal üzerine 64 vana, 64 pompa ve 10+1 gübre kanalına ölçeklendirme.
+10. **HMI USB Flash & PC Sınırsız Veri Kaydı + Dışa Aktarım (Standart):** Takılan USB Flash ve PC disk kapasitesi kadar sınırsız arşiv; tek tıkla CSV, Excel ve PDF dışa aktarım.
 
 ## GROVIA Modüler Sera Otomasyon Hücresi
 Endüstriyel ARM ve ağ işlemcisi birleşik ana kartı üzerinde çalışır; yeni/mevcut sulama makinesi içine kontrolcü olarak kurulabilir, tek başına iklimlendirme yönetebilir veya tek kartta 1 sulama + 1 iklimlendirme çalıştırıp ek CPU ve 26 modellik dağınık I/O ile çoklu seraya ölçeklenir. Windows, Linux, Web SCADA ve Android (telefon/tablet/TV) platformlarında gerçekçi 3B ve canlı grafik takibi sunar.

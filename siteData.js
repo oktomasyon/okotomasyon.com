@@ -564,7 +564,7 @@ const SITE = {
         "tr": {
             "eyebrow": "Ürün Ailemiz",
             "h2": "Sulama & Gübreleme<br><span class=\"text-accent\">Makineleri</span>",
-            "desc": "Tüm makinelerimizde hidrolik yapı ve kapasite değişse de yazılım aynı üst düzey kabiliyete sahiptir: PID + Otomatik Ayarlama (Auto-Tune), HMI VNC, PC yazılımı ve Android APK kontrolü her modelde standarttır.",
+            "desc": "Tüm makinelerimizde standart 8 vana ve 1+1 pompa (ALP 2017'de 2+1 inline) ile başlayıp tek çekirdekte maks. 64 vana, 64 pompa, 10+1 gübre kanalı ve 64×64×64 program derinliğine ölçeklenebilir: Öğrenen EC/pH PID + Auto-Tune, HMI USB Flash & PC sınırsız kayıt, VNC, PC yazılımı ve Android APK kontrolü her modelde standarttır.",
             "capacity": "Kapasite",
             "channel": "Gübre Kanalı",
             "pumpValve": "Pompa & Vana",
@@ -575,7 +575,7 @@ const SITE = {
             "control": "Ortak Yazılım",
             "standardTitle": "Standart Paket (Liste Fiyatına Dahil)",
             "optionalTitle": "İleri Otomasyon Yetenekleri & Opsiyonel Modüller",
-            "optionalShort": "➕ Radyasyon, VPD, DLI, Drenaj, 16 Tank ve Dinamik Pompa/Vana opsiyonlarını detaylı incele ↓",
+            "optionalShort": "➕ 64 Vana/Pompa, 10+1 Kanal, 64×64×64 Program, 16 Tank & USB/PC Kayıt detaylarını incele ↓",
             "optionalNote": "Makinelerin standart donanımı yukarıdaki liste fiyatına dahildir. Aşağıdaki opsiyonel modüller ise seranızın verimini ve otomasyon gücünü artırmak için seçtiğiniz sensör ve donanıma göre projelendirilerek ayrıca fiyatlandırılır.",
             "optWhatLabel": "Nedir ve Ne Yapar?",
             "optBenefitLabel": "Seranıza Kazancı",
@@ -585,7 +585,7 @@ const SITE = {
             "optCtaDesc": "Gereksiz donanıma para ödemeden, yalnızca veriminizi doğrudan artıracak sensör ve tank modüllerini ekleyelim.",
             "optCtaBtn": "Opsiyonlu Teklif İste",
             "softwareBannerTitle": "Hidrolik Yapı Değişse de Yazılım Hepsinde Aynı Kabiliyettedir",
-            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 ve GROVIA modellerinin tamamı aynı gelişmiş kontrol çekirdeğini kullanır. Giriş modeli aldığınızda dahi yazılımdan ödün vermezsiniz.",
+            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 ve GROVIA modellerinin tamamı aynı gelişmiş kontrol çekirdeğini kullanır: 64 vana, 64 pompa, 10+1 kanal, 64×64×64 program-adım-reçete ve HMI USB Flash / PC sınırsız kayıt gücü giriş modelinden itibaren hazırdır.",
             "detailBtn": "Teknik Detaylar",
             "projectBtn": "Teknik Detaylar",
             "whatsappBtn": "Mühendisle Görüş",
@@ -598,7 +598,7 @@ const SITE = {
         "en": {
             "eyebrow": "Product Family",
             "h2": "Irrigation & Fertilization<br><span class=\"text-accent\">Machines</span>",
-            "desc": "Across all our machines, while hydraulic capacity scales, the software delivers the exact same full capability: PID + Auto-Tune EC/pH dosing, HMI VNC, PC software, and Android APK control.",
+            "desc": "Start with standard 8 valves and 1+1 pumps (2+1 inline on ALP 2017) and scale on the same core up to 64 valves, 64 pumps, 10+1 dosing channels and 64×64×64 program depth: Self-learning EC/pH PID + Auto-Tune, HMI USB Flash & PC unlimited logging, VNC, PC software and Android APK are standard on every model.",
             "capacity": "Capacity",
             "channel": "Dosing Channels",
             "pumpValve": "Pump & Valves",
@@ -609,7 +609,7 @@ const SITE = {
             "control": "Unified Software",
             "standardTitle": "Standard Package (Included in Price)",
             "optionalTitle": "Advanced Automation Capabilities & Optional Modules",
-            "optionalShort": "➕ Explore Radiation, VPD, DLI, Drainage, 16 Tanks & Dynamic Groups in detail ↓",
+            "optionalShort": "➕ Explore 64 Valves/Pumps, 10+1 Channels, 64×64×64 Programs, 16 Tanks & USB/PC Logging ↓",
             "optionalNote": "Standard hardware is included in the list prices above. Optional modules below are selected according to your greenhouse goals and quoted separately based on sensors and field hardware.",
             "optWhatLabel": "What It Is & How It Works",
             "optBenefitLabel": "Benefit to Your Greenhouse",
@@ -619,7 +619,7 @@ const SITE = {
             "optCtaDesc": "Never overpay for unused hardware — add only the sensors and tank automation modules that maximize your yield.",
             "optCtaBtn": "Request Custom Quote",
             "softwareBannerTitle": "Same Full Software Capability Regardless of Hydraulic Size",
-            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 and GROVIA share the same high-precision control intelligence without software feature locks.",
+            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 and GROVIA share the same full control core — 64 valves, 64 pumps, 10+1 channels, 64×64×64 programs/steps/recipes and unlimited HMI USB/PC data logging without software locks.",
             "detailBtn": "Technical Specs",
             "projectBtn": "Technical Specs",
             "whatsappBtn": "Talk to Engineer",
@@ -632,7 +632,7 @@ const SITE = {
         "ru": {
             "eyebrow": "Линейка оборудования",
             "h2": "Системы полива и<br><span class=\"text-accent\">внесения удобрений</span>",
-            "desc": "Во всех моделях при изменении гидравлики программное обеспечение обладает одинаковыми максимальными возможностями: PID + Auto-Tune EC/pH, HMI VNC, управление с ПК и Android APK.",
+            "desc": "Начните со стандартных 8 клапанов и 1+1 насоса (2+1 на ALP 2017) с расширением на одном ядре до 64 клапанов, 64 насосов, 10+1 каналов и 64×64×64 программ: обучаемый EC/pH PID + Auto-Tune, безлимитный архив USB/ПК, HMI VNC, ПО для ПК и Android APK — стандарт на всех моделях.",
             "capacity": "Производительность",
             "channel": "Каналы дозации",
             "pumpValve": "Насосы и клапаны",
@@ -643,7 +643,7 @@ const SITE = {
             "control": "Единое ПО",
             "standardTitle": "Стандартная комплектация (в цене)",
             "optionalTitle": "Продвинутые функции и опциональные модули",
-            "optionalShort": "➕ Подробнее о Радиации, VPD, DLI, Дренаже и до 16 баков ↓",
+            "optionalShort": "➕ Подробнее о 64 клапанах/насосах, 10+1 каналах, 64×64×64 программах, 16 баках и записи USB/ПК ↓",
             "optionalNote": "Базовая комплектация включена в цену выше. Опциональные модули подбираются под задачи вашей теплицы и рассчитываются отдельно.",
             "optWhatLabel": "Что это и как работает?",
             "optBenefitLabel": "Выгода для вашей теплицы",
@@ -653,7 +653,7 @@ const SITE = {
             "optCtaDesc": "Платите только за те датчики и модули баков, которые реально повышают урожайность.",
             "optCtaBtn": "Запросить расчёт с опциями",
             "softwareBannerTitle": "Одинаковые возможности ПО при любой гидравлике",
-            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 и GROVIA работают на одном профессиональном программном ядре без искусственных ограничений.",
+            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 и GROVIA работают на одном профессиональном ядре с поддержкой до 64 клапанов, 64 насосов, 10+1 каналов, 64×64×64 программ и безлимитной записи на USB/ПК.",
             "detailBtn": "Подробнее",
             "projectBtn": "Подробнее",
             "whatsappBtn": "Связаться с инженером",
@@ -666,7 +666,7 @@ const SITE = {
         "ar": {
             "eyebrow": "عائلة المنتجات",
             "h2": "آلات الري<br><span class=\"text-accent\">والتسميد</span>",
-            "desc": "في جميع آلاتنا، ورغم اختلاف السعة الهيدروليكية، تمتلك البرمجيات نفس القدرة الكاملة: تحكم PID + Auto-Tune، شاشة HMI VNC، وبرنامج الكمبيوتر وتطبيق Android APK.",
+            "desc": "ابدأ بـ 8 صمامات قياسية ومضخة 1+1 (أو 2+1 في ALP 2017) وتوسع على نفس النواة حتى 64 صماماً و64 مضخة و10+1 قناة تسميد وعمق 64×64×64 برنامجاً: تحكم PID + Auto-Tune، سجل USB Flash وPC غير محدود، VNC، كمبيوتر وAndroid APK قياسياً في كل موديل.",
             "capacity": "السعة",
             "channel": "قنوات التسميد",
             "pumpValve": "المضخات والصمامات",
@@ -677,7 +677,7 @@ const SITE = {
             "control": "البرمجيات الموحدة",
             "standardTitle": "الباقة القياسية (مشمولة بالسعر)",
             "optionalTitle": "القدرات المتقدمة والوحدات الاختيارية",
-            "optionalShort": "➕ استكشف تفاصيل الإشعاع وVPD وDLI والصرف و16 خزاناً ↓",
+            "optionalShort": "➕ استكشف 64 صماماً/مضخة و10+1 قناة و64×64×64 برنامجاً و16 خزاناً وسجل USB/PC ↓",
             "optionalNote": "المواصفات القياسية مشمولة بالسعر أعلاه، أما الوحدات الاختيارية التالية فتُضاف حسب احتياجات مزرعتك وتُسعر وفق المستشعرات المطلوبة.",
             "optWhatLabel": "ما هي وكيف تعمل؟",
             "optBenefitLabel": "الفائدة لدفيئتك",
@@ -687,7 +687,7 @@ const SITE = {
             "optCtaDesc": "لا تدفع مقابل تجهيزات غير لازمة — أضف المستشعرات والخزانات المناسبة لمحصولك.",
             "optCtaBtn": "اطلب عرضاً بالإضافات",
             "softwareBannerTitle": "نفس القدرات البرمجية الكاملة مهما اختلف التصميم الهيدروليكي",
-            "softwareBannerDesc": "تستخدم أنظمة MİNİMİX وPROMİX وPROMAX وALP 2017 وGROVIA نفس نواة التحكم الذكية دون أي قيود برمجية.",
+            "softwareBannerDesc": "تستخدم جميع موديلات MİNİMİX وPROMİX وPROMAX وALP 2017 وGROVIA نفس نواة التحكم الداعمة لـ 64 صماماً و64 مضخة و10+1 قناة و64×64×64 برنامجاً وسجل USB/PC غير محدود.",
             "detailBtn": "التفاصيل الفنية",
             "projectBtn": "التفاصيل الفنية",
             "whatsappBtn": "تحدث مع مهندس",
@@ -700,7 +700,7 @@ const SITE = {
         "fa": {
             "eyebrow": "خانواده محصولات",
             "h2": "دستگاه‌های آبیاری<br><span class=\"text-accent\">و کوددهی</span>",
-            "desc": "اگرچه ساختار هیدرولیکی و ظرفیت در مدل‌های مختلف متفاوت است، اما همه دستگاه‌ها دارای همان هسته نرم‌افزاری پیشرفته هستند: PID + Auto-Tune، HMI VNC، نرم‌افزار PC و کنترل Android APK در تمام مدل‌ها استاندارد است.",
+            "desc": "با پیکربندی استاندارد ۸ شیر و پمپ ۱+۱ (۲+۱ در ALP 2017) شروع کنید و روی همان هسته تا سقف ۶۴ شیربرقی، ۶۴ پمپ، ۱۰+۱ کانال کود و عمق ۶۴×۶۴×۶۴ برنامه توسعه یابید: PID + Auto-Tune، ثبت نامحدود فلش USB و PC، HMI VNC، نرم‌افزار ویندوز و APK اندروید در تمام مدل‌ها استاندارد است.",
             "capacity": "ظرفیت",
             "channel": "کانال کود",
             "pumpValve": "پمپ و شیربرقی",
@@ -711,7 +711,7 @@ const SITE = {
             "control": "نرم‌افزار مشترک",
             "standardTitle": "پکیج استاندارد (شامل قیمت لیست)",
             "optionalTitle": "قابلیت‌های پیشرفته اتوماسیون و ماژول‌های اختیاری",
-            "optionalShort": "➕ مشاهده جزئیات آپشن‌های تابش، VPD، DLI، زهکشی، ۱۶ مخزن و گروه‌بندی پویا ↓",
+            "optionalShort": "➕ مشاهده جزئیات ۶۴ شیر/پمپ، ۱۰+۱ کانال، ۶۴×۶۴×۶۴ برنامه، ۱۶ مخزن و ثبت داده USB/PC ↓",
             "optionalNote": "تجهیزات استاندارد دستگاه‌ها در قیمت لیست بالا گنجانده شده است. ماژول‌های اختیاری زیر با توجه به سنسورها و تجهیزات انتخابی شما برای افزایش راندمان گلخانه طراحی و به‌صورت جداگانه قیمت‌گذاری می‌شوند.",
             "optWhatLabel": "چیست و چه کار می‌کند؟",
             "optBenefitLabel": "سود برای گلخانه شما",
@@ -721,7 +721,7 @@ const SITE = {
             "optCtaDesc": "بدون پرداخت هزینه برای تجهیزات غیرضروری، فقط ماژول‌های سنسور و مخزنی را اضافه کنید که مستقیماً بهره‌وری شما را افزایش می‌دهند.",
             "optCtaBtn": "درخواست پیش‌فاکتور با آپشن",
             "softwareBannerTitle": "با تغییر ساختار هیدرولیک، قدرت نرم‌افزار در همه مدل‌ها یکسان باقی می‌ماند",
-            "softwareBannerDesc": "تمام مدل‌های MİNİMİX، PROMİX، PROMAX، ALP 2017 و GROVIA از یک هسته کنترلی پیشرفته استفاده می‌کنند. حتی با خرید مدل پایه هم هیچ ویژگی نرم‌افزاری را از دست نمی‌دهید.",
+            "softwareBannerDesc": "تمام مدل‌های MİNİMİX، PROMİX، PROMAX، ALP 2017 و GROVIA از یک هسته کنترلی پیشرفته با پشتیبانی از ۶۴ شیر، ۶۴ پمپ، ۱۰+۱ کانال، ۶۴×۶۴×۶۴ برنامه و ثبت نامحدود داده روی USB/PC استفاده می‌کنند.",
             "detailBtn": "مشخصات فنی",
             "projectBtn": "مشخصات فنی",
             "whatsappBtn": "مشاوره با مهندس",
@@ -734,7 +734,7 @@ const SITE = {
         "az": {
             "eyebrow": "Məhsul Ailəmiz",
             "h2": "Suvarma və Gübrələmə<br><span class=\"text-accent\">Aparatları</span>",
-            "desc": "Bütün aparatlarımızda hidravlik quruluş və tutum dəyişsə də proqram təminatı eyni yüksək qabiliyyətə malikdir: PID + Auto-Tune, HMI VNC, PC proqramı və Android APK idarəetməsi hər modeldə standartdır.",
+            "desc": "Bütün aparatlarımızda standart 8 klapan və 1+1 nasosla (ALP 2017-də 2+1 inline) başlayıb tək nüvədə maks. 64 klapan, 64 nasos, 10+1 gübrə kanalı və 64×64×64 proqram dərinliyinə miqyaslana bilərsiniz: Öyrənən EC/pH PID + Auto-Tune, HMI USB Flash & PC limitsiz qeydiyyat, VNC, PC proqramı və Android APK hər modeldə standartdır.",
             "capacity": "Tutum",
             "channel": "Gübrə Kanalı",
             "pumpValve": "Nasos və Klapan",
@@ -745,7 +745,7 @@ const SITE = {
             "control": "Ortaq Proqram",
             "standardTitle": "Standart Paket (Siyahı Qiymətinə Daxil)",
             "optionalTitle": "Qabaqcıl Avtomatlaşdırma İmkanları və Opsional Modullar",
-            "optionalShort": "➕ Radiasiya, VPD, DLI, Drenaj, 16 Çən və Dinamik Nasos/Klapan opsionlarını ətraflı incələ ↓",
+            "optionalShort": "➕ 64 Klapan/Nasos, 10+1 Kanal, 64×64×64 Proqram, 16 Çən & USB/PC Qeydiyyat detallarını incələ ↓",
             "optionalNote": "Aparatların standart avadanlığı yuxarıdakı siyahı qiymətinə daxildir. Aşağıdakı opsional modullar isə istixananızın məhsuldarlığını və avtomatlaşdırma gücünü artırmaq üçün seçdiyiniz sensor və avadanlığa uyğun layihələndirilərək ayrıca qiymətləndirilir.",
             "optWhatLabel": "Nədir və Nə Edir?",
             "optBenefitLabel": "İstixananıza Qazancı",
@@ -755,7 +755,7 @@ const SITE = {
             "optCtaDesc": "Lazımsız avadanlığa pul ödəmədən yalnız məhsuldarlığınızı birbaşa artıracaq sensor və çən modullarını əlavə edək.",
             "optCtaBtn": "Opsionlu Təklif İstə",
             "softwareBannerTitle": "Hidravlik Quruluş Dəyişsə də Proqram Hamısında Eyni Qabiliyyətdədir",
-            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 və GROVIA modellərinin hamısı eyni qabaqcıl idarəetmə nüvəsindən istifadə edir. Başlanğıc model aldıqda belə proqramdan güzəştə getmirsiniz.",
+            "softwareBannerDesc": "MİNİMİX, PROMİX, PROMAX, ALP 2017 və GROVIA modellərinin hamısı eyni qabaqcıl idarəetmə nüvəsindən istifadə edir: 64 klapan, 64 nasos, 10+1 kanal, 64×64×64 proqram-addım-resept və HMI USB Flash / PC limitsiz qeydiyyat gücü başlanğıc modeldən etibarən hazırdır.",
             "detailBtn": "Texniki Detallar",
             "projectBtn": "Texniki Detallar",
             "whatsappBtn": "Mühəndislə Danış",
@@ -766,6 +766,368 @@ const SITE = {
             "modalClose": "Bağla"
         }
     },
+    "plcCapacity": {
+        "tr": {
+            "eyebrow": "Endüstriyel PLC & Kontrol Çekirdeği Kapasitesi",
+            "title": "64 Vana · 64 Pompa · 10+1 Kanal · 64×64×64 Program Gücü",
+            "subtitle": "Standart 8 vana ve 1+1 pompa konfigürasyonundan başlayarak tek kontrol çekirdeği üzerinde dev ölçekli tesislere kadar kesintisiz genişleyen donanım, reçete ve sınırsız veri kaydı mimarisi.",
+            "badge": "Standart 8 Vanadan Maks. 64 Vana / 64 Pompaya Ölçeklenebilir",
+            "metrics": [
+                {
+                    "val": "64",
+                    "label": "Maks. Sulama Vanası",
+                    "sub": "Standart 8 vanadan 64 kontrol çıkışına kadar esnek genişleme"
+                },
+                {
+                    "val": "64",
+                    "label": "Maks. Pompa Çıkışı",
+                    "sub": "Sulama, dozaj, gübre karıştırıcı (mikser) ve transfer pompaları"
+                },
+                {
+                    "val": "10+1",
+                    "label": "Maks. Gübre Kanalı",
+                    "sub": "Standart 2+1 / 4+1'den 10 gübre + 1 asit kanalına ölçeklenir"
+                },
+                {
+                    "val": "64×64×64",
+                    "label": "Program × Adım × Reçete",
+                    "sub": "64 Otomatik Program × 64 Adım × 64 Farklı Reçete derinliği"
+                },
+                {
+                    "val": "16",
+                    "label": "Solüsyon Tankı + Mikser",
+                    "sub": "Gübre karıştırıcı pompa & tüm tanklarda susuz çalışma koruması"
+                },
+                {
+                    "val": "USB + PC",
+                    "label": "Sınırsız Veri Kaydı",
+                    "sub": "HMI'da takılan USB Flash kadar, PC/AgriNexus'ta disk kadar arşiv + CSV/Excel/PDF"
+                }
+            ],
+            "highlights": [
+                {
+                    "icon": "🧪",
+                    "title": "Gübre Karıştırıcı & Solüsyon Tankı Dolum Akışı",
+                    "desc": "Her solüsyon tankı için reçete seçilir; dolum öncesi ve dolum sırasında gübre karıştırıcı (mikser) pompa çalıştırılır, ham su ile hedef EC/pH değerinde otomatik dolum yapılır ve kesintisiz karıştırılır. Ana depo, gübre ve tüm solüsyon tankları susuz çalışma koruması altındadır."
+                },
+                {
+                    "icon": "🗂️",
+                    "title": "64 Program × 64 Adım × 64 Farklı Reçete",
+                    "desc": "Her sulama programı içinde 64 bağımsız adım ve her adım veya vana grubu için atanabilen 64 farklı besin reçetesi bulunur. EC, pH, süre/hacim, tank kaynağı ve tekrar döngüleri birbirinden tamamen bağımsız yürütülür."
+                },
+                {
+                    "icon": "🎯",
+                    "title": "Otomatik Öğrenen EC / pH PID Kontrolü",
+                    "desc": "Hedef set değeri ile anlık EC/pH ölçümü eşitlendiğinde, belirlenen bekleme süresi sonunda sistem ideal başlama debisini ve dozaj katsayısını otomatik hafızaya kaydeder; sonraki sulamalarda aşım yapmadan doğrudan hedefe oturur."
+                },
+                {
+                    "icon": "💾",
+                    "title": "HMI USB Flash & PC Sınırsız Veri Kaydı ve Dışa Aktarım",
+                    "desc": "Tüm sulama, EC/pH, iklim, alarm ve Neden Motoru kayıtları HMI panelde takılan USB Flash bellek kapasitesi kadar, PC/AgriNexus tarafında ise sabit disk kapasitesi kadar sınırsız arşivlenir; tek tıkla Excel, CSV ve PDF olarak dışa aktarılır."
+                }
+            ]
+        },
+        "en": {
+            "eyebrow": "Industrial PLC & Control Core Capacity",
+            "title": "64 Valves · 64 Pumps · 10+1 Channels · 64×64×64 Program Depth",
+            "subtitle": "Scale seamlessly from the standard 8-valve, 1+1 pump configuration up to large-scale commercial facilities on a single control core with unlimited data logging.",
+            "badge": "Scalable from Standard 8 Valves up to 64 Valves / 64 Pumps",
+            "metrics": [
+                {
+                    "val": "64",
+                    "label": "Max Irrigation Valves",
+                    "sub": "Flexible expansion from standard 8 valves up to 64 control outputs"
+                },
+                {
+                    "val": "64",
+                    "label": "Max Pump Outputs",
+                    "sub": "Irrigation, dosing, fertilizer mixer and transfer pumps"
+                },
+                {
+                    "val": "10+1",
+                    "label": "Max Dosing Channels",
+                    "sub": "Scales from standard 2+1 / 4+1 up to 10 fertilizer + 1 acid channels"
+                },
+                {
+                    "val": "64×64×64",
+                    "label": "Programs × Steps × Recipes",
+                    "sub": "64 Auto Programs × 64 Steps × 64 Independent Recipes depth"
+                },
+                {
+                    "val": "16",
+                    "label": "Solution Tanks + Mixer",
+                    "sub": "Fertilizer mixer pump & dry-run protection across all tanks"
+                },
+                {
+                    "val": "USB + PC",
+                    "label": "Unlimited Data Logging",
+                    "sub": "Limited only by USB Flash on HMI & disk size on PC/AgriNexus + CSV/Excel/PDF"
+                }
+            ],
+            "highlights": [
+                {
+                    "icon": "🧪",
+                    "title": "Fertilizer Mixer & Solution Tank Refill Flow",
+                    "desc": "Select a recipe per tank; the fertilizer mixer pump runs before and during refilling, automatically topping up with raw water at target EC/pH with continuous agitation. Dry-run protection safeguards raw water, fertilizer and all solution tanks."
+                },
+                {
+                    "icon": "🗂️",
+                    "title": "64 Programs × 64 Steps × 64 Independent Recipes",
+                    "desc": "Run up to 64 automatic programs, each supporting 64 independent steps and 64 distinct nutrient recipes. EC, pH, duration/volume, tank source and repeat cycles operate completely independently."
+                },
+                {
+                    "icon": "🎯",
+                    "title": "Self-Learning EC / pH PID Control",
+                    "desc": "Once actual EC/pH equals the setpoint for the configured stabilization period, the controller automatically saves the ideal start flow and dosing gain to memory — locking onto target without overshoot on subsequent runs."
+                },
+                {
+                    "icon": "💾",
+                    "title": "HMI USB Flash & PC Unlimited Logging + Export",
+                    "desc": "All irrigation, EC/pH, climate, alarm and Reason Engine logs are archived up to the inserted USB Flash capacity on HMI and unlimited hard-disk capacity on PC/AgriNexus, with one-click Excel, CSV and PDF export."
+                }
+            ]
+        },
+        "ru": {
+            "eyebrow": "Мощность промышленного ПЛК и ядра управления",
+            "title": "64 клапана · 64 насоса · 10+1 каналов · 64×64×64 программ",
+            "subtitle": "Масштабирование от стандартной конфигурации на 8 клапанов и 1+1 насос до крупных тепличных комплексов на одном ядре с неограниченным архивом данных.",
+            "badge": "Расширение от 8 клапанов до 64 клапанов / 64 насосов",
+            "metrics": [
+                {
+                    "val": "64",
+                    "label": "Макс. клапанов полива",
+                    "sub": "Гибкое расширение от базовых 8 до 64 управляющих выходов"
+                },
+                {
+                    "val": "64",
+                    "label": "Макс. выходов насосов",
+                    "sub": "Поливные, дозирующие, миксерные и перекачивающие насосы"
+                },
+                {
+                    "val": "10+1",
+                    "label": "Макс. каналов удобрений",
+                    "sub": "От стандартных 2+1 / 4+1 до 10 каналов удобрений + 1 кислоты"
+                },
+                {
+                    "val": "64×64×64",
+                    "label": "Программы × Шаги × Рецепты",
+                    "sub": "64 автопрограммы × 64 шага × 64 независимых рецепта"
+                },
+                {
+                    "val": "16",
+                    "label": "Растворных баков + Миксер",
+                    "sub": "Насос-миксер удобрений и защита от сухого хода во всех баках"
+                },
+                {
+                    "val": "USB + PC",
+                    "label": "Безлимитная запись данных",
+                    "sub": "Объём USB Flash на HMI и диска на ПК/AgriNexus + экспорт CSV/Excel/PDF"
+                }
+            ],
+            "highlights": [
+                {
+                    "icon": "🧪",
+                    "title": "Миксер удобрений и цикл наполнения растворных баков",
+                    "desc": "Выбор рецепта для каждого бака, запуск насоса-миксера до и во время наполнения, автодолив исходной водой с целевыми EC/pH, непрерывное перемешивание и защита от сухого хода во всех баках."
+                },
+                {
+                    "icon": "🗂️",
+                    "title": "64 программы × 64 шага × 64 рецепта",
+                    "desc": "До 64 автоматических программ по 64 шага и 64 независимых питательных рецепта. EC, pH, время/объём, выбор бака и циклы повтора работают полностью независимо."
+                },
+                {
+                    "icon": "🎯",
+                    "title": "Самообучающийся PID-контроль EC / pH",
+                    "desc": "При выравнивании уставки и текущего измерения по завершении времени стабилизации система автоматически сохраняет идеальный стартовый расход и коэффициент дозации в память, исключая перерегулирование в следующих циклах."
+                },
+                {
+                    "icon": "💾",
+                    "title": "Безлимитный архив на USB Flash HMI и ПК + экспорт",
+                    "desc": "Все записи полива, EC/pH, климата, аварий и движка причин хранятся на HMI в объёме подключённой USB-флешки и без ограничений на диске ПК/AgriNexus с экспортом в Excel, CSV и PDF в один клик."
+                }
+            ]
+        },
+        "ar": {
+            "eyebrow": "سعة نواة التحكم الصناعية والـ PLC",
+            "title": "64 صماماً · 64 مضخة · 10+1 قناة · عمق برمجي 64×64×64",
+            "subtitle": "توسع سلس من التجهيز القياسي 8 صمامات ومضختين إلى أضخم المشاريع التجارية على نواة تحكم موحدة مع تسجيل بيانات غير محدود.",
+            "badge": "قابل للتوسع من 8 صمامات قياسية إلى 64 صماماً / 64 مضخة",
+            "metrics": [
+                {
+                    "val": "64",
+                    "label": "أقصى عدد لصمامات الري",
+                    "sub": "توسع مرن من 8 صمامات قياسية حتى 64 مخرج تحكم"
+                },
+                {
+                    "val": "64",
+                    "label": "أقصى عدد للمضخات",
+                    "sub": "مضخات الري والتسميد وخلط الأسمدة (الميكسر) والنقل"
+                },
+                {
+                    "val": "10+1",
+                    "label": "أقصى قنوات للتسميد",
+                    "sub": "توسع من 2+1 / 4+1 قياسي إلى 10 قنوات سماد + 1 حمض"
+                },
+                {
+                    "val": "64×64×64",
+                    "label": "برامج × خطوات × وصفات",
+                    "sub": "64 برنامجاً تلقائياً × 64 خطوة × 64 وصفة مستقلة"
+                },
+                {
+                    "val": "16",
+                    "label": "خزان محلول + خلاط أسمدة",
+                    "sub": "مضخة خلط (ميكسر) وحماية التشغيل الجاف في جميع الخزانات"
+                },
+                {
+                    "val": "USB + PC",
+                    "label": "تسجيل بيانات غير محدود",
+                    "sub": "بسعة فلاشة USB على HMI وسعة القرص على الكمبيوتر + تصدير CSV/Excel/PDF"
+                }
+            ],
+            "highlights": [
+                {
+                    "icon": "🧪",
+                    "title": "خلاط الأسمدة ومسار تعبئة خزانات المحلول",
+                    "desc": "اختيار الوصفة لكل خزان، تشغيل مضخة الخلط قبل وأثناء التعبئة، تعبئة تلقائية بالمياه الخام وفق هدف EC/pH مع خلط مستمر وحماية التشغيل الجاف في كافة الخزانات."
+                },
+                {
+                    "icon": "🗂️",
+                    "title": "64 برنامجاً × 64 خطوة × 64 وصفة مختلفة",
+                    "desc": "حتى 64 برنامج ري تلقائي، يتضمن كل منها 64 خطوة مستقلة و64 وصفة غذائية مختلفة. قيم EC وpH والوقت/الحجم والخزان تعمل باستقلالية تامة."
+                },
+                {
+                    "icon": "🎯",
+                    "title": "تحكم PID ذاتي التعلم لـ EC وpH",
+                    "desc": "عند تساوي القيمة المستهدفة مع القراءة اللحظية وانتهاء مهلة الاستقرار، يحفظ النظام تلقائياً تدفق البدء المثالي ومعامل الجرعات في الذاكرة ليصل للهدف مباشرة دون تجاوز."
+                },
+                {
+                    "icon": "💾",
+                    "title": "سجل USB Flash وPC غير محدود مع التصدير الفوري",
+                    "desc": "تُحفظ كافة سجلات الري وEC/pH والمناخ والإنذارات ومحرك الأسباب بسعة فلاشة USB على شاشة HMI وبلا حدود على القرص الصلب في الكمبيوتر/AgriNexus مع تصدير Excel وCSV وPDF بضغطة واحدة."
+                }
+            ]
+        },
+        "fa": {
+            "eyebrow": "ظرفیت هسته کنترل صنعتی و PLC",
+            "title": "۶۴ شیربرقی · ۶۴ پمپ · ۱۰+۱ کانال · قدرت برنامه‌ریزی ۶۴×۶۴×۶۴",
+            "subtitle": "مقیاس‌پذیری یکپارچه از پیکربندی استاندارد ۸ شیر و ۱+۱ پمپ تا مجتمع‌های عظیم گلخانه‌ای روی یک هسته کنترلی با ثبت داده نامحدود.",
+            "badge": "قابل ارتقا از ۸ شیر استاندارد تا ۶۴ شیربرقی / ۶۴ پمپ",
+            "metrics": [
+                {
+                    "val": "64",
+                    "label": "حداکثر شیر آبیاری",
+                    "sub": "توسعه منعطف از ۸ شیر استاندارد تا ۶۴ خروجی کنترل"
+                },
+                {
+                    "val": "64",
+                    "label": "حداکثر خروجی پمپ",
+                    "sub": "پمپ‌های آبیاری، دوزینگ، همزن کود (میکسر) و انتقال"
+                },
+                {
+                    "val": "10+1",
+                    "label": "حداکثر کانال کود",
+                    "sub": "ارتقا از ۲+۱ / ۴+۱ استاندارد تا ۱۰ کانال کود + ۱ اسید"
+                },
+                {
+                    "val": "64×64×64",
+                    "label": "برنامه × مرحله × فرمول",
+                    "sub": "۶۴ برنامه خودکار × ۶۴ مرحله × ۶۴ فرمول غذایی مستقل"
+                },
+                {
+                    "val": "16",
+                    "label": "مخزن محلول + همزن کود",
+                    "sub": "پمپ میکسر کود و حفاظت کارکرد خشک در تمام مخازن"
+                },
+                {
+                    "val": "USB + PC",
+                    "label": "ثبت داده نامحدود",
+                    "sub": "به اندازه ظرفیت فلش USB در HMI و ظرفیت هارد در PC/AgriNexus + خروجی CSV/Excel/PDF"
+                }
+            ],
+            "highlights": [
+                {
+                    "icon": "🧪",
+                    "title": "همزن کود (میکسر) و فرآیند پرکردن مخزن محلول",
+                    "desc": "انتخاب فرمول برای هر مخزن، کارکرد پمپ میکسر پیش و حین پرشدن، پرکردن خودکار با آب خام در EC/pH هدف، میکس پیوسته و قفل حفاظت کارکرد خشک در تمام مخازن."
+                },
+                {
+                    "icon": "🗂️",
+                    "title": "۶۴ برنامه × ۶۴ مرحله × ۶۴ فرمول مستقل",
+                    "desc": "اجرای ۶۴ برنامه خودکار با ۶۴ مرحله مستقل در هر برنامه و ۶۴ فرمول غذایی مجزا. تنظیمات EC، pH، زمان/حجم، منبع مخزن و چرخه تکرار کاملاً مستقل عمل می‌کنند."
+                },
+                {
+                    "icon": "🎯",
+                    "title": "کنترل PID یادگیرنده خودکار EC و pH",
+                    "desc": "هنگامی که مقدار هدف و اندازه‌گیری لحظه‌ای برابر شده و زمان انتظار تثبیت سپری شود، سیستم به‌طور خودکار دبی شروع بهینه و ضریب دوزینگ را در حافظه ذخیره می‌کند تا در نوبت‌های بعدی بدون نوسان به هدف برسد."
+                },
+                {
+                    "icon": "💾",
+                    "title": "ثبت نامحدود داده روی فلش USB پنل HMI و PC با خروجی فوری",
+                    "desc": "تمامی سوابق آبیاری، EC/pH، اقلیم، آلارم‌ها و موتور تشریح دلیل به اندازه ظرفیت فلش USB متصل به HMI و بدون محدودیت روی هارددیسک PC/AgriNexus ذخیره شده و با یک کلیک به Excel، CSV و PDF تبدیل می‌شوند."
+                }
+            ]
+        },
+        "az": {
+            "eyebrow": "Sənaye PLC və İdarəetmə Nüvəsi Tutumu",
+            "title": "64 Klapan · 64 Nasos · 10+1 Kanal · 64×64×64 Proqram Gücü",
+            "subtitle": "Standart 8 klapan və 1+1 nasos konfiqurasiyasından başlayaraq tək idarəetmə nüvəsi üzərində nəhəng istixana komplekslərinə qədər fasiləsiz genişlənən avadanlıq, resept və limitsiz qeydiyyat memarlığı.",
+            "badge": "Standart 8 Klapandan Maks. 64 Klapan / 64 Nasosa Miqyaslanır",
+            "metrics": [
+                {
+                    "val": "64",
+                    "label": "Maks. Suvarma Klapanı",
+                    "sub": "Standart 8 klapandan 64 idarəetmə çıxışına qədər çevik genişlənmə"
+                },
+                {
+                    "val": "64",
+                    "label": "Maks. Nasos Çıxışı",
+                    "sub": "Suvarma, dozaj, gübrə qarışdırıcı (mikser) və transfer nasosları"
+                },
+                {
+                    "val": "10+1",
+                    "label": "Maks. Gübrə Kanalı",
+                    "sub": "Standart 2+1 / 4+1-dən 10 gübrə + 1 turşu kanalına miqyaslanır"
+                },
+                {
+                    "val": "64×64×64",
+                    "label": "Proqram × Addım × Resept",
+                    "sub": "64 Avtomatik Proqram × 64 Addım × 64 Fərqli Resept dərinliyi"
+                },
+                {
+                    "val": "16",
+                    "label": "Məhlul Çəni + Mikser",
+                    "sub": "Gübrə qarışdırıcı nasos və bütün çənlərdə susuz işləmə qorunması"
+                },
+                {
+                    "val": "USB + PC",
+                    "label": "Limitsiz Məlumat Qeydiyyatı",
+                    "sub": "HMI-da taxılan USB Flash qədər, PC/AgriNexus-da disk qədər arxiv + CSV/Excel/PDF"
+                }
+            ],
+            "highlights": [
+                {
+                    "icon": "🧪",
+                    "title": "Gübrə Qarışdırıcı və Məhlul Çəni Dolum Axını",
+                    "desc": "Hər məhlul çəni üçün resept seçilir; dolumdan əvvəl və dolum zamanı gübrə qarışdırıcı (mikser) nasos işə düşür, xam su ilə hədəf EC/pH-da avtomatik dolum aparılır və fasiləsiz qarışdırılır. Bütün çənlər susuz işləmə qorunması altındadır."
+                },
+                {
+                    "icon": "🗂️",
+                    "title": "64 Proqram × 64 Addım × 64 Fərqli Resept",
+                    "desc": "Hər suvarma proqramında 64 müstəqil addım və hər addım və ya klapan qrupu üçün təyin olunan 64 fərqli qida resepti mövcuddur. EC, pH, vaxt/həcm, çən mənbəyi və təkrar dövrləri tam müstəqil icra edilir."
+                },
+                {
+                    "icon": "🎯",
+                    "title": "Avtomatik Öyrənən EC / pH PID İdarəetməsi",
+                    "desc": "Hədəf set dəyəri ilə anlıq EC/pH ölçümü bərabərləşdikdə, təyin olunan gözləmə müddətinin sonunda sistem ideal başlanğıc sərfini və dozaj əmsalını avtomatik yaddaşa yazır; sonrakı suvarmalarda aşım etmədən birbaşa hədəfə oturur."
+                },
+                {
+                    "icon": "💾",
+                    "title": "HMI USB Flash & PC Limitsiz Qeydiyyat və İxrac",
+                    "desc": "Bütün suvarma, EC/pH, iqlim, xəbərdarlıq və Səbəb Mühərriki qeydləri HMI paneldə taxılan USB Flash yaddaş tutumu qədər, PC/AgriNexus-da isə sabit disk tutumu qədər limitsiz saxlanılır; tək kliklə Excel, CSV və PDF kimi ixrac olunur."
+                }
+            ]
+        }
+    },
     "optionalModules": {
         "tr": [
             {
@@ -773,8 +1135,9 @@ const SITE = {
                 "isStandard": true,
                 "title": "PID + Auto-Tune (Otomatik Ayarlama)",
                 "fullName": "Oransal–İntegral–Türev Kontrol + Tek Tuşla Sistem Tanıma",
-                "what": "Klasik aç-kapa vanalar gübreyi ya eksik verir ya da aşırı yükseltip dalgalanma yapar. PID, hedef EC (tuzluluk) ve pH değerine yaklaşırken dozaj hızını milimetrik yavaşlatır; borudaki suyun sensöre varış gecikmesini bile hesaba katar. Auto-Tune ise makine kurulduğunda tek tuşla tesisatınızın tepkisini kendisi ölçüp ideal ayarları otomatik çıkarır.",
-                "benefit": "Asit ve gübre aşımı yaşanmaz, bitki kökleri yanmaz; teknisyen ince ayarıyla günlerce uğraşmadan her sulamada birebir aynı besin reçetesi verilir."
+                "what": "Klasik aç-kapa vanalar gübreyi ya eksik verir ya da aşırı yükseltip dalgalanma yapar. PID, hedef EC (tuzluluk) ve pH değerine yaklaşırken dozaj hızını milimetrik yavaşlatır ve borudaki suyun sensöre varış gecikmesini hesaba katar. Set değeri ile anlık ölçüm eşitlendiğinde belirlenen bekleme süresi sonunda ideal başlama debisi ve dozaj katsayısı otomatik hafızaya kaydedilir.",
+                "benefit": "Asit ve gübre aşımı yaşanmaz, bitki kökleri yanmaz; sistem sonraki sulamalarda hafızasındaki öğrenilmiş değerle doğrudan hedefe oturur ve her döngüde birebir aynı besin reçetesini verir.",
+                "animKey": "pid"
             },
             {
                 "icon": "☀️",
@@ -782,7 +1145,8 @@ const SITE = {
                 "title": "Radyasyon Bazlı Sulama",
                 "fullName": "Güneş Işınımına (J/cm²) Göre Akıllı Sulama Tetikleme",
                 "what": "Sabit saatle sulama yapmak bulutlu günde serayı çamura çevirir, kavurucu güneşte ise bitkiyi susuz bırakır. Radyasyon sensörü seraya düşen gerçek güneş enerjisini anlık toplar; güneş kuvvetliyken sulamayı otomatik sıklaştırır, hava kapalıyken bekler.",
-                "benefit": "Bitki tam terleyip su tükettiği anda sulanır; kök çürüklüğü biter, su ve gübre israfı ortadan kalkar, meyve kalitesi ve tonaj belirgin biçimde artar."
+                "benefit": "Bitki tam terleyip su tükettiği anda sulanır; kök çürüklüğü biter, su ve gübre israfı ortadan kalkar, meyve kalitesi ve tonaj belirgin biçimde artar.",
+                "animKey": "radiation"
             },
             {
                 "icon": "💨",
@@ -790,7 +1154,8 @@ const SITE = {
                 "title": "VPD Analizi ve Kontrolü",
                 "fullName": "Buhar Basıncı Açığı — Yaprak Terleme ve Stoma Dengesi",
                 "what": "VPD (Vapor Pressure Deficit), sera içindeki hava sıcaklığı ile bağıl nemin bitki üzerindeki gerçek çekim gücünü hesaplar. Sıcaklık normal görünse bile VPD bozuksa bitki yaprak gözeneklerini (stoma) kapatır ve kökten kalsiyum/besin çekemez. Sistem sisleme, havalandırma ve nemi VPD hedefine göre dengeler.",
-                "benefit": "Çiçek burnu çürüklüğü, yaprak kenarı yanıklığı ve mantar hastalıkları azalır; bitki kesintisiz fotosentez yaparak daha hızlı ve sağlıklı büyür."
+                "benefit": "Çiçek burnu çürüklüğü, yaprak kenarı yanıklığı ve mantar hastalıkları azalır; bitki kesintisiz fotosentez yaparak daha hızlı ve sağlıklı büyür.",
+                "animKey": "vpd"
             },
             {
                 "icon": "💡",
@@ -798,7 +1163,8 @@ const SITE = {
                 "title": "DLI Takibi ve Yönetimi",
                 "fullName": "Günlük Işık İntegrali (mol/m²) — Bitkinin Günlük Işık Bütçesi",
                 "what": "DLI (Daily Light Integral), bitkinin gün doğuşundan batışına kadar aldığı toplam faydalı ışık miktarıdır. Sistem doğal güneş ışığını anlık biriktirir; hedef ışık tamamlandığında yapay bitki lambalarını kapatır, aşırı güneşte gölge perdesini devreye alır.",
-                "benefit": "Gereksiz yere yanan lambaların elektrik faturasını ciddi oranda düşürür; kış aylarında ise eksik ışığı tamamlayarak yıl boyu standart verim sağlar."
+                "benefit": "Gereksiz yere yanan lambaların elektrik faturasını ciddi oranda düşürür; kış aylarında ise eksik ışığı tamamlayarak yıl boyu standart verim sağlar.",
+                "animKey": "dli"
             },
             {
                 "icon": "♻️",
@@ -806,39 +1172,53 @@ const SITE = {
                 "title": "Drenaj Ölçümü ve Geri Dönüş",
                 "fullName": "Kök Altı Süzülme Takibi ve EC Korumalı Su Geri Kazanımı",
                 "what": "Bitki altından süzülen fazla gübreli suyun miktarını ve EC değerini ölçer. Drenaj oranı azalırsa bir sonraki radyasyon sulama eşiğini otomatik sıklaştırır; süzülen suyu ise EC güvenlik sınırını aşmayacak biçimde taze suyla karıştırarak sisteme geri kazandırır.",
-                "benefit": "Gübre ve su tüketiminde %30'a varan tasarruf sağlar; kök bölgesinde tuz birikmesini önleyerek uzun sezonlarda bitkiyi canlı tutar."
+                "benefit": "Gübre ve su tüketiminde %30'a varan tasarruf sağlar; kök bölgesinde tuz birikmesini önleyerek uzun sezonlarda bitkiyi canlı tutar.",
+                "animKey": "drainage"
             },
             {
                 "icon": "🛢️",
                 "isStandard": false,
                 "title": "Solüsyon Tankı Yönetimi (Maks. 16 Tank)",
                 "fullName": "Çoklu Besin Çözelti Tankı Tam/Boş Alarmı ve Sıralı Otomatik Dolum",
-                "what": "Aynı tesiste fide, sebze, çiçek veya farklı dönemler için 16 adede kadar ayrı hazır solüsyon tankı yönetir. Her tankın tam/boş seviye durumunu izler; azalan tankları tek makine üzerinden çakışmasız sıraya koyup gübreli ve pH dengeli şekilde otomatik doldurur ve karıştırır.",
-                "benefit": "7/24 insan hatasına yer bırakmadan farklı bitki gruplarına özel hazır besin tankları oluşturur; gece vardiyasında bile tank boş kalmaz."
+                "what": "Aynı tesiste fide, sebze, çiçek veya farklı dönemler için 16 adede kadar ayrı hazır solüsyon tankı yönetir. Her tank için reçete seçilir; dolum öncesi ve dolum sırasında gübre karıştırıcı (mikser) pompa devreye girer, ham su ve hedef EC/pH ile otomatik dolum ve kesintisiz karıştırma yapılır. Tüm tanklarda tam/boş seviye takibi ve susuz çalışma koruması bulunur.",
+                "benefit": "7/24 insan hatasına yer bırakmadan farklı bitki gruplarına özel homojen hazır besin tankları oluşturur; gece vardiyasında bile tank boş veya karışımsız kalmaz.",
+                "animKey": "solutionTank"
             },
             {
                 "icon": "⚙️",
                 "isStandard": false,
                 "title": "Dinamik Tank Başına Pompa & Vana Grubu + Bağımsız Reçete",
                 "fullName": "Esnek Hidrolik Eşleştirme ve Bağımsız Temiz Su Hat Yönetimi",
-                "what": "Makineye bağlı her solüsyon tankı için ayrı sulama pompası ve ayrı vana grupları dinamik olarak tanımlanabilir. Ayrıca gübresiz bağımsız temiz su yıkama hatları ve birbirinden bağımsız sulama reçeteleri aynı anda veya sırayla çalıştırılabilir.",
-                "benefit": "Farklı seralar veya farklı bitkiler için ikinci-üçüncü makine alma maliyetinden kurtarır; tek merkezden her bölgeye özel hidrolik hat ve reçete çalıştırılır."
+                "what": "64 vana, 64 pompa, 10+1 gübre kanalı ve 64 Program × 64 Adım × 64 Farklı Reçete mimarisiyle her solüsyon tankı için ayrı sulama pompası ve vana grupları dinamik olarak tanımlanabilir. Gübresiz bağımsız temiz su yıkama hatları ve bağımsız reçeteler aynı anda veya sırayla yürütülür.",
+                "benefit": "Farklı seralar veya farklı bitkiler için ikinci-üçüncü makine alma maliyetinden kurtarır; tek merkezden 64×64×64 esnekliğiyle her bölgeye özel hat ve reçete çalıştırılır.",
+                "animKey": "dynamicGroup"
             },
             {
                 "icon": "🚨",
                 "isStandard": false,
                 "title": "Gübre & Ham Su Tankı Boş Alarmları",
                 "fullName": "Anlık Stok Seviyesi İzleme ve Kuru Çalışma Emniyet Kilidi",
-                "what": "Ana ham su deposu ile A/B/C gübre ve asit tanklarındaki seviye sensörlerini sürekli izler. Su veya gübre bitmek üzereyken operatöre telefon/ekran uyarısı gönderir; ham su biterse pompayı korur, gübre biterse eksik dozajla bitki dengesinin bozulmasını önler.",
-                "benefit": "Pompa yanması gibi pahalı mekanik arızaları ve fark edilmeyen boş gübre bidonu yüzünden yaşanan gizli verim kayıplarını önler."
+                "what": "Ana ham su deposu, A/B/C gübre/asit tankları ve 16 adede kadar tüm solüsyon tanklarındaki seviye sensörlerini sürekli izler. Su veya gübre bitmek üzereyken operatöre telefon/ekran uyarısı gönderir; tüm tanklarda susuz çalışma koruma kilidiyle pompaları ve dozajı emniyete alır.",
+                "benefit": "Pompa yanması gibi pahalı mekanik arızaları ve fark edilmeyen boş gübre ya da solüsyon tankı yüzünden yaşanan gizli verim kayıplarını tamamen önler.",
+                "animKey": "dryRunAlarm"
             },
             {
                 "icon": "➕",
                 "isStandard": false,
                 "title": "Kapasite, Vana, Pompa & Kanal Genişletmeleri",
                 "fullName": "Standart Donanım Üzerine Projeye Özel Ölçeklendirme",
-                "what": "Standart paketteki 8 sulama vanası, 1 sulama pompası (ALP 2017'de çift pompa) ve 2+1 / 4+1 gübre kanalı üzerine ihtiyacınıza göre ek vana çıkışları, yardımcı pompalar ve ek gübre/iz element kanalları eklenir.",
-                "benefit": "Bugün ihtiyacınız olan standart makineyle başlayıp, seranız büyüdükçe aynı kontrol sistemi üzerinden ek vana ve kanallarla kolayca genişleyebilirsiniz."
+                "what": "Standart paketteki 8 sulama vanası, 1+1 pompa (ALP 2017'de 2+1 inline çift sulama + 1 dozaj) ve 2+1 / 4+1 gübre kanalı üzerine ihtiyacınıza göre maksimum 64 Vana, 64 Pompa, 10+1 Gübre Kanalı ve 64 Program × 64 Adım × 64 Reçete kapasitesine kadar projeye özel ölçeklendirme yapılır.",
+                "benefit": "Bugün standart makineyle başlayıp, seranız büyüdükçe aynı kontrol sistemi üzerinden 64 vana, 64 pompa ve 10+1 kanala kadar donanım değişmeden genişleyebilirsiniz.",
+                "animKey": "hwScale"
+            },
+            {
+                "icon": "💾",
+                "isStandard": true,
+                "animKey": "dataLogging",
+                "title": "HMI USB Flash & PC Sınırsız Veri Kaydı + Dışa Aktarım",
+                "fullName": "Sınırsız Geçmiş Arşivi ve Tek Tıkla CSV / Excel / PDF Raporlama",
+                "what": "Tüm sulama döngüleri, EC/pH eğrileri, iklim değerleri, alarmlar ve Neden Motoru kayıtları kesintisiz olarak kaydedilir. HMI panel üzerinde takılan USB Flash bellek kapasitesi kadar, PC/AgriNexus üzerinde ise sabit disk kapasitesi kadar sınırsız veri tutulur; tek tıkla CSV, Excel ve PDF formatında dışa aktarılır.",
+                "benefit": "Sezonlar boyu tüm sulama ve iklim geçmişini kanıtlı arşiv olarak saklamanızı, agronomist ve yönetim raporlarını saniyeler içinde Excel veya PDF olarak almanızı sağlar."
             }
         ],
         "en": [
@@ -847,8 +1227,9 @@ const SITE = {
                 "isStandard": true,
                 "title": "PID + Auto-Tune (Automatic Tuning)",
                 "fullName": "Proportional-Integral-Derivative Control + One-Click System Tuning",
-                "what": "Basic on/off dosing overshoots EC and pH levels. PID smoothly modulates dosing speed while predicting pipe transport delay, and Auto-Tune measures your hydraulic response with one click to lock in optimal parameters.",
-                "benefit": "Eliminates fertilizer waste and root burn; delivers identical target nutrition on every single irrigation cycle without manual trial-and-error."
+                "what": "Basic on/off dosing overshoots EC and pH levels. PID smoothly modulates dosing speed while compensating for pipe transport delay. Once actual EC/pH matches the setpoint for the stabilization wait time, the system automatically saves the ideal start flow and dosing gain to memory.",
+                "benefit": "Eliminates fertilizer waste and root burn; subsequent cycles lock onto target immediately from memory without overshoot, delivering identical target nutrition every time.",
+                "animKey": "pid"
             },
             {
                 "icon": "☀️",
@@ -856,7 +1237,8 @@ const SITE = {
                 "title": "Radiation-Based Irrigation",
                 "fullName": "Solar Radiation (J/cm²) Accumulated Smart Triggering",
                 "what": "Fixed timers overwater on cloudy days and stress crops under intense sun. The radiation sensor accumulates real sunlight energy to trigger irrigation only as plants transpire.",
-                "benefit": "Prevents root rot, saves water and fertilizer, and boosts fruit quality and yield."
+                "benefit": "Prevents root rot, saves water and fertilizer, and boosts fruit quality and yield.",
+                "animKey": "radiation"
             },
             {
                 "icon": "💨",
@@ -864,7 +1246,8 @@ const SITE = {
                 "title": "VPD Analysis & Control",
                 "fullName": "Vapor Pressure Deficit — Plant Transpiration & Stomata Balance",
                 "what": "Calculates real atmospheric moisture demand from temperature and humidity. When VPD is out of range, stomata close and nutrient uptake drops; the system coordinates misting, vents and humidity to stay in the ideal zone.",
-                "benefit": "Reduces blossom-end rot, tip burn and fungal diseases while accelerating healthy photosynthesis."
+                "benefit": "Reduces blossom-end rot, tip burn and fungal diseases while accelerating healthy photosynthesis.",
+                "animKey": "vpd"
             },
             {
                 "icon": "💡",
@@ -872,7 +1255,8 @@ const SITE = {
                 "title": "DLI Tracking & Management",
                 "fullName": "Daily Light Integral (mol/m²) — Daily Plant Light Budget",
                 "what": "Sums natural sunlight and artificial grow-light output throughout the day; switches lamps off automatically once the daily target is reached and manages shading.",
-                "benefit": "Cuts supplemental lighting electricity bills and guarantees consistent growth year-round."
+                "benefit": "Cuts supplemental lighting electricity bills and guarantees consistent growth year-round.",
+                "animKey": "dli"
             },
             {
                 "icon": "♻️",
@@ -880,39 +1264,53 @@ const SITE = {
                 "title": "Drainage Measurement & Reuse",
                 "fullName": "Root-Zone Runoff Tracking & EC-Safe Recycling",
                 "what": "Measures runoff volume and EC; tightens or relaxes radiation triggers automatically and blends drainage water back safely within EC limits.",
-                "benefit": "Saves up to 30% in water and fertilizer while preventing root-zone salt buildup."
+                "benefit": "Saves up to 30% in water and fertilizer while preventing root-zone salt buildup.",
+                "animKey": "drainage"
             },
             {
                 "icon": "🛢️",
                 "isStandard": false,
                 "title": "Solution Tank Control (Up to 16 Tanks)",
                 "fullName": "Multi-Tank Full/Empty Alarms & Queued Automatic Refilling",
-                "what": "Monitors full/empty levels for up to 16 prepared solution tanks and queues automatic EC/pH-balanced refilling and mixing without conflict.",
-                "benefit": "Ensures dedicated nutrient tanks are always ready 24/7 for different crops or growth stages."
+                "what": "Manages up to 16 prepared solution tanks for seedlings, vegetables, flowers or different growth phases. A recipe is selected per tank; the fertilizer mixer pump activates before and during refilling, automatically topping up with raw water at target EC/pH with continuous agitation and full-tank dry-run protection.",
+                "benefit": "Delivers homogeneous, ready-to-irrigate nutrient tanks 24/7 with zero human error — even overnight shifts never run dry or unmixed.",
+                "animKey": "solutionTank"
             },
             {
                 "icon": "⚙️",
                 "isStandard": false,
                 "title": "Dynamic Per-Tank Pump & Valve Groups",
                 "fullName": "Flexible Hydraulic Mapping, Independent Recipes & Clean Water Lines",
-                "what": "Assigns dedicated pumps and valve groups per tank dynamically while running independent recipes and fertilizer-free clean water flushing lines.",
-                "benefit": "Eliminates buying extra machines for separate greenhouse blocks or crop formulas."
+                "what": "Built on 64 valves, 64 pumps, 10+1 channels and 64 Programs × 64 Steps × 64 Independent Recipes architecture, it dynamically maps dedicated pumps and valve groups per tank alongside independent clean-water flushing lines.",
+                "benefit": "Eliminates buying extra machines for separate greenhouse blocks or crop formulas — orchestrate up to 64×64×64 programs from one central unit.",
+                "animKey": "dynamicGroup"
             },
             {
                 "icon": "🚨",
                 "isStandard": false,
                 "title": "Fertilizer & Raw Water Tank Empty Alarms",
                 "fullName": "Stock Level Monitoring & Dry-Run Safety Interlock",
-                "what": "Continuously monitors raw water and fertilizer tank levels, alerting staff immediately and locking pumps/dosing before dry-run or nutrient imbalance occurs.",
-                "benefit": "Protects expensive pumps from dry-run damage and stops silent yield loss from empty tanks."
+                "what": "Continuously monitors level sensors in the raw water reservoir, A/B/C fertilizer/acid tanks, and all up to 16 solution tanks — alerting operators immediately and locking pumps via dry-run protection across every tank.",
+                "benefit": "Protects expensive pumps from dry-run damage and stops silent yield loss from unnoticed empty fertilizer or solution tanks.",
+                "animKey": "dryRunAlarm"
             },
             {
                 "icon": "➕",
                 "isStandard": false,
                 "title": "Valve, Pump & Channel Expansions",
                 "fullName": "Project-Specific Scaling Beyond Standard Hardware",
-                "what": "Adds extra irrigation valves, auxiliary pumps, or extra fertilizer/trace-element dosing channels onto the standard configuration.",
-                "benefit": "Start with the standard machine today and expand effortlessly as your greenhouse grows."
+                "what": "Scales beyond standard 8 valves, 1+1 pumps (2+1 inline dual pumps on ALP 2017) and 2+1 / 4+1 channels up to a full maximum of 64 Valves, 64 Pumps, 10+1 Dosing Channels and 64×64×64 program/step/recipe depth.",
+                "benefit": "Start with the standard machine today and expand seamlessly up to 64 valves, 64 pumps and 10+1 channels on the same control core as your greenhouse grows.",
+                "animKey": "hwScale"
+            },
+            {
+                "icon": "💾",
+                "isStandard": true,
+                "animKey": "dataLogging",
+                "title": "HMI USB Flash & PC Unlimited Logging + Export",
+                "fullName": "Unlimited Historical Archive & One-Click CSV / Excel / PDF Export",
+                "what": "Continuously logs all irrigation cycles, EC/pH trends, climate readings, alarms and Reason Engine events. Capacity is limited only by the inserted USB Flash drive on the HMI and hard-disk capacity on PC/AgriNexus, with one-click CSV, Excel and PDF export.",
+                "benefit": "Preserves multi-season traceability and lets agronomists export audit-ready Excel, CSV and PDF reports in seconds."
             }
         ],
         "ru": [
@@ -921,8 +1319,9 @@ const SITE = {
                 "isStandard": true,
                 "title": "PID + Auto-Tune (Автонастройка)",
                 "fullName": "ПИД-регулирование + автоматическая калибровка одним нажатием",
-                "what": "В отличие от обычных клапанов, ПИД-алгоритм учитывает задержку трубы и плавно выходит на точный EC и pH без колебаний. Auto-Tune сам измеряет реакцию гидравлики за один тест.",
-                "benefit": "Исключает перерасход кислоты и удобрений, защищает корни и гарантирует стабильный раствор без долгой ручной настройки."
+                "what": "В отличие от обычных клапанов, ПИД-алгоритм учитывает задержку трубы и плавно выходит на точный EC и pH. При равенстве уставки и текущего значения по истечении времени стабилизации система автоматически записывает в память идеальный стартовый расход и коэффициент дозации.",
+                "benefit": "Исключает перерасход кислоты и ожоги корней; в следующих циклах система сразу выходит на цель без перерегулирования.",
+                "animKey": "pid"
             },
             {
                 "icon": "☀️",
@@ -930,7 +1329,8 @@ const SITE = {
                 "title": "Полив по солнечной радиации",
                 "fullName": "Запуск полива по накопленной солнечной энергии (Дж/см²)",
                 "what": "Накапливает реальную солнечную энергию: учащает полив в жару и автоматически ждёт в пасмурную погоду.",
-                "benefit": "Защищает от перелива и засухи, повышает качество плодов и урожайность."
+                "benefit": "Защищает от перелива и засухи, повышает качество плодов и урожайность.",
+                "animKey": "radiation"
             },
             {
                 "icon": "💨",
@@ -938,7 +1338,8 @@ const SITE = {
                 "title": "Анализ и контроль VPD",
                 "fullName": "Дефицит давления пара — баланс транспирации листа",
                 "what": "Оценивает реальную силу испарения по температуре и влажности, согласуя туман и вентиляцию для открытых устьиц растения.",
-                "benefit": "Снижает вершинную гниль, ожоги листьев и риск грибковых заболеваний."
+                "benefit": "Снижает вершинную гниль, ожоги листьев и риск грибковых заболеваний.",
+                "animKey": "vpd"
             },
             {
                 "icon": "💡",
@@ -946,7 +1347,8 @@ const SITE = {
                 "title": "Контроль и учёт DLI",
                 "fullName": "Дневной интеграл освещённости (моль/м²)",
                 "what": "Суммирует естественный и искусственный свет за день, выключая досветку по достижении суточной нормы.",
-                "benefit": "Существенно экономит электроэнергию и выравнивает рост круглый год."
+                "benefit": "Существенно экономит электроэнергию и выравнивает рост круглый год.",
+                "animKey": "dli"
             },
             {
                 "icon": "♻️",
@@ -954,39 +1356,53 @@ const SITE = {
                 "title": "Учёт дренажа и возврат воды",
                 "fullName": "Анализ стока и безопасное повторное смешивание по EC",
                 "what": "Измеряет процент дренажа, корректирует порог радиации и возвращает дренаж в полив в безопасных пределах EC.",
-                "benefit": "Экономия воды и удобрений до 30% без засоления субстрата."
+                "benefit": "Экономия воды и удобрений до 30% без засоления субстрата.",
+                "animKey": "drainage"
             },
             {
                 "icon": "🛢️",
                 "isStandard": false,
                 "title": "Растворные баки (до 16 баков)",
                 "fullName": "Сигналы полный/пустой и очерёдное автонаполнение",
-                "what": "Контролирует уровень до 16 баков и автоматически по очереди готовит и перемешивает в них раствор с нужным EC/pH.",
-                "benefit": "Готовые питательные баки под разные культуры и фазы роста 24/7."
+                "what": "Управляет до 16 растворными баками с выбором рецепта для каждого бака. Насос-миксер удобрений работает до и во время наполнения исходной водой при целевом EC/pH с непрерывным перемешиванием и защитой от сухого хода во всех баках.",
+                "benefit": "Готовые однородные питательные баки под разные культуры 24/7 без риска сухого хода или расслоения раствора.",
+                "animKey": "solutionTank"
             },
             {
                 "icon": "⚙️",
                 "isStandard": false,
                 "title": "Динамические группы насосов и клапанов",
                 "fullName": "Гибкая привязка по бакам, раздельные рецепты и чистая вода",
-                "what": "Назначает отдельный насос и группу клапанов на каждый бак, а также независимые рецепты и промывку чистой водой.",
-                "benefit": "Одна машина обслуживает несколько отделений вместо покупки лишних установок."
+                "what": "На базе архитектуры 64 клапана, 64 насоса, 10+1 каналов и 64 программы × 64 шага × 64 рецепта динамически назначает отдельные насосы и группы клапанов на каждый бак, а также независимые линии промывки чистой водой.",
+                "benefit": "Одна машина обслуживает до 64×64×64 сценариев для разных теплиц и культур вместо покупки нескольких установок.",
+                "animKey": "dynamicGroup"
             },
             {
                 "icon": "🚨",
                 "isStandard": false,
                 "title": "Аварии пустых баков удобрений и воды",
                 "fullName": "Контроль остатка и защита от сухого хода",
-                "what": "Предупреждает о низком уровне маточных баков и исходной воды и блокирует насосы при угрозе сухого хода.",
-                "benefit": "Защищает насосы от поломки и предотвращает скрытую потерю урожая."
+                "what": "Постоянно контролирует датчики уровня исходной воды, маточных баков удобрений/кислоты и всех 16 растворных баков, мгновенно оповещая оператора и блокируя насосы защитой от сухого хода во всех баках.",
+                "benefit": "Защищает насосы от поломки и предотвращает скрытую потерю урожая из-за пустых баков.",
+                "animKey": "dryRunAlarm"
             },
             {
                 "icon": "➕",
                 "isStandard": false,
                 "title": "Расширение клапанов, насосов и каналов",
                 "fullName": "Масштабирование сверх стандартной комплектации",
-                "what": "Добавление дополнительных клапанов, насосов и каналов дозации удобрений по требованиям вашего проекта.",
-                "benefit": "Начните с базовой модели и легко расширяйтесь с ростом теплицы."
+                "what": "Масштабирование сверх стандартных 8 клапанов, 1+1 насоса (2+1 на ALP 2017) и 2+1 / 4+1 каналов до 64 клапанов, 64 насосов, 10+1 каналов удобрений и глубины 64×64×64 программ/шагов/рецептов.",
+                "benefit": "Начните с базовой модели и расширяйтесь до 64 клапанов, 64 насосов и 10+1 каналов на том же ядре управления.",
+                "animKey": "hwScale"
+            },
+            {
+                "icon": "💾",
+                "isStandard": true,
+                "animKey": "dataLogging",
+                "title": "Безлимитная запись на USB Flash HMI и ПК + экспорт",
+                "fullName": "Неограниченный архив истории и экспорт в CSV / Excel / PDF в один клик",
+                "what": "Непрерывно сохраняет все циклы полива, графики EC/pH, климат, аварии и записи движка причин. На HMI объём ограничен только подключённой USB-флешкой, а на ПК/AgriNexus — объёмом жёсткого диска, с мгновенным экспортом в CSV, Excel и PDF.",
+                "benefit": "Позволяет хранить многолетнюю историю работы теплицы и получать готовые отчёты для агронома за секунды."
             }
         ],
         "ar": [
@@ -995,8 +1411,9 @@ const SITE = {
                 "isStandard": true,
                 "title": "PID + Auto-Tune (الضبط التلقائي)",
                 "fullName": "تحكم تناسبي تكاملي تفاضلي + معايرة ذاتية بضغطة زر",
-                "what": "يتفادى التذبذب الناتج عن الصمامات العادية عبر حساب تأخير الأنابيب وضبط سرعة الضخ بدقة، مع معايرة تلقائية تكتشف خصائص شبكتك بضغطة واحدة.",
-                "benefit": "يمنع هدر الأسمدة والأحماض ويحمي الجذور ويضمن تركيزاً متطابقاً في كل رية."
+                "what": "يتفادى التذبذب الناتج عن الصمامات العادية عبر حساب تأخير الأنابيب وضبط سرعة الضخ بدقة. وعند تساوي القيمة المستهدفة مع القراءة اللحظية وانتهاء وقت الاستقرار، يحفظ النظام تلقائياً تدفق البدء المثالي ومعامل الجرعات في الذاكرة.",
+                "benefit": "يمنع هدر الأسمدة ويحمي الجذور، ويصل للهدف مباشرة دون تجاوز في دورات الري التالية.",
+                "animKey": "pid"
             },
             {
                 "icon": "☀️",
@@ -1004,7 +1421,8 @@ const SITE = {
                 "title": "الري المعتمد على الإشعاع الشمسي",
                 "fullName": "تشغيل الري حسب تراكم الطاقة الشمسية (J/cm²)",
                 "what": "يقيس الإشعاع الفعلي؛ فيزيد تكرار الري في الأيام المشمسة ويؤجله في الأجواء الغائمة بدلاً من المؤقتات العمياء.",
-                "benefit": "يمنع تعفن الجذور ويوفر المياه والأسمدة ويرفع جودة الثمار."
+                "benefit": "يمنع تعفن الجذور ويوفر المياه والأسمدة ويرفع جودة الثمار.",
+                "animKey": "radiation"
             },
             {
                 "icon": "💨",
@@ -1012,7 +1430,8 @@ const SITE = {
                 "title": "تحليل والتحكم بـ VPD",
                 "fullName": "عجز ضغط البخار — توازن النتح وفتح الثغور",
                 "what": "يجمع الحرارة والرطوبة لحساب قدرة التبخر الحقيقية وينسق الضباب والتهوية لإبقاء النبات في حالة امتصاص مثالية.",
-                "benefit": "يقلل عفن الطرف الزهري والأمراض الفطرية ويسرّع النمو."
+                "benefit": "يقلل عفن الطرف الزهري والأمراض الفطرية ويسرّع النمو.",
+                "animKey": "vpd"
             },
             {
                 "icon": "💡",
@@ -1020,7 +1439,8 @@ const SITE = {
                 "title": "تتبع وإدارة DLI",
                 "fullName": "تكامل الإضاءة اليومي (mol/m²)",
                 "what": "يجمع الضوء الطبيعي والاصطناعي طوال اليوم ويطفئ الإضاءة فور اكتمال الحصة اليومية مع موازنة التظليل.",
-                "benefit": "يخفض فاتورة الكهرباء ويضمن نمواً متوازناً طوال العام."
+                "benefit": "يخفض فاتورة الكهرباء ويضمن نمواً متوازناً طوال العام.",
+                "animKey": "dli"
             },
             {
                 "icon": "♻️",
@@ -1028,39 +1448,53 @@ const SITE = {
                 "title": "قياس الصرف وإعادة الاستخدام",
                 "fullName": "مراقبة صرف الجذور وإعادة الخلط الآمن وفق EC",
                 "what": "يقيس نسبة الصرف لتعديل تكرار الري تلقائياً ويعيد خلط مياه الصرف بأمان دون تجاوز حد الملوحة.",
-                "benefit": "توفير حتى 30% من المياه والأسمدة وحماية الجذور من التملح."
+                "benefit": "توفير حتى 30% من المياه والأسمدة وحماية الجذور من التملح.",
+                "animKey": "drainage"
             },
             {
                 "icon": "🛢️",
                 "isStandard": false,
                 "title": "خزانات المحلول (حتى 16 خزاناً)",
                 "fullName": "إنذارات الامتلاء والفراغ والتعبئة المتسلسلة",
-                "what": "يراقب مستوى حتى 16 خزان محلول ويدير تعبئتها بالأسمدة وخلطها بالتسلسل تلقائياً.",
-                "benefit": "توافر محاليل جاهزة ومتنوعة لمختلف المحاصيل على مدار الساعة."
+                "what": "يدير حتى 16 خزان محلول مع اختيار الوصفة لكل خزان؛ حيث تعمل مضخة خلاط الأسمدة (الميكسر) قبل وأثناء التعبئة بالمياه الخام عند هدف EC/pH مع خلط مستمر وحماية التشغيل الجاف في جميع الخزانات.",
+                "benefit": "يضمن توافر محاليل متجانسة وجاهزة على مدار الساعة لمختلف المحاصيل دون أي مخاطرة بالتشغيل الجاف.",
+                "animKey": "solutionTank"
             },
             {
                 "icon": "⚙️",
                 "isStandard": false,
                 "title": "مجموعات مضخات وصمامات ديناميكية",
                 "fullName": "ربط مرن لكل خزان ووصفات مستقلة ومياه نقية",
-                "what": "تخصيص مضخة ومجموعة صمامات مستقلة لكل خزان مع إدارة وصفات مستقلة وخطوط غسيل بمياه نقية.",
-                "benefit": "تغنيك عن شراء آلات إضافية لعدة دفيئات أو محاصيل مختلفة."
+                "what": "استناداً إلى بنية 64 صماماً و64 مضخة و10+1 قناة و64 برنامجاً × 64 خطوة × 64 وصفة، يخصص مضخة ومجموعات صمامات ديناميكية لكل خزان مع خطوط غسيل بمياه نقية مستقلة.",
+                "benefit": "تغنيك عن شراء آلات إضافية وتدير حتى 64×64×64 سيناريو لمختلف الدفيئات والمحاصيل من مركز واحد.",
+                "animKey": "dynamicGroup"
             },
             {
                 "icon": "🚨",
                 "isStandard": false,
                 "title": "إنذار فراغ خزانات السماد والمياه الخام",
                 "fullName": "مراقبة المخزون وحماية التشغيل الجاف",
-                "what": "ينبه فوراً عند انخفاض مستوى السماد أو المياه الخام ويوقف الضخ لمنع التلف أو نقص التغذية.",
-                "benefit": "يحمي المضخات من الاحتراق ويمنع خسائر الإنتاج الصامتة."
+                "what": "يراقب باستمرار حساسات المستوى في خزان المياه الخام وخزانات السماد/الحمض وكافة خزانات المحلول الـ 16، مع تنبيه فوري وقفل حماية التشغيل الجاف في جميع الخزانات.",
+                "benefit": "يحمي المضخات من الاحتراق ويمنع خسائر الإنتاج الصامتة الناتجة عن فراغ الخزانات.",
+                "animKey": "dryRunAlarm"
             },
             {
                 "icon": "➕",
                 "isStandard": false,
                 "title": "توسعة الصمامات والمضخات والقنوات",
                 "fullName": "توسعة مرنة فوق التجهيز القياسي",
-                "what": "إضافة صمامات إضافية أو مضخات مساعدة أو قنوات تسميد إضافية حسب توسع مشروعك.",
-                "benefit": "ابدأ بالنظام القياسي وتوسع بسهولة مع نمو مزرعتك."
+                "what": "توسعة مرنة فوق التجهيز القياسي (8 صمامات، مضخة 1+1 أو 2+1 في ALP 2017، و2+1 / 4+1 قنوات) وصولاً إلى 64 صماماً و64 مضخة و10+1 قناة تسميد وعمق 64×64×64 برنامجاً.",
+                "benefit": "ابدأ بالنظام القياسي وتوسع حتى 64 صماماً و64 مضخة و10+1 قناة على نفس نواة التحكم مع نمو مزرعتك.",
+                "animKey": "hwScale"
+            },
+            {
+                "icon": "💾",
+                "isStandard": true,
+                "animKey": "dataLogging",
+                "title": "تسجيل بيانات USB Flash وPC غير محدود + التصدير",
+                "fullName": "أرشيف تاريخي بلا حدود وتصدير فوري بصيغ CSV / Excel / PDF",
+                "what": "يسجل جميع دورات الري ومنحنيات EC/pH والمناخ والإنذارات ومحرك الأسباب باستمرار. سعة الحفظ على شاشة HMI تساوي سعة فلاشة USB المركبة، وعلى الكمبيوتر/AgriNexus بسعة القرص الصلب بالكامل، مع تصدير فوري إلى CSV وExcel وPDF.",
+                "benefit": "يوفر أرشيفاً كاملاً عبر المواسم ويمنح المهندسين تقارير جاهزة في ثوانٍ بضغطة واحدة."
             }
         ],
         "fa": [
@@ -1069,8 +1503,9 @@ const SITE = {
                 "isStandard": true,
                 "title": "PID + Auto-Tune (تنظیم خودکار)",
                 "fullName": "کنترل تناسبی-انتگرالی-مشتقی + شناسایی خودکار سیستم با یک لمس",
-                "what": "شیرهای باز/بسته معمولی کود را یا کم تزریق می‌کنند یا بیش از حد بالا می‌برند و نوسان ایجاد می‌کنند. PID هنگام نزدیک شدن به EC (شوری) و pH هدف، سرعت تزریق را با دقت میلی‌متری کاهش می‌دهد و حتی تأخیر رسیدن آب از لوله تا سنسور را محاسبه می‌کند. Auto-Tune هنگام راه‌اندازی با یک لمس واکنش لوله‌کشی شما را اندازه گرفته و بهترین ضرایب را خودکار استخراج می‌کند.",
-                "benefit": "از سوختگی ریشه در اثر اسید و کود بیش از حد جلوگیری می‌شود و بدون روزها تنظیم دستی تکنسین، در هر نوبت آبیاری دقیقاً همان فرمول غذایی تزریق می‌گردد."
+                "what": "شیرهای باز/بسته معمولی نوسان ایجاد می‌کنند؛ PID سرعت تزریق را با محاسبه تأخیر لوله به‌دقت تنظیم می‌کند. هنگامی که مقدار هدف با اندازه‌گیری لحظه‌ای برابر شده و زمان تثبیت سپری شود، سیستم به‌طور خودکار دبی شروع بهینه و ضریب دوزینگ را در حافظه ذخیره می‌نماید.",
+                "benefit": "از اسراف اسید و کود و سوختگی ریشه جلوگیری می‌شود و سیستم در نوبت‌های بعدی با تکیه بر حافظه یادگیرنده بدون نوسان مستقیماً روی هدف می‌نشیند.",
+                "animKey": "pid"
             },
             {
                 "icon": "☀️",
@@ -1078,7 +1513,8 @@ const SITE = {
                 "title": "آبیاری بر پایه تابش خورشید",
                 "fullName": "تحریک هوشمند آبیاری بر اساس انرژی تابش خورشید (J/cm²)",
                 "what": "آبیاری با ساعت ثابت در روز ابری گلخانه را باتلاقی می‌کند و در آفتاب شدید گیاه را تشنه می‌گذارد. سنسور تابش انرژی واقعی خورشید ورودی به گلخانه را لحظه‌به‌لحظه جمع می‌بندد؛ در تابش شدید آبیاری را خودکار فشرده‌تر و در هوای ابری صبر می‌کند.",
-                "benefit": "گیاه دقیقاً زمانی آبیاری می‌شود که تعرق و مصرف آب دارد؛ پوسیدگی ریشه از بین می‌رود، اسراف آب و کود متوقف شده و کیفیت و تناژ محصول به‌طور محسوس افزایش می‌یابد."
+                "benefit": "گیاه دقیقاً زمانی آبیاری می‌شود که تعرق و مصرف آب دارد؛ پوسیدگی ریشه از بین می‌رود، اسراف آب و کود متوقف شده و کیفیت و تناژ محصول به‌طور محسوس افزایش می‌یابد.",
+                "animKey": "radiation"
             },
             {
                 "icon": "💨",
@@ -1086,7 +1522,8 @@ const SITE = {
                 "title": "تحلیل و کنترل VPD",
                 "fullName": "کمبود فشار بخار — تعادل تعرق برگ و بازشدن روزنه‌ها",
                 "what": "شاخص VPD کشش واقعی رطوبت و دما بر برگ گیاه را محاسبه می‌کند. حتی اگر دما عادی به نظر برسد، در VPD نامناسب گیاه روزنه‌های برگ (استوماتا) را می‌بندد و جذب کلسیم و عناصر از ریشه متوقف می‌شود. سیستم مه‌پاشی، تهویه و رطوبت را بر اساس هدف VPD تنظیم می‌کند.",
-                "benefit": "پوسیدگی گلگاه، سوختگی حاشیه برگ و بیماری‌های قارچی کاهش می‌یابد و گیاه با فتوسنتز پیوسته سریع‌تر و سالم‌تر رشد می‌کند."
+                "benefit": "پوسیدگی گلگاه، سوختگی حاشیه برگ و بیماری‌های قارچی کاهش می‌یابد و گیاه با فتوسنتز پیوسته سریع‌تر و سالم‌تر رشد می‌کند.",
+                "animKey": "vpd"
             },
             {
                 "icon": "💡",
@@ -1094,7 +1531,8 @@ const SITE = {
                 "title": "پایش و مدیریت DLI",
                 "fullName": "انتگرال نور روزانه (mol/m²) — بودجه نوری روزانه گیاه",
                 "what": "DLI مجموع نور مفید دریافتی گیاه از طلوع تا غروب آفتاب است. سیستم نور طبیعی خورشید را لحظه‌ای جمع می‌زند؛ با تکمیل نور هدف، لامپ‌های رشد مصنوعی را خاموش و در آفتاب شدید پرده سایه‌بان را وارد مدار می‌کند.",
-                "benefit": "هزینه برق روشنایی غیرضروری را به‌شدت کاهش می‌دهد و در ماه‌های زمستان با جبران کمبود نور، تولید پایدار چهارفصل فراهم می‌کند."
+                "benefit": "هزینه برق روشنایی غیرضروری را به‌شدت کاهش می‌دهد و در ماه‌های زمستان با جبران کمبود نور، تولید پایدار چهارفصل فراهم می‌کند.",
+                "animKey": "dli"
             },
             {
                 "icon": "♻️",
@@ -1102,39 +1540,53 @@ const SITE = {
                 "title": "اندازه‌گیری زهکشی و بازیافت آب",
                 "fullName": "پایش آب خروجی پای ریشه و بازگردانی با حفاظت EC",
                 "what": "مقدار و EC آب کوددار اضافی خارج‌شده از پای گیاه را می‌سنجد. در صورت افت درصد زهکشی، آستانه آبیاری تابشی بعدی را خودکار نزدیک‌تر می‌کند و آب زهکش را بدون عبور از حد ایمنی EC با آب تازه مخلوط کرده به سیستم برمی‌گرداند.",
-                "benefit": "تا ۳۰٪ در مصرف آب و کود صرفه‌جویی ایجاد می‌کند و با جلوگیری از تجمع نمک در ناحیه ریشه، گیاه را در فصول طولانی سرحال نگه می‌دارد."
+                "benefit": "تا ۳۰٪ در مصرف آب و کود صرفه‌جویی ایجاد می‌کند و با جلوگیری از تجمع نمک در ناحیه ریشه، گیاه را در فصول طولانی سرحال نگه می‌دارد.",
+                "animKey": "drainage"
             },
             {
                 "icon": "🛢️",
                 "isStandard": false,
                 "title": "مدیریت مخازن محلول (حداکثر ۱۶ مخزن)",
                 "fullName": "آلارم پر/خالی و پرکردن نوبتی خودکار چند مخزن محلول غذایی",
-                "what": "در یک مجموعه می‌تواند تا ۱۶ مخزن جداگانه محلول آماده برای نشاء، سبزیجات، گل یا مراحل مختلف رشد مدیریت کند. سطح پر/خالی هر مخزن را پایش کرده، مخازن کم‌شده را بدون تداخل در نوبت قرار می‌دهد و با EC و pH دقیق به‌صورت خودکار پر و میکس می‌کند.",
-                "benefit": "به‌صورت ۲۴/۷ بدون خطای انسانی مخازن آماده اختصاصی برای گروه‌های مختلف گیاهی می‌سازد و حتی در شیفت شب هیچ مخزنی خالی نمی‌ماند."
+                "what": "تا ۱۶ مخزن محلول آماده را برای نشاء، سبزیجات یا مراحل مختلف مدیریت می‌کند. برای هر مخزن فرمول انتخاب می‌شود؛ پمپ همزن کود (میکسر) پیش و حین پرشدن فعال شده، با آب خام و EC/pH هدف به‌صورت خودکار پر و به‌طور پیوسته میکس می‌شود و تمام مخازن دارای حفاظت کارکرد خشک هستند.",
+                "benefit": "به‌صورت ۲۴/۷ بدون خطای انسانی مخازن محلول یکنواخت و آماده برای گروه‌های گیاهی مختلف فراهم می‌کند و هیچ مخزنی خشک کار نمی‌کند.",
+                "animKey": "solutionTank"
             },
             {
                 "icon": "⚙️",
                 "isStandard": false,
                 "title": "گروه پمپ و شیر پویا به ازای هر مخزن + فرمول مستقل",
                 "fullName": "تخصیص منعطف هیدرولیک و مدیریت خط آب تمیز مستقل",
-                "what": "برای هر مخزن محلول متصل به دستگاه می‌توان پمپ آبیاری و گروه‌های شیربرقی مجزا را به‌صورت پویا تعریف کرد. همچنین خطوط شست‌وشوی آب تمیز بدون کود و فرمول‌های آبیاری مستقل می‌توانند هم‌زمان یا نوبتی اجرا شوند.",
-                "benefit": "شما را از خرید دستگاه دوم و سوم برای گلخانه‌ها یا محصولات مختلف بی‌نیاز می‌کند و از یک مرکز برای هر بخش خط و فرمول اختصاصی اجرا می‌شود."
+                "what": "با تکیه بر معماری ۶۴ شیربرقی، ۶۴ پمپ، ۱۰+۱ کانال کود و ۶۴ برنامه × ۶۴ مرحله × ۶۴ فرمول مستقل، برای هر مخزن محلول می‌توان پمپ آبیاری و گروه‌های شیر مجزا را به‌صورت پویا همراه با خطوط شست‌وشوی آب تمیز تعریف کرد.",
+                "benefit": "شما را از خرید دستگاه دوم و سوم بی‌نیاز می‌کند و با انعطاف ۶۴×۶۴×۶۴ برای هر بخش گلخانه خط و فرمول اختصاصی اجرا می‌نماید.",
+                "animKey": "dynamicGroup"
             },
             {
                 "icon": "🚨",
                 "isStandard": false,
                 "title": "آلارم خالی شدن مخزن کود و آب خام",
                 "fullName": "پایش لحظه‌ای موجودی و قفل ایمنی کارکرد خشک پمپ",
-                "what": "سنسورهای سطح مخزن آب خام اصلی و مخازن کود A/B/C و اسید را پیوسته زیر نظر دارد. هنگام رو به اتمام بودن آب یا کود به گوشی و نمایشگر اپراتور هشدار می‌دهد؛ با اتمام آب خام از پمپ محافظت می‌کند و با اتمام کود مانع برهم خوردن تغذیه گیاه می‌شود.",
-                "benefit": "از خرابی‌های پرهزینه مانند سوختن پمپ و افت پنهان محصول بر اثر خالی ماندن بشکه کود پیشگیری می‌کند."
+                "what": "سنسورهای سطح مخزن آب خام اصلی، مخازن کود/اسید و تمام ۱۶ مخزن محلول را پیوسته زیر نظر دارد. هنگام کم‌شدن آب یا کود هشدار فوری می‌دهد و در تمام مخازن با قفل حفاظت کارکرد خشک از پمپ‌ها محافظت می‌کند.",
+                "benefit": "از سوختن پمپ‌ها و افت پنهان محصول بر اثر خالی ماندن مخازن کود یا محلول به‌طور کامل جلوگیری می‌کند.",
+                "animKey": "dryRunAlarm"
             },
             {
                 "icon": "➕",
                 "isStandard": false,
                 "title": "توسعه ظرفیت، شیر، پمپ و کانال کود",
                 "fullName": "مقیاس‌پذیری اختصاصی پروژه بر بستر تجهیزات استاندارد",
-                "what": "علاوه بر ۸ شیر آبیاری، ۱ پمپ آبیاری (دو پمپ در ALP 2017) و ۲+۱ / ۴+۱ کانال کود استاندارد، بر اساس نیاز پروژه خروجی شیرهای بیشتر، پمپ‌های کمکی و کانال‌های کود/ریزمغذی اضافه می‌شود.",
-                "benefit": "امروز با دستگاه استاندارد متناسب نیاز خود شروع می‌کنید و هم‌زمان با توسعه گلخانه روی همان سیستم کنترلی شیر و کانال اضافه می‌نمایید."
+                "what": "بر بستر تجهیزات استاندارد (۸ شیر، پمپ ۱+۱ یا ۲+۱ در ALP 2017 و ۲+۱ / ۴+۱ کانال کود)، امکان توسعه اختصاصی پروژه تا سقف ۶۴ شیربرقی، ۶۴ پمپ، ۱۰+۱ کانال کود و عمق ۶۴×۶۴×۶۴ برنامه/مرحله/فرمول وجود دارد.",
+                "benefit": "امروز با دستگاه استاندارد شروع کرده و هم‌زمان با رشد گلخانه روی همان هسته کنترلی تا ۶۴ شیر، ۶۴ پمپ و ۱۰+۱ کانال توسعه دهید.",
+                "animKey": "hwScale"
+            },
+            {
+                "icon": "💾",
+                "isStandard": true,
+                "animKey": "dataLogging",
+                "title": "ثبت داده نامحدود فلش USB پنل HMI و PC + خروجی گزارش",
+                "fullName": "آرشیو نامحدود سوابق و خروجی یک‌کلیکی CSV / Excel / PDF",
+                "what": "تمامی چرخه‌های آبیاری، نمودارهای EC/pH، اقلیم، آلارم‌ها و رویدادهای موتور تشریح دلیل پیوسته ذخیره می‌شوند. ظرفیت ثبت در پنل HMI به اندازه فلش USB متصل‌شده و در PC/AgriNexus به اندازه ظرفیت هارددیسک نامحدود است و با یک کلیک خروجی CSV، Excel و PDF می‌گیرید.",
+                "benefit": "تاریخچه کامل چندین فصل کشت را با قابلیت ارائه گزارش‌های آماده مدیریتی و مهندسی در چند ثانیه در اختیار شما می‌گذارد."
             }
         ],
         "az": [
@@ -1143,8 +1595,9 @@ const SITE = {
                 "isStandard": true,
                 "title": "PID + Auto-Tune (Avtomatik Tənzimləmə)",
                 "fullName": "Proporsional–İnteqral–Diferensial Nəzarət + Tək Düymə ilə Sistem Tanıma",
-                "what": "Klassik aç-bağla klapanlar gübrəni ya əskik verir, ya da həddindən artıq yüksəldərək dalğalanma yaradır. PID hədəf EC (duzluluq) və pH dəyərinə yaxınlaşdıqca dozaj sürətini millimetrik yavaşladır; borudakı suyun sensora çatma gecikməsini belə hesablayır. Auto-Tune isə aparat quraşdırıldıqda tək düymə ilə sisteminizin reaksiyasını ölçüb ideal parametrləri avtomatik çıxarır.",
-                "benefit": "Turşu və gübrə artıqlığı yaşanmır, bitki kökləri yanmır; texnikin günlərlə incə tənzimləmə aparmasına ehtiyac qalmadan hər suvarmada eyni qida resepti verilir."
+                "what": "Klassik aç-bağla klapanlar dalğalanma yaradır; PID isə boru gecikməsini hesablayaraq dozaj sürətini millimetrik tənzimləyir. Hədəf set dəyəri ilə anlıq ölçüm bərabərləşdikdə təyin olunan gözləmə müddətinin sonunda ideal başlanğıc sərfiyyatı və dozaj əmsalı avtomatik yaddaşa yazılır.",
+                "benefit": "Turşu və gübrə artıqlığı yaşanmır, köklər yanmır; sistem sonrakı suvarmalarda yaddaşındakı öyrənilmiş dəyərlə aşım etmədən birbaşa hədəfə oturur.",
+                "animKey": "pid"
             },
             {
                 "icon": "☀️",
@@ -1152,7 +1605,8 @@ const SITE = {
                 "title": "Radiasiya Əsaslı Suvarma",
                 "fullName": "Günəş Şüalanmasına (J/cm²) Görə Ağıllı Suvarma Başlatma",
                 "what": "Sabit saatla suvarma buludlu gündə istixananı palçığa çevirir, qızmar günəşdə isə bitkini susuz qoyur. Radiasiya sensoru istixanaya düşən real günəş enerjisini anlıq toplayır; günəş güclü olduqda suvarmanı avtomatik sıxlaşdırır, hava tutqun olduqda gözləyir.",
-                "benefit": "Bitki məhz tərləyib su sərf etdiyi anda suvarılır; kök çürüməsi bitir, su və gübrə israfı aradan qalxır, meyvə keyfiyyəti və tonnaj nəzərəçarpacaq dərəcədə artır."
+                "benefit": "Bitki məhz tərləyib su sərf etdiyi anda suvarılır; kök çürüməsi bitir, su və gübrə israfı aradan qalxır, meyvə keyfiyyəti və tonnaj nəzərəçarpacaq dərəcədə artır.",
+                "animKey": "radiation"
             },
             {
                 "icon": "💨",
@@ -1160,7 +1614,8 @@ const SITE = {
                 "title": "VPD Analizi və İdarəetməsi",
                 "fullName": "Buxar Təzyiqi Çatışmazlığı — Yarpaq Tərləmə və Stoma Balansı",
                 "what": "VPD (Vapor Pressure Deficit) istixana daxilindəki temperatur və nisbi rütubətin bitki üzərindəki real çəkim gücünü hesablayır. Temperatur normal görünsə belə VPD pozularsa, bitki yarpaq məsamələrini (stoma) bağlayır və kökdən kalsium/qida çəkə bilmir. Sistem dumanlama, havalandırma və rütubəti VPD hədəfinə görə tarazlayır.",
-                "benefit": "Çiçək burnu çürüməsi, yarpaq kənarı yanığı və göbələk xəstəlikləri azalır; bitki fasiləsiz fotosintez edərək daha sürətli və sağlam böyüyür."
+                "benefit": "Çiçək burnu çürüməsi, yarpaq kənarı yanığı və göbələk xəstəlikləri azalır; bitki fasiləsiz fotosintez edərək daha sürətli və sağlam böyüyür.",
+                "animKey": "vpd"
             },
             {
                 "icon": "💡",
@@ -1168,7 +1623,8 @@ const SITE = {
                 "title": "DLI İzləmə və İdarəetmə",
                 "fullName": "Gündəlik İşıq İnteqralı (mol/m²) — Bitkinin Gündəlik İşıq Büdcəsi",
                 "what": "DLI (Daily Light Integral) bitkinin gün doğuşundan batışına qədər aldığı ümumi faydalı işıq miqdarıdır. Sistem təbii günəş işığını anlıq toplayır; hədəf işıq tamamlandıqda süni bitki lampalarını söndürür, həddindən artıq günəşdə kölgə pərdəsini işə salır.",
-                "benefit": "Lazımsız yerə yanan lampaların elektrik xərcini ciddi şəkildə azaldır; qış aylarında isə əskik işığı tamamlayaraq ilboyu sabit məhsuldarlıq təmin edir."
+                "benefit": "Lazımsız yerə yanan lampaların elektrik xərcini ciddi şəkildə azaldır; qış aylarında isə əskik işığı tamamlayaraq ilboyu sabit məhsuldarlıq təmin edir.",
+                "animKey": "dli"
             },
             {
                 "icon": "♻️",
@@ -1176,39 +1632,53 @@ const SITE = {
                 "title": "Drenaj Ölçümü və Geri Dönüş",
                 "fullName": "Kök Altı Süzülmə İzləmə və EC Qorumalı Su Geri Qazanımı",
                 "what": "Bitki altından süzülən artıq gübrəli suyun miqdarını və EC dəyərini ölçür. Drenaj nisbəti azalarsa növbəti radiasiya suvarma həddini avtomatik sıxlaşdırır; süzülən suyu isə EC təhlükəsizlik sərhədini aşmayacaq şəkildə təmiz su ilə qarışdırıb sistemə qaytarır.",
-                "benefit": "Gübrə və su sərfiyyatında 30%-ə qədər qənaət yaradır; kök zonasında duz yığılmasının qarşısını alaraq uzun mövsümlərdə bitkini canlı saxlayır."
+                "benefit": "Gübrə və su sərfiyyatında 30%-ə qədər qənaət yaradır; kök zonasında duz yığılmasının qarşısını alaraq uzun mövsümlərdə bitkini canlı saxlayır.",
+                "animKey": "drainage"
             },
             {
                 "icon": "🛢️",
                 "isStandard": false,
                 "title": "Məhlul Çəni İdarəetməsi (Maks. 16 Çən)",
                 "fullName": "Çoxlu Qida Məhlulu Çəni Dolu/Boş Siqnalı və Ardıcıl Avtomatik Dolum",
-                "what": "Eyni təsərrüfatda şitil, tərəvəz, gül və ya fərqli dövrlər üçün 16 ədədə qədər ayrı hazır məhlul çənini idarə edir. Hər çənin dolu/boş səviyyəsini izləyir; azalan çənləri tək aparat üzərindən toqquşmasız növbəyə qoyub gübrəli və pH balanslı şəkildə avtomatik doldurur və qarışdırır.",
-                "benefit": "7/24 insan xətasına yer qoymadan müxtəlif bitki qrupları üçün xüsusi hazır qida çənləri yaradır; gecə növbəsində belə çən boş qalmır."
+                "what": "Eyni təsərrüfatda şitil, tərəvəz, gül və ya fərqli dövrlər üçün 16 ədədə qədər ayrı hazır məhlul çənini idarə edir. Hər çən üçün resept seçilir; dolumdan əvvəl və dolum zamanı gübrə qarışdırıcı (mikser) nasos işə düşür, xam su və hədəf EC/pH ilə avtomatik dolum və fasiləsiz qarışdırma aparılır. Bütün çənlərdə susuz işləmə qorunması var.",
+                "benefit": "7/24 insan xətasına yer qoymadan müxtəlif bitki qrupları üçün homojen hazır qida çənləri yaradır; gecə növbəsində belə çən boş və ya qarışıqsız qalmır.",
+                "animKey": "solutionTank"
             },
             {
                 "icon": "⚙️",
                 "isStandard": false,
                 "title": "Dinamik Çən Başına Nasos & Klapan Qrupu + Müstəqil Resept",
                 "fullName": "Çevik Hidravlik Uyğunlaşdırma və Müstəqil Təmiz Su Xətti İdarəetməsi",
-                "what": "Aparata qoşulu hər məhlul çəni üçün ayrı suvarma nasosu və ayrı klapan qrupları dinamik olaraq təyin edilə bilər. Həmçinin gübrəsiz müstəqil təmiz su yuma xətləri və bir-birindən asılı olmayan suvarma reseptləri eyni anda və ya ardıcıl işlədilə bilər.",
-                "benefit": "Fərqli istixanalar və ya fərqli bitkilər üçün ikinci-üçüncü aparat alma xərcindən xilas edir; tək mərkəzdən hər zonaya xüsusi hidravlik xətt və resept işlədilir."
+                "what": "64 klapan, 64 nasos, 10+1 gübrə kanalı və 64 Proqram × 64 Addım × 64 Fərqli Resept memarlığı ilə hər məhlul çəni üçün ayrı suvarma nasosu və klapan qrupları dinamik təyin olunur; müstəqil təmiz su yuma xətləri də paralel işləyir.",
+                "benefit": "Fərqli istixanalar və ya bitkilər üçün ikinci-üçüncü aparat alma xərcindən xilas edir; tək mərkəzdən 64×64×64 çevikliyi ilə hər zonaya xüsusi xətt işlədilir.",
+                "animKey": "dynamicGroup"
             },
             {
                 "icon": "🚨",
                 "isStandard": false,
                 "title": "Gübrə və Xam Su Çəni Boş Siqnalları",
                 "fullName": "Anlıq Ehtiyat Səviyyəsi İzləmə və Quru İşləmə Təhlükəsizlik Kilidi",
-                "what": "Əsas xam su anbarı ilə A/B/C gübrə və turşu çənlərindəki səviyyə sensorlarını daim izləyir. Su və ya gübrə bitmək üzrə olduqda operatora telefon/ekran xəbərdarlığı göndərir; xam su bitərsə nasosu qoruyur, gübrə bitərsə əskik dozajla bitki balansının pozulmasının qarşısını alır.",
-                "benefit": "Nasos yanması kimi bahalı mexaniki nasazlıqları və fərq edilməyən boş gübrə çəni səbəbindən yaranan gizli məhsul itkilərini önləyir."
+                "what": "Əsas xam su anbarı, A/B/C gübrə/turşu çənləri və 16 ədədə qədər bütün məhlul çənlərində səviyyə sensorlarını daim izləyir. Su və ya gübrə bitmək üzrə olduqda xəbərdarlıq göndərir və bütün çənlərdə susuz işləmə qoruma kilidi ilə nasosları qoruyur.",
+                "benefit": "Nasos yanması kimi bahalı mexaniki nasazlıqları və fərq edilməyən boş gübrə və ya məhlul çəni səbəbindən yaranan gizli məhsul itkilərini tam önləyir.",
+                "animKey": "dryRunAlarm"
             },
             {
                 "icon": "➕",
                 "isStandard": false,
                 "title": "Tutum, Klapan, Nasos və Kanal Genişləndirmələri",
                 "fullName": "Standart Avadanlıq Üzərinə Layihəyə Xüsusi Miqyaslandırma",
-                "what": "Standart paketdəki 8 suvarma klapanı, 1 suvarma nasosu (ALP 2017-də qoşa nasos) və 2+1 / 4+1 gübrə kanalı üzərinə ehtiyacınıza görə əlavə klapan çıxışları, köməkçi nasoslar və əlavə gübrə/iz element kanalları əlavə olunur.",
-                "benefit": "Bu gün ehtiyacınız olan standart aparatla başlayıb, istixananız böyüdükcə eyni idarəetmə sistemi üzərindən əlavə klapan və kanallarla asanlıqla genişlənə bilərsiniz."
+                "what": "Standart paketdəki 8 suvarma klapanı, 1+1 nasos (ALP 2017-də 2+1 inline qoşa suvarma + 1 dozaj) və 2+1 / 4+1 gübrə kanalı üzərinə layihənizə uyğun maksimum 64 Klapan, 64 Nasos, 10+1 Gübrə Kanalı və 64×64×64 proqram tutumuna qədər miqyaslandırma aparılır.",
+                "benefit": "Bu gün standart aparatla başlayıb, istixananız böyüdükcə eyni idarəetmə nüvəsi üzərindən 64 klapan, 64 nasos və 10+1 kanala qədər genişlənə bilərsiniz.",
+                "animKey": "hwScale"
+            },
+            {
+                "icon": "💾",
+                "isStandard": true,
+                "animKey": "dataLogging",
+                "title": "HMI USB Flash & PC Limitsiz Məlumat Qeydiyyatı + İxrac",
+                "fullName": "Limitsiz Tarixçə Arxivi və Tək Kliklə CSV / Excel / PDF Hesabatı",
+                "what": "Bütün suvarma dövrləri, EC/pH əyriləri, iqlim göstəriciləri, xəbərdarlıqlar və Səbəb Mühərriki qeydləri fasiləsiz saxlanılır. HMI paneldə taxılan USB Flash yaddaş tutumu qədər, PC/AgriNexus-da isə sabit disk tutumu qədər limitsiz məlumat tutulur və tək kliklə CSV, Excel və PDF formatında ixrac edilir.",
+                "benefit": "Mövsümlər boyu bütün suvarma və iqlim tarixçəsini etibarlı arxiv kimi saxlamanızı və hesabatları saniyələr içində Excel və ya PDF kimi almağınızı təmin edir."
             }
         ]
     },
@@ -1238,57 +1708,57 @@ const SITE = {
             "specs": {
                 "tr": [
                     "Saatte 2 barda 30m³ sulama",
-                    "2+1 kanallı standart dozajlama",
-                    "8 vana + 1 sulama pompası + 1 dozaj pompası",
+                    "2+1 kanallı standart dozajlama (Maks. 10+1 kanala ölçeklenebilir)",
+                    "8 vana + 1+1 pompa standart (Maks. 64 vana / 64 pompaya ölçeklenebilir)",
                     "4 bara kadar çalışma aralığı",
                     "Krom pompa, krom gövde",
                     "Bypass bağlantı sistemi",
-                    "PID Auto-Tune, HMI VNC + PC & Android APK"
+                    "PID Auto-Tune, 64×64×64 Program, USB/PC Sınırsız Kayıt, HMI VNC + PC & Android APK"
                 ],
                 "en": [
                     "30m³/h irrigation at 2 bar",
-                    "2+1 channel standard dosing",
-                    "8 valves + 1 irrigation pump + 1 dosing pump",
+                    "2+1 channel standard dosing (Scalable up to 10+1 channels)",
+                    "8 valves + 1+1 pump standard (Scalable up to 64 valves / 64 pumps)",
                     "Up to 4 bar working range",
                     "Chrome pump, chrome body",
                     "Bypass connection system",
-                    "PID Auto-Tune, HMI VNC + PC & Android APK"
+                    "PID Auto-Tune, 64×64×64 Programs, Unlimited USB/PC Logging, HMI VNC + PC & Android APK"
                 ],
                 "ru": [
                     "30 м³/ч при 2 бар",
-                    "2+1 канала дозации (стандарт)",
-                    "8 клапанов + 1 насос полива + 1 насос дозации",
+                    "2+1 канала дозации (расширение до 10+1 каналов)",
+                    "8 клапанов + 1+1 насос в стандарте (до 64 клапанов / 64 насосов)",
                     "Рабочий диапазон до 4 бар",
                     "Хромированный насос и корпус",
                     "Байпасная система подключения",
-                    "PID Auto-Tune, HMI VNC + ПК и Android APK"
+                    "PID Auto-Tune, 64×64×64 программ, безлимитный архив USB/ПК, HMI VNC + ПК и Android APK"
                 ],
                 "ar": [
                     "30 م³/ساعة عند 2 بار",
-                    "2+1 قناة جرعات قياسية",
-                    "8 صمامات + مضخة ري + مضخة تسميد",
+                    "2+1 قناة جرعات قياسية (قابلة للتوسع حتى 10+1 قناة)",
+                    "8 صمامات + مضخة 1+1 قياسياً (توسع حتى 64 صماماً / 64 مضخة)",
                     "نطاق عمل حتى 4 بار",
                     "مضخة وهيكل كروم",
                     "نظام توصيل bypass",
-                    "PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK"
+                    "PID Auto-Tune، 64×64×64 برنامجاً، سجل USB/PC غير محدود، HMI VNC + كمبيوتر وAndroid APK"
                 ],
                 "fa": [
                     "۳۰ مترمکعب در ساعت در فشار ۲ بار",
-                    "دوزینگ استاندارد ۲+۱ کاناله",
-                    "۸ شیربرقی + ۱ پمپ آبیاری + ۱ پمپ دوزینگ استاندارد",
+                    "دوزینگ استاندارد ۲+۱ کاناله (قابل ارتقا تا ۱۰+۱ کانال)",
+                    "۸ شیربرقی + پمپ ۱+۱ استاندارد (قابل ارتقا تا ۶۴ شیر / ۶۴ پمپ)",
                     "محدوده کاری تا ۴ بار",
                     "پمپ کروم، بدنه تمام کروم",
                     "سیستم اتصال بای‌پس",
-                    "PID Auto-Tune، HMI VNC + ویندوز و APK اندروید"
+                    "PID Auto-Tune، برنامه ۶۴×۶۴×۶۴، ثبت نامحدود USB/PC، HMI VNC + ویندوز و APK اندروید"
                 ],
                 "az": [
                     "Saatda 2 barda 30m³ suvarma",
-                    "2+1 kanallı standart dozajlama",
-                    "8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart",
+                    "2+1 kanallı standart dozajlama (Maks. 10+1 kanala miqyaslanır)",
+                    "8 klapan + 1+1 nasos standart (Maks. 64 klapan / 64 nasosa miqyaslanır)",
                     "4 bara qədər işləmə aralığı",
                     "Xrom nasos, xrom gövdə",
                     "Baypas bağlantı sistemi",
-                    "PID Auto-Tune, HMI VNC + PC və Android APK"
+                    "PID Auto-Tune, 64×64×64 Proqram, USB/PC Limitsiz Qeydiyyat, HMI VNC + PC və Android APK"
                 ]
             },
             "specLabels": [
@@ -1327,57 +1797,57 @@ const SITE = {
             "specs": {
                 "tr": [
                     "Saatte 2 barda 85m³ sulama",
-                    "2+1 kanallı standart dozajlama",
-                    "8 vana + 1 sulama pompası + 1 dozaj pompası",
+                    "2+1 kanallı standart dozajlama (Maks. 10+1 kanala ölçeklenebilir)",
+                    "8 vana + 1+1 pompa standart (Maks. 64 vana / 64 pompaya ölçeklenebilir)",
                     "5 bara kadar çalışma aralığı",
                     "Krom pompa, tüm gövde tam krom",
                     "Bypass bağlantı + Mix tanklı",
-                    "PID Auto-Tune, HMI VNC + PC & Android APK"
+                    "PID Auto-Tune, 64×64×64 Program, USB/PC Sınırsız Kayıt, HMI VNC + PC & Android APK"
                 ],
                 "en": [
                     "85m³/h irrigation at 2 bar",
-                    "2+1 channel standard dosing",
-                    "8 valves + 1 irrigation pump + 1 dosing pump",
+                    "2+1 channel standard dosing (Scalable up to 10+1 channels)",
+                    "8 valves + 1+1 pump standard (Scalable up to 64 valves / 64 pumps)",
                     "Up to 5 bar working range",
                     "Chrome pump, full chrome body",
                     "Bypass + mixing tank",
-                    "PID Auto-Tune, HMI VNC + PC & Android APK"
+                    "PID Auto-Tune, 64×64×64 Programs, Unlimited USB/PC Logging, HMI VNC + PC & Android APK"
                 ],
                 "ru": [
                     "85 м³/ч при 2 бар",
-                    "2+1 канала дозации (стандарт)",
-                    "8 клапанов + 1 насос полива + 1 насос дозации",
+                    "2+1 канала дозации (расширение до 10+1 каналов)",
+                    "8 клапанов + 1+1 насос в стандарте (до 64 клапанов / 64 насосов)",
                     "Рабочий диапазон до 5 бар",
                     "Полностью хромированный корпус",
                     "Байпас + миксерный бак",
-                    "PID Auto-Tune, HMI VNC + ПК и Android APK"
+                    "PID Auto-Tune, 64×64×64 программ, безлимитный архив USB/ПК, HMI VNC + ПК и Android APK"
                 ],
                 "ar": [
                     "85 م³/ساعة عند 2 بار",
-                    "2+1 قناة جرعات قياسية",
-                    "8 صمامات + مضخة ري + مضخة تسميد",
+                    "2+1 قناة جرعات قياسية (قابلة للتوسع حتى 10+1 قناة)",
+                    "8 صمامات + مضخة 1+1 قياسياً (توسع حتى 64 صماماً / 64 مضخة)",
                     "نطاق عمل حتى 5 بار",
                     "هيكل كروم كامل",
                     "Bypass + خزان خلط",
-                    "PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK"
+                    "PID Auto-Tune، 64×64×64 برنامجاً، سجل USB/PC غير محدود، HMI VNC + كمبيوتر وAndroid APK"
                 ],
                 "fa": [
                     "۸۵ مترمکعب در ساعت در فشار ۲ بار",
-                    "دوزینگ استاندارد ۲+۱ کاناله",
-                    "۸ شیربرقی + ۱ پمپ آبیاری + ۱ پمپ دوزینگ استاندارد",
+                    "دوزینگ استاندارد ۲+۱ کاناله (قابل ارتقا تا ۱۰+۱ کانال)",
+                    "۸ شیربرقی + پمپ ۱+۱ استاندارد (قابل ارتقا تا ۶۴ شیر / ۶۴ پمپ)",
                     "محدوده کاری تا ۵ بار",
                     "پمپ کروم، بدنه تمام استیل/کروم",
                     "اتصال بای‌پس + مخزن میکس",
-                    "PID Auto-Tune، HMI VNC + ویندوز و APK اندروید"
+                    "PID Auto-Tune، برنامه ۶۴×۶۴×۶۴، ثبت نامحدود USB/PC، HMI VNC + ویندوز و APK اندروید"
                 ],
                 "az": [
                     "Saatda 2 barda 85m³ suvarma",
-                    "2+1 kanallı standart dozajlama",
-                    "8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart",
+                    "2+1 kanallı standart dozajlama (Maks. 10+1 kanala miqyaslanır)",
+                    "8 klapan + 1+1 nasos standart (Maks. 64 klapan / 64 nasosa miqyaslanır)",
                     "5 bara qədər işləmə aralığı",
                     "Xrom nasos, tam xrom gövdə",
                     "Baypas bağlantı + Miks çənli",
-                    "PID Auto-Tune, HMI VNC + PC və Android APK"
+                    "PID Auto-Tune, 64×64×64 Proqram, USB/PC Limitsiz Qeydiyyat, HMI VNC + PC və Android APK"
                 ]
             },
             "specLabels": [
@@ -1416,57 +1886,57 @@ const SITE = {
             "specs": {
                 "tr": [
                     "Endüstriyel ölçekli yüksek debi",
-                    "4+1 kanallı standart dozajlama",
-                    "8 vana + 1 sulama pompası + 1 dozaj pompası",
+                    "4+1 kanallı standart dozajlama (Maks. 10+1 kanala ölçeklenebilir)",
+                    "8 vana + 1+1 pompa standart (Maks. 64 vana / 64 pompaya ölçeklenebilir)",
                     "Yüksek basınçlı sürekli çalışma",
                     "Tam krom endüstriyel yapı",
                     "Bypass + Mix + Çoklu hat",
-                    "PID Auto-Tune, HMI VNC + PC & Android APK"
+                    "PID Auto-Tune, 64×64×64 Program, USB/PC Sınırsız Kayıt, HMI VNC + PC & Android APK"
                 ],
                 "en": [
                     "Industrial high-flow capacity",
-                    "4+1 channel standard dosing",
-                    "8 valves + 1 irrigation pump + 1 dosing pump",
+                    "4+1 channel standard dosing (Scalable up to 10+1 channels)",
+                    "8 valves + 1+1 pump standard (Scalable up to 64 valves / 64 pumps)",
                     "High-pressure continuous operation",
                     "Full chrome industrial build",
                     "Bypass + Mix + Multi-line",
-                    "PID Auto-Tune, HMI VNC + PC & Android APK"
+                    "PID Auto-Tune, 64×64×64 Programs, Unlimited USB/PC Logging, HMI VNC + PC & Android APK"
                 ],
                 "ru": [
                     "Высокий промышленный расход",
-                    "4+1 канала дозации (стандарт)",
-                    "8 клапанов + 1 насос полива + 1 насос дозации",
+                    "4+1 канала дозации (расширение до 10+1 каналов)",
+                    "8 клапанов + 1+1 насос в стандарте (до 64 клапанов / 64 насосов)",
                     "Высокое рабочее давление",
                     "Хромированный промышленный корпус",
                     "Байпас + Микс + Многолинейный",
-                    "PID Auto-Tune, HMI VNC + ПК и Android APK"
+                    "PID Auto-Tune, 64×64×64 программ, безлимитный архив USB/ПК, HMI VNC + ПК и Android APK"
                 ],
                 "ar": [
                     "سعة تدفق صناعية عالية",
-                    "4+1 قناة جرعات قياسية",
-                    "8 صمامات + مضخة ري + مضخة تسميد",
+                    "4+1 قناة جرعات قياسية (قابلة للتوسع حتى 10+1 قناة)",
+                    "8 صمامات + مضخة 1+1 قياسياً (توسع حتى 64 صماماً / 64 مضخة)",
                     "ضغط عالي للعمل المستمر",
                     "هيكل صناعي كروم كامل",
                     "Bypass + خلط + متعدد الخطوط",
-                    "PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK"
+                    "PID Auto-Tune، 64×64×64 برنامجاً، سجل USB/PC غير محدود، HMI VNC + كمبيوتر وAndroid APK"
                 ],
                 "fa": [
                     "دبی بالای صنعتی",
-                    "دوزینگ استاندارد ۴+۱ کاناله",
-                    "۸ شیربرقی + ۱ پمپ آبیاری + ۱ پمپ دوزینگ استاندارد",
+                    "دوزینگ استاندارد ۴+۱ کاناله (قابل ارتقا تا ۱۰+۱ کانال)",
+                    "۸ شیربرقی + پمپ ۱+۱ استاندارد (قابل ارتقا تا ۶۴ شیر / ۶۴ پمپ)",
                     "کارکرد پیوسته با فشار بالا",
                     "ساختار صنعتی تمام کروم",
                     "بای‌پس + میکس + چندخطه",
-                    "PID Auto-Tune، HMI VNC + ویندوز و APK اندروید"
+                    "PID Auto-Tune، برنامه ۶۴×۶۴×۶۴، ثبت نامحدود USB/PC، HMI VNC + ویندوز و APK اندروید"
                 ],
                 "az": [
                     "Sənaye miqyaslı yüksək sərfiyyat",
-                    "4+1 kanallı standart dozajlama",
-                    "8 klapan + 1 suvarma nasosu + 1 dozaj nasosu standart",
+                    "4+1 kanallı standart dozajlama (Maks. 10+1 kanala miqyaslanır)",
+                    "8 klapan + 1+1 nasos standart (Maks. 64 klapan / 64 nasosa miqyaslanır)",
                     "Yüksək təzyiqli fasiləsiz işləmə",
                     "Tam xrom sənaye konstruksiyası",
                     "Baypas + Miks + Çoxlu xətt",
-                    "PID Auto-Tune, HMI VNC + PC və Android APK"
+                    "PID Auto-Tune, 64×64×64 Proqram, USB/PC Limitsiz Qeydiyyat, HMI VNC + PC və Android APK"
                 ]
             },
             "specLabels": [
@@ -1506,45 +1976,45 @@ const SITE = {
             "specs": {
                 "tr": [
                     "Maksimum endüstriyel debi, büyük ölçekli sera projeleri için",
-                    "4+1 kanallı standart tam otomatik dozajlama sistemi",
-                    "Inline çift sulama pompası (2 pompa) + 1 dozaj pompası + 8 vana standart",
+                    "4+1 kanallı standart tam otomatik dozajlama (Maks. 10+1 kanala ölçeklenebilir)",
+                    "Inline 2+1 pompa (2 sulama + 1 dozaj) + 8 vana standart (Maks. 64 vana / 64 pompa)",
                     "Tam krom endüstriyel sınıf malzeme",
-                    "PID Auto-Tune, HMI VNC + PC & Android APK + SCADA tam entegre"
+                    "PID Auto-Tune, 64×64×64 Program, USB/PC Sınırsız Kayıt, HMI VNC + PC & Android APK + SCADA"
                 ],
                 "en": [
                     "Maximum industrial flow for large-scale greenhouse projects",
-                    "4+1 channel standard fully automatic dosing system",
-                    "Inline dual irrigation pumps (2 pumps) + 1 dosing pump + 8 valves standard",
+                    "4+1 channel standard automatic dosing (Scalable up to 10+1 channels)",
+                    "Inline 2+1 pumps (2 irrigation + 1 dosing) + 8 valves standard (Max 64 valves / 64 pumps)",
                     "Full chrome industrial-grade construction",
-                    "PID Auto-Tune, HMI VNC + PC & Android APK + full SCADA integration"
+                    "PID Auto-Tune, 64×64×64 Programs, Unlimited USB/PC Logging, HMI VNC + PC & Android APK + SCADA"
                 ],
                 "ru": [
                     "Максимальный промышленный расход для крупных тепличных комплексов",
-                    "4+1 канала автоматического дозирования в стандарте",
-                    "Inline двойной насос полива (2 насоса) + 1 насос дозации + 8 клапанов",
+                    "4+1 канала автодозации (расширение до 10+1 каналов)",
+                    "Inline 2+1 насос (2 поливных + 1 дозирующий) + 8 клапанов (до 64 клапанов / 64 насосов)",
                     "Полностью хромированная промышленная конструкция",
-                    "PID Auto-Tune, HMI VNC + ПК и Android APK + полная SCADA"
+                    "PID Auto-Tune, 64×64×64 программ, безлимитный архив USB/ПК, HMI VNC + ПК, Android APK и SCADA"
                 ],
                 "ar": [
                     "أقصى تدفق صناعي لمشاريع الدفيئات الكبيرة",
-                    "4+1 قناة جرعات أوتوماتيكية قياسية",
-                    "Inline مضختا ري (2 مضخة) + 1 مضخة تسميد + 8 صمامات قياسياً",
+                    "4+1 قناة جرعات قياسية (قابلة للتوسع حتى 10+1 قناة)",
+                    "Inline مضختا ري + مضخة تسميد (2+1) + 8 صمامات قياسياً (حتى 64 صماماً / 64 مضخة)",
                     "بنية كروم صناعية متكاملة",
-                    "PID Auto-Tune، شاشة HMI VNC + كمبيوتر وAndroid APK + SCADA"
+                    "PID Auto-Tune، 64×64×64 برنامجاً، سجل USB/PC غير محدود، HMI VNC + كمبيوتر وAndroid APK + SCADA"
                 ],
                 "fa": [
                     "حداکثر دبی صنعتی، ویژه پروژه‌های بزرگ گلخانه‌ای",
-                    "سیستم دوزینگ تمام‌خودکار ۴+۱ کاناله استاندارد",
-                    "دو پمپ آبیاری این‌لاین + ۱ پمپ دوزینگ + ۸ شیربرقی استاندارد",
+                    "دوزینگ تمام‌خودکار ۴+۱ کاناله استاندارد (قابل ارتقا تا ۱۰+۱ کانال)",
+                    "پمپ ۲+۱ این‌لاین (۲ آبیاری + ۱ دوزینگ) + ۸ شیر استاندارد (تا ۶۴ شیر / ۶۴ پمپ)",
                     "متریال صنعتی تمام کروم",
-                    "PID Auto-Tune، HMI VNC + ویندوز، APK اندروید و اسکادای یکپارچه"
+                    "PID Auto-Tune، برنامه ۶۴×۶۴×۶۴، ثبت نامحدود USB/PC، HMI VNC + ویندوز، APK اندروید و اسکادا"
                 ],
                 "az": [
                     "Maksimum sənaye sərfi, irimiqyaslı istixana layihələri üçün",
-                    "4+1 kanallı standart tam avtomatik dozajlama sistemi",
-                    "Inline qoşa suvarma nasosu (2 nasos) + 1 dozaj nasosu + 8 klapan standart",
+                    "4+1 kanallı standart tam avtomatik dozajlama (Maks. 10+1 kanala miqyaslanır)",
+                    "Inline 2+1 nasos (2 suvarma + 1 dozaj) + 8 klapan standart (Maks. 64 klapan / 64 nasos)",
                     "Tam xrom sənaye sinifli material",
-                    "PID Auto-Tune, HMI VNC + PC və Android APK + SCADA tam inteqrasiyalı"
+                    "PID Auto-Tune, 64×64×64 Proqram, USB/PC Limitsiz Qeydiyyat, HMI VNC + PC, Android APK + SCADA"
                 ]
             },
             "specLabels": [
@@ -1575,7 +2045,7 @@ const SITE = {
                 {
                     "icon": "💧",
                     "title": "Sulama Makinesi Kontrolcüsü",
-                    "desc": "Yeni veya mevcut sulama-gübreleme makinelerinin içine beyin olarak yerleşir. 10+1 kanala kadar öğrenen EC/pH PID + Auto-Tune ve 32 vana yönetimi sağlar."
+                    "desc": "Yeni veya mevcut sulama-gübreleme makinelerinin içine beyin olarak yerleşir. 64 vana, 64 pompa, 10+1 kanala kadar öğrenen EC/pH PID + Auto-Tune ve 64 Program × 64 Adım × 64 Reçete yönetimi sağlar."
                 },
                 {
                     "icon": "🌡️",
@@ -1607,7 +2077,7 @@ const SITE = {
                 {
                     "icon": "🧪",
                     "title": "Öğrenen EC/pH PID + Tek Tuş Auto-Tune",
-                    "desc": "Boru içi taşıma gecikmesini hesaba katar, pH tampon tepkisine uyum sağlar, kanal kapasitesinde gübre oranını korur ve ideal başlama debisini hafızasında öğrenir."
+                    "desc": "Boru içi taşıma gecikmesini hesaba katar, pH tampon tepkisine uyum sağlar. Set değeri ile anlık ölçüm eşitlik süresi sonunda ideal başlama debisi ve dozaj katsayısını otomatik hafızaya kaydeder."
                 },
                 {
                     "icon": "🔍",
@@ -1628,6 +2098,11 @@ const SITE = {
                     "icon": "🔒",
                     "title": "İmzalı ve Güvenli Uzaktan Güncelleme",
                     "desc": "Kriptografik imzalı uzaktan yazılım güncelleme, sulama sürerken güvenlik kilidi ve beklenmedik durumda önceki onaylı sürüme otomatik geri dönüş."
+                },
+                {
+                    "icon": "💾",
+                    "title": "HMI USB Flash & PC Sınırsız Veri Kaydı (CSV/Excel/PDF)",
+                    "desc": "Tüm sulama, EC/pH, iklim, alarm ve Neden Motoru kayıtları HMI panelde takılan USB Flash bellek kapasitesi kadar, PC/AgriNexus üzerinde sabit disk kapasitesi kadar sınırsız arşivlenir; tek tıkla Excel/CSV/PDF olarak dışa aktarılır."
                 }
             ],
             "unitsTitle": "Tüm Sera Birimleri — Mühendislik Otomasyon Derinliği",
@@ -1636,52 +2111,62 @@ const SITE = {
                 {
                     "icon": "🪟",
                     "title": "Pencere, Rüzgâr & Yağmur Yönetimi",
-                    "desc": "Doğu/Batı çift kanat oransal kontrol; sera yönüne göre rüzgâr altı kanat önceliği, çok kademeli rüzgâr-yağmur koruma matrisi, fırtına kilidi, çiğ noktası nem tahliyesi ve don + yüksek nemde kontrollü darbeli havalandırma."
+                    "desc": "Doğu/Batı çift kanat oransal kontrol; sera yönüne göre rüzgâr altı kanat önceliği, çok kademeli rüzgâr-yağmur koruma matrisi, fırtına kilidi, çiğ noktası nem tahliyesi ve don + yüksek nemde kontrollü darbeli havalandırma.",
+                    "unitKey": "vent"
                 },
                 {
                     "icon": "🎭",
                     "title": "Perde Sistemleri ve Tipleri",
-                    "desc": "Bağımsız Termal (Isı) Perdesi, Gölgeleme Perdesi veya tek birleşik perde desteği. Işınıma göre oransal gölgeleme, kapalı ısı perdesinde yoğuşmayı önleyen akıllı nem aralığı ve don/soğutma senkronizasyonu."
+                    "desc": "Bağımsız Termal (Isı) Perdesi, Gölgeleme Perdesi veya tek birleşik perde desteği. Işınıma göre oransal gölgeleme, kapalı ısı perdesinde yoğuşmayı önleyen akıllı nem aralığı ve don/soğutma senkronizasyonu.",
+                    "unitKey": "screen"
                 },
                 {
                     "icon": "🌫️",
                     "title": "Yüksek Basınçlı Sisleme (Nem & Soğutma)",
-                    "desc": "Sıcaklık/nem, mutlak nem açığı ve VPD (Buhar Basıncı Açığı) tetikleme kipleri. Yaprak ıslaklığı ve çiğ noktası kilidiyle mantar koruması, damlamayı önleyen hat tahliye vanası ve fan eşgüdümü."
+                    "desc": "Sıcaklık/nem, mutlak nem açığı ve VPD (Buhar Basıncı Açığı) tetikleme kipleri. Yaprak ıslaklığı ve çiğ noktası kilidiyle mantar koruması, damlamayı önleyen hat tahliye vanası ve fan eşgüdümü.",
+                    "unitKey": "fog"
                 },
                 {
                     "icon": "🌀",
                     "title": "Sirkülasyon Fanları",
-                    "desc": "Sera içi sıcaklık ve nem katmanlaşmasını kıran 0–10 V oransal hız kontrolü ve yumuşak hız rampası. Sisleme, nem tahliyesi ve acil durumlarda otomatik öncelikli hız artışı."
+                    "desc": "Sera içi sıcaklık ve nem katmanlaşmasını kıran 0–10 V oransal hız kontrolü ve yumuşak hız rampası. Sisleme, nem tahliyesi ve acil durumlarda otomatik öncelikli hız artışı.",
+                    "unitKey": "circ"
                 },
                 {
                     "icon": "❄️",
                     "title": "C-Pad (Islak Ped) & Emiş Fanı (Pad-Fan)",
-                    "desc": "Çok kademeli emiş fanları ve 0–10 V hız kontrolü. Dış hava nemliyken ped pompasını boşuna açmayan entalpi koruması, fan kalkmadan C-pad kapağını ön açarak vakum hasarını önleme."
+                    "desc": "Çok kademeli emiş fanları ve 0–10 V hız kontrolü. Dış hava nemliyken ped pompasını boşuna açmayan entalpi koruması, fan kalkmadan C-pad kapağını ön açarak vakum hasarını önleme.",
+                    "unitKey": "cpad"
                 },
                 {
                     "icon": "🫧",
                     "title": "CO2 Dozajı & Baca Gazı Güvenliği",
-                    "desc": "Tüp/sıvı CO2, kazan baca gazı ve jeneratör desteği. Işınıma göre dinamik hedef, oransal veya darbeli vana, baca gazında CO/etilen sensör kilidi, CO2 için kazan yakıp ısıyı depoya aktarma ve acil tahliye."
+                    "desc": "Tüp/sıvı CO2, kazan baca gazı ve jeneratör desteği. Işınıma göre dinamik hedef, oransal veya darbeli vana, baca gazında CO/etilen sensör kilidi, CO2 için kazan yakıp ısıyı depoya aktarma ve acil tahliye.",
+                    "unitKey": "co2"
                 },
                 {
                     "icon": "🔥",
                     "title": "Kazan, Isı Kaynakları & Isı Deposu",
-                    "desc": "Gaz, sıvı, katı yakıt, eşanjörlü jeotermal ve sürücülü direkt jeotermal desteği. Devre talebine göre dinamik kazan sıcaklığı, kazan yetmediğinde öncelik sıralı yük atma ve ısı deposu şarj/deşarj."
+                    "desc": "Gaz, sıvı, katı yakıt, eşanjörlü jeotermal ve sürücülü direkt jeotermal desteği. Devre talebine göre dinamik kazan sıcaklığı, kazan yetmediğinde öncelik sıralı yük atma ve ısı deposu şarj/deşarj.",
+                    "unitKey": "boiler"
                 },
                 {
                     "icon": "🌡️",
                     "title": "Isıtma Devreleri & Kolektör Tipleri",
-                    "desc": "Ray, bitki/kök bölgesi ve kar eritme devreleri; 3 yollu karışım vanası, 2 yollu vana ve doğrudan pompa kolektör tipleri. Kapalı vanaya karşı pompa koruması ve ray yetmezse yardımcı devre desteği."
+                    "desc": "Ray, bitki/kök bölgesi ve kar eritme devreleri; 3 yollu karışım vanası, 2 yollu vana ve doğrudan pompa kolektör tipleri. Kapalı vanaya karşı pompa koruması ve ray yetmezse yardımcı devre desteği.",
+                    "unitKey": "heating"
                 },
                 {
                     "icon": "💧",
                     "title": "Sulama, Gübreleme, Tank, Drenaj & Hidroponik",
-                    "desc": "Zaman, hacim ve radyasyon reçeteleri; öğrenen EC/pH PID Auto-Tune, tıkalı/patlak hat teşhisi, çoklu solüsyon tankı ve dinamik pompa/vana grubu, EC korumalı drenaj geri dönüşü, UV, Aeroponik ve Medcezir."
+                    "desc": "64 Vana, 64 Pompa, 10+1 Gübre Kanalı ve 64 Program × 64 Adım × 64 Farklı Reçete gücü; gübre karıştırıcı (mikser) destekli 16 adede kadar solüsyon tankı ve tüm tanklarda susuz koruma, öğrenen EC/pH PID Auto-Tune, tıkalı/patlak hat teşhisi, dinamik pompa/vana grubu, EC korumalı drenaj geri dönüşü, UV, Aeroponik ve Medcezir.",
+                    "unitKey": "irrigation"
                 },
                 {
                     "icon": "💡",
                     "title": "DLI Aydınlatma, Meteoroloji & Neden Motoru",
-                    "desc": "Günlük Işık İntegrali (DLI) hedefli lamba kontrolü, çoklu sensör ortalamalı dış meteoroloji istasyonu, 8 periyotlu rampa geçişleri, sensörsüz yedek koruma ve her ekranı ortak besleyen şeffaf Neden Motoru."
+                    "desc": "Günlük Işık İntegrali (DLI) hedefli lamba kontrolü, çoklu sensör ortalamalı dış meteoroloji istasyonu, 8 periyotlu rampa geçişleri, sensörsüz yedek koruma ve her ekranı ortak besleyen şeffaf Neden Motoru.",
+                    "unitKey": "dli"
                 }
             ],
             "diagram": {
@@ -1715,7 +2200,7 @@ const SITE = {
                 {
                     "icon": "💧",
                     "title": "Fertigation Machine Controller",
-                    "desc": "Fits directly inside new or existing fertigation machines, delivering self-learning EC/pH PID + Auto-Tune up to 10+1 channels and 32 valves."
+                    "desc": "Fits directly inside new or existing fertigation machines, delivering self-learning EC/pH PID + Auto-Tune across up to 64 valves, 64 pumps, 10+1 channels and 64 Programs × 64 Steps × 64 Recipes."
                 },
                 {
                     "icon": "🌡️",
@@ -1747,7 +2232,7 @@ const SITE = {
                 {
                     "icon": "🧪",
                     "title": "Self-Learning EC/pH PID + Auto-Tune",
-                    "desc": "Accounts for pipe transport delay, adapts pH buffer response, preserves fertilizer ratios at limits, and stores learned start flows."
+                    "desc": "Accounts for pipe transport delay and adapts pH buffer response; automatically saves ideal start flows and dosing gains to memory once setpoint and actual measurement equalize after the wait period."
                 },
                 {
                     "icon": "🔍",
@@ -1768,6 +2253,11 @@ const SITE = {
                     "icon": "🔒",
                     "title": "Signed Fail-Safe OTA Updates",
                     "desc": "Cryptographically signed firmware updates with active-irrigation safety locks and automatic rollback to the verified previous build."
+                },
+                {
+                    "icon": "💾",
+                    "title": "HMI USB Flash & PC Unlimited Logging (CSV/Excel/PDF)",
+                    "desc": "Archives all irrigation, EC/pH, climate, alarm and Reason Engine events up to inserted USB Flash capacity on HMI and unlimited disk space on PC/AgriNexus, with one-click Excel/CSV/PDF export."
                 }
             ],
             "unitsTitle": "Complete Greenhouse Unit Engineering Depth",
@@ -1776,52 +2266,62 @@ const SITE = {
                 {
                     "icon": "🪟",
                     "title": "Vents, Wind & Rain Protection",
-                    "desc": "East/West dual-wing proportional control, leeward-first priority by house orientation, multi-rule wind/rain matrix, storm lock, dew-point purging and frost pulse venting."
+                    "desc": "East/West dual-wing proportional control, leeward-first priority by house orientation, multi-rule wind/rain matrix, storm lock, dew-point purging and frost pulse venting.",
+                    "unitKey": "vent"
                 },
                 {
                     "icon": "🎭",
                     "title": "Screen Systems & Types",
-                    "desc": "Independent Thermal (Energy) and Shade screens or combined single screen; radiation-based proportional shading, condensation humidity gap and frost synchronization."
+                    "desc": "Independent Thermal (Energy) and Shade screens or combined single screen; radiation-based proportional shading, condensation humidity gap and frost synchronization.",
+                    "unitKey": "screen"
                 },
                 {
                     "icon": "🌫️",
                     "title": "High-Pressure Fogging (Misting)",
-                    "desc": "Temperature/humidity, absolute humidity deficit and VPD (Vapor Pressure Deficit) modes; dew-point & leaf-wetness lock, anti-drip drain valve and circulation sync."
+                    "desc": "Temperature/humidity, absolute humidity deficit and VPD (Vapor Pressure Deficit) modes; dew-point & leaf-wetness lock, anti-drip drain valve and circulation sync.",
+                    "unitKey": "fog"
                 },
                 {
                     "icon": "🌀",
                     "title": "Circulation Fans",
-                    "desc": "0–10 V proportional speed control with soft ramp to eliminate thermal stratification and leaf condensation; automatic boost during fogging and purging."
+                    "desc": "0–10 V proportional speed control with soft ramp to eliminate thermal stratification and leaf condensation; automatic boost during fogging and purging.",
+                    "unitKey": "circ"
                 },
                 {
                     "icon": "❄️",
                     "title": "C-Pad & Exhaust Fan (Pad-Fan)",
-                    "desc": "Multi-stage exhaust fans + 0–10 V speed control; wet-bulb enthalpy interlock avoids useless pumping in humid air, plus pre-opening C-pad louver vacuum protection."
+                    "desc": "Multi-stage exhaust fans + 0–10 V speed control; wet-bulb enthalpy interlock avoids useless pumping in humid air, plus pre-opening C-pad louver vacuum protection.",
+                    "unitKey": "cpad"
                 },
                 {
                     "icon": "🫧",
                     "title": "CO2 Dosing & Flue-Gas Safety",
-                    "desc": "Liquid/cylinder CO2, boiler flue-gas and CHP support; radiation-tracked ppm target, proportional/pulse valves, CO/ethylene safety lock, buffer-heat charging and emergency purge."
+                    "desc": "Liquid/cylinder CO2, boiler flue-gas and CHP support; radiation-tracked ppm target, proportional/pulse valves, CO/ethylene safety lock, buffer-heat charging and emergency purge.",
+                    "unitKey": "co2"
                 },
                 {
                     "icon": "🔥",
                     "title": "Boilers, Heat Sources & Buffer Tank",
-                    "desc": "Gas, oil, solid fuel, plate-exchanger geothermal and VFD direct geothermal; demand-based dynamic boiler setpoint, priority load-shedding and buffer charge/discharge."
+                    "desc": "Gas, oil, solid fuel, plate-exchanger geothermal and VFD direct geothermal; demand-based dynamic boiler setpoint, priority load-shedding and buffer charge/discharge.",
+                    "unitKey": "boiler"
                 },
                 {
                     "icon": "🌡️",
                     "title": "Heating Circuits & Collector Types",
-                    "desc": "Rail, crop/root-zone and snow-melt loops; 3-way mixing valve, 2-way valve and direct-pump collector types, closed-valve pump protection and automatic rail-assist."
+                    "desc": "Rail, crop/root-zone and snow-melt loops; 3-way mixing valve, 2-way valve and direct-pump collector types, closed-valve pump protection and automatic rail-assist.",
+                    "unitKey": "heating"
                 },
                 {
                     "icon": "💧",
                     "title": "Irrigation, Dosing, Tanks, Drainage & Hydroponics",
-                    "desc": "Time, volume and radiation recipes; learning EC/pH PID Auto-Tune, clogged/burst line diagnostics, multi-tank dynamic pump/valve groups, EC-safe drainage reuse, UV, Aeroponics and Ebb-Flow."
+                    "desc": "Up to 64 Valves, 64 Pumps, 10+1 Channels and 64 Programs × 64 Steps × 64 Independent Recipes; up to 16 solution tanks with fertilizer mixer and full-tank dry-run protection, learning EC/pH PID Auto-Tune, clogged/burst line diagnostics, dynamic pump/valve groups, EC-safe drainage reuse, UV, Aeroponics and Ebb-Flow.",
+                    "unitKey": "irrigation"
                 },
                 {
                     "icon": "💡",
                     "title": "DLI Lighting, Weather & Reason Engine",
-                    "desc": "Daily Light Integral (DLI) lighting target with overheat protection, multi-sensor weather averaging, 8-period smooth ramps and unified human-readable status explanations."
+                    "desc": "Daily Light Integral (DLI) lighting target with overheat protection, multi-sensor weather averaging, 8-period smooth ramps and unified human-readable status explanations.",
+                    "unitKey": "dli"
                 }
             ],
             "diagram": {
@@ -1855,7 +2355,7 @@ const SITE = {
                 {
                     "icon": "💧",
                     "title": "Контроллер машины фертигации",
-                    "desc": "Встраивается в новые или существующие машины полива: самообучающийся EC/pH PID + Auto-Tune до 10+1 каналов и 32 клапана."
+                    "desc": "Встраивается в новые или существующие машины фертигации: самообучающийся EC/pH PID + Auto-Tune до 64 клапанов, 64 насосов, 10+1 каналов и 64 программ × 64 шагов × 64 рецептов."
                 },
                 {
                     "icon": "🌡️",
@@ -1887,7 +2387,7 @@ const SITE = {
                 {
                     "icon": "🧪",
                     "title": "Обучаемый EC/pH PID + Auto-Tune",
-                    "desc": "Учитывает задержку трубы, адаптирует усиление pH, сохраняет пропорции удобрений и запоминает стартовые расходы."
+                    "desc": "Учитывает задержку трубы, адаптирует усиление pH и по истечении времени равенства уставки с измерением автоматически сохраняет идеальный стартовый расход и коэффициенты в память."
                 },
                 {
                     "icon": "🔍",
@@ -1908,6 +2408,11 @@ const SITE = {
                     "icon": "🔒",
                     "title": "Защищённые OTA-обновления",
                     "desc": "Криптографическая подпись прошивок, блокировка во время полива и автоматический откат при сбое."
+                },
+                {
+                    "icon": "💾",
+                    "title": "Безлимитная запись USB Flash HMI и ПК (CSV/Excel/PDF)",
+                    "desc": "Все журналы полива, EC/pH, климата, аварий и движка причин хранятся на HMI в объёме USB-флешки и без ограничений на диске ПК/AgriNexus с экспортом в Excel/CSV/PDF в один клик."
                 }
             ],
             "unitsTitle": "Инженерная глубина всех узлов теплицы",
@@ -1916,52 +2421,62 @@ const SITE = {
                 {
                     "icon": "🪟",
                     "title": "Форточки, ветер и дождь",
-                    "desc": "Восток/Запад с приоритетом подветренной стороны, матрица ветер/дождь, штормовая защита, точка росы и импульсное проветривание в мороз."
+                    "desc": "Восток/Запад с приоритетом подветренной стороны, матрица ветер/дождь, штормовая защита, точка росы и импульсное проветривание в мороз.",
+                    "unitKey": "vent"
                 },
                 {
                     "icon": "🎭",
                     "title": "Шторы (тепловая и затеняющая)",
-                    "desc": "Раздельные или комбинированные шторы, пропорциональное затенение по радиации, зазор от конденсата и синхронизация с морозом."
+                    "desc": "Раздельные или комбинированные шторы, пропорциональное затенение по радиации, зазор от конденсата и синхронизация с морозом.",
+                    "unitKey": "screen"
                 },
                 {
                     "icon": "🌫️",
                     "title": "Туман высокого давления",
-                    "desc": "Режимы по температуре/влажности, дефициту влаги и VPD; блокировка по точке росы, клапан сброса давления и связь с вентиляторами."
+                    "desc": "Режимы по температуре/влажности, дефициту влаги и VPD; блокировка по точке росы, клапан сброса давления и связь с вентиляторами.",
+                    "unitKey": "fog"
                 },
                 {
                     "icon": "🌀",
                     "title": "Циркуляционные вентиляторы",
-                    "desc": "Плавный 0–10 В контроль скорости по рампе, устранение расслоения воздуха и форсирование при тумане."
+                    "desc": "Плавный 0–10 В контроль скорости по рампе, устранение расслоения воздуха и форсирование при тумане.",
+                    "unitKey": "circ"
                 },
                 {
                     "icon": "❄️",
                     "title": "C-Pad и вытяжные вентиляторы",
-                    "desc": "Многоступенчатые вентиляторы + 0–10 В, блокировка по энтальпии мокрого термометра и пред-открытие заслонки от вакуума."
+                    "desc": "Многоступенчатые вентиляторы + 0–10 В, блокировка по энтальпии мокрого термометра и пред-открытие заслонки от вакуума.",
+                    "unitKey": "cpad"
                 },
                 {
                     "icon": "🫧",
                     "title": "Дозация CO2 и защита по дыму",
-                    "desc": "Баллонный/жидкий CO2, дымовые газы котла и ГПУ; датчики CO/этилена, сброс тепла в буфер и аварийное проветривание."
+                    "desc": "Баллонный/жидкий CO2, дымовые газы котла и ГПУ; датчики CO/этилена, сброс тепла в буфер и аварийное проветривание.",
+                    "unitKey": "co2"
                 },
                 {
                     "icon": "🔥",
                     "title": "Котлы, геотермия и теплоаккумулятор",
-                    "desc": "Газ, жидкотопливный, твердотопливный, теплообменник и приводная геотермия; динамическая температура котла, разгрузка и буферный бак."
+                    "desc": "Газ, жидкотопливный, твердотопливный, теплообменник и приводная геотермия; динамическая температура котла, разгрузка и буферный бак.",
+                    "unitKey": "boiler"
                 },
                 {
                     "icon": "🌡️",
                     "title": "Контуры обогрева и коллекторы",
-                    "desc": "Рельсовый, прикорневой обогрев и снеготаяние; 3-ходовой смеситель, 2-ходовой клапан и прямой насос, взаимопомощь контуров."
+                    "desc": "Рельсовый, прикорневой обогрев и снеготаяние; 3-ходовой смеситель, 2-ходовой клапан и прямой насос, взаимопомощь контуров.",
+                    "unitKey": "heating"
                 },
                 {
                     "icon": "💧",
                     "title": "Полив, дозация, баки и гидропоника",
-                    "desc": "Время, объём и радиация; обучаемый EC/pH PID Auto-Tune, до 16 баков с группами насосов/клапанов, возврат дренажа, УФ, аэропоника и прилив-отлив."
+                    "desc": "Мощность до 64 клапанов, 64 насосов, 10+1 каналов удобрений и 64 программ × 64 шагов × 64 рецептов; до 16 растворных баков с миксером и защитой от сухого хода во всех баках, обучаемый EC/pH PID Auto-Tune, диагностика засоров и прорывов, возврат дренажа, УФ, аэропоника и прилив-отлив.",
+                    "unitKey": "irrigation"
                 },
                 {
                     "icon": "💡",
                     "title": "Досветка DLI, метео и причины",
-                    "desc": "Контроль DLI с защитой от перегрева, усреднение метеодатчиков, 8 периодов в сутки и единые понятные причины каждого действия."
+                    "desc": "Контроль DLI с защитой от перегрева, усреднение метеодатчиков, 8 периодов в сутки и единые понятные причины каждого действия.",
+                    "unitKey": "dli"
                 }
             ],
             "diagram": {
@@ -1995,7 +2510,7 @@ const SITE = {
                 {
                     "icon": "💧",
                     "title": "متحكم آلة الري والتسميد",
-                    "desc": "يركب داخل آلات الري الحالية أو الجديدة لإدارة PID + Auto-Tune لـ EC/pH حتى 10+1 قنوات و32 صماماً."
+                    "desc": "يركب داخل آلات الري الحالية أو الجديدة لإدارة PID + Auto-Tune لـ EC/pH حتى 64 صماماً و64 مضخة و10+1 قناة و64 برنامجاً × 64 خطوة × 64 وصفة."
                 },
                 {
                     "icon": "🌡️",
@@ -2027,7 +2542,7 @@ const SITE = {
                 {
                     "icon": "🧪",
                     "title": "PID ذاتي التعلم + ضبط تلقائي Auto-Tune",
-                    "desc": "يحسب تأخير الأنابيب، يضبط استجابة pH، يحافظ على نسب الأسمدة، ويتعلم تدفق البدء تلقائياً."
+                    "desc": "يحسب تأخير الأنابيب ويضبط استجابة pH؛ وعند انتهاء مهلة تساوي الهدف مع القراءة اللحظية يحفظ تلقائياً تدفق البدء المثالي ومعاملات الجرعات في الذاكرة."
                 },
                 {
                     "icon": "🔍",
@@ -2048,6 +2563,11 @@ const SITE = {
                     "icon": "🔒",
                     "title": "تحديثات عن بعد محمية بالتوقيع الرقمي",
                     "desc": "تحديثات مشفرة مع قفل أمان أثناء الري وعودة تلقائية للإصدار السليم عند أي طارئ."
+                },
+                {
+                    "icon": "💾",
+                    "title": "سجل USB Flash وPC غير محدود (CSV/Excel/PDF)",
+                    "desc": "تُحفظ كافة سجلات الري وEC/pH والمناخ والإنذارات ومحرك الأسباب بسعة فلاشة USB على HMI وبلا حدود على القرص الصلب في الكمبيوتر/AgriNexus مع تصدير فوري لـ Excel وCSV وPDF."
                 }
             ],
             "unitsTitle": "العمق الهندسي لجميع وحدات الدفيئة",
@@ -2056,52 +2576,62 @@ const SITE = {
                 {
                     "icon": "🪟",
                     "title": "النوافذ والرياح والأمطار",
-                    "desc": "تحكم نسبي شرقي/غربي بأولوية الجهة المعاكسة للريح، مصفوفة رياح ومطر، قفل العواصف، نقطة الندى وتهوية الصقيع النبضية."
+                    "desc": "تحكم نسبي شرقي/غربي بأولوية الجهة المعاكسة للريح، مصفوفة رياح ومطر، قفل العواصف، نقطة الندى وتهوية الصقيع النبضية.",
+                    "unitKey": "vent"
                 },
                 {
                     "icon": "🎭",
                     "title": "أنظمة الستائر وأنواعها",
-                    "desc": "ستائر حرارية وتظليل مستقلة أو مدمجة، تظليل نسبي بالإشعاع، وفجوة رطوبة لمنع التكثف."
+                    "desc": "ستائر حرارية وتظليل مستقلة أو مدمجة، تظليل نسبي بالإشعاع، وفجوة رطوبة لمنع التكثف.",
+                    "unitKey": "screen"
                 },
                 {
                     "icon": "🌫️",
                     "title": "الضباب عالي الضغط (Sisleme)",
-                    "desc": "أوضاع الحرارة/الرطوبة وعجز الرطوبة وVPD مع قفل نقطة الندى وصمام تفريغ لمنع التنقيط."
+                    "desc": "أوضاع الحرارة/الرطوبة وعجز الرطوبة وVPD مع قفل نقطة الندى وصمام تفريغ لمنع التنقيط.",
+                    "unitKey": "fog"
                 },
                 {
                     "icon": "🌀",
                     "title": "مراوح التدوير",
-                    "desc": "تحكم سرعة نسبي 0–10V متدرج لكسر تدرج الحرارة والرطوبة والتنسيق التلقائي مع الضباب."
+                    "desc": "تحكم سرعة نسبي 0–10V متدرج لكسر تدرج الحرارة والرطوبة والتنسيق التلقائي مع الضباب.",
+                    "unitKey": "circ"
                 },
                 {
                     "icon": "❄️",
                     "title": "الباد الرطب ومراوح الشفط (C-Pad)",
-                    "desc": "مراوح متعددة المراحل مع سرعة 0–10V، قفل المحتوى الحراري (الإنثالبي)، وفتح مسبق للغطاء لمنع الشفط الفراغي."
+                    "desc": "مراوح متعددة المراحل مع سرعة 0–10V، قفل المحتوى الحراري (الإنثالبي)، وفتح مسبق للغطاء لمنع الشفط الفراغي.",
+                    "unitKey": "cpad"
                 },
                 {
                     "icon": "🫧",
                     "title": "جرعات CO2 وأمان غازات المداخن",
-                    "desc": "دعم الأسطوانات وغاز المداخن والمولدات، أهداف ديناميكية بالإشعاع، قفل CO/الإيثيلين، وتهوية الطوارئ."
+                    "desc": "دعم الأسطوانات وغاز المداخن والمولدات، أهداف ديناميكية بالإشعاع، قفل CO/الإيثيلين، وتهوية الطوارئ.",
+                    "unitKey": "co2"
                 },
                 {
                     "icon": "🔥",
                     "title": "المراجل ومصادر الحرارة والخزان الحراري",
-                    "desc": "غاز ووقود سائل وصلب وطاقة حرارية أرضية؛ حرارة مرجل ديناميكية، تخفيف الأحمال بالأولوية، وشحن/تفريغ الخزان الحراري."
+                    "desc": "غاز ووقود سائل وصلب وطاقة حرارية أرضية؛ حرارة مرجل ديناميكية، تخفيف الأحمال بالأولوية، وشحن/تفريغ الخزان الحراري.",
+                    "unitKey": "boiler"
                 },
                 {
                     "icon": "🌡️",
                     "title": "دوائر التدفئة وأنواع المجمعات",
-                    "desc": "دوائر السكك والجذور وإذابة الثلوج؛ صمام خلط ثلاثي، صمام ثنائي، ومضخة مباشرة مع حماية المضخة والمساعدة المتبادلة."
+                    "desc": "دوائر السكك والجذور وإذابة الثلوج؛ صمام خلط ثلاثي، صمام ثنائي، ومضخة مباشرة مع حماية المضخة والمساعدة المتبادلة.",
+                    "unitKey": "heating"
                 },
                 {
                     "icon": "💧",
                     "title": "الري والتسميد والخزانات والصرف والزراعة المائية",
-                    "desc": "وصفات بالوقت والحجم والإشعاع، PID Auto-Tune، تشخيص الانسداد والانفجار، حتى 16 خزاناً، إعادة تدوير الصرف، UV والزراعة الهوائية والمد والجزر."
+                    "desc": "قوة تصل إلى 64 صماماً و64 مضخة و10+1 قناة و64 برنامجاً × 64 خطوة × 64 وصفة؛ حتى 16 خزان محلول بخلاط أسمدة وحماية التشغيل الجاف في جميع الخزانات، PID Auto-Tune، تشخيص الانسداد والانفجار، إعادة تدوير الصرف، UV والزراعة الهوائية والمد والجزر.",
+                    "unitKey": "irrigation"
                 },
                 {
                     "icon": "💡",
                     "title": "إضاءة DLI والأرصاد ومحرك الأسباب",
-                    "desc": "هدف الإضاءة اليومي DLI مع حماية الحرارة، محطة أرصاد بمتوسط المستشعرات، 8 فترات متدرجة، وشرح واضح لكل قرار."
+                    "desc": "هدف الإضاءة اليومي DLI مع حماية الحرارة، محطة أرصاد بمتوسط المستشعرات، 8 فترات متدرجة، وشرح واضح لكل قرار.",
+                    "unitKey": "dli"
                 }
             ],
             "diagram": {
@@ -2135,7 +2665,7 @@ const SITE = {
                 {
                     "icon": "💧",
                     "title": "کنترلر دستگاه آبیاری",
-                    "desc": "به‌عنوان مغز متفکر درون دستگاه‌های آبیاری-کوددهی جدید یا موجود نصب می‌شود. تا ۱۰+۱ کانال PID Auto-Tune هوشمند EC/pH و مدیریت ۳۲ شیر ارائه می‌دهد."
+                    "desc": "به‌عنوان مغز متفکر درون دستگاه‌های آبیاری-کوددهی جدید یا موجود نصب می‌شود و تا ۶۴ شیربرقی، ۶۴ پمپ، ۱۰+۱ کانال کود و ۶۴ برنامه × ۶۴ مرحله × ۶۴ فرمول با PID Auto-Tune هوشمند EC/pH را مدیریت می‌کند."
                 },
                 {
                     "icon": "🌡️",
@@ -2167,7 +2697,7 @@ const SITE = {
                 {
                     "icon": "🧪",
                     "title": "EC/pH PID یادگیرنده + Auto-Tune تک‌کلید",
-                    "desc": "تأخیر انتقال در لوله را محاسبه می‌کند، خود را با بافر pH تطبیق می‌دهد، نسبت کود را در سقف ظرفیت کانال حفظ می‌کند و دبی شروع بهینه را در حافظه می‌آموزد."
+                    "desc": "تأخیر انتقال لوله را محاسبه و با بافر pH تطبیق می‌یابد؛ پس از اتمام زمان برابری مقدار هدف و قرائت لحظه‌ای، دبی شروع بهینه و ضریب دوزینگ را خودکار در حافظه ذخیره می‌کند."
                 },
                 {
                     "icon": "🔍",
@@ -2188,6 +2718,11 @@ const SITE = {
                     "icon": "🔒",
                     "title": "به‌روزرسانی امضاشده و امن از راه دور",
                     "desc": "به‌روزرسانی نرم‌افزار با امضای رمزنگاری‌شده، قفل ایمنی هنگام جریان آبیاری و بازگشت خودکار به نسخه تاییدشده قبلی در شرایط غیرمنتظره."
+                },
+                {
+                    "icon": "💾",
+                    "title": "ثبت داده نامحدود USB Flash پنل HMI و PC (CSV/Excel/PDF)",
+                    "desc": "تمامی سوابق آبیاری، EC/pH، اقلیم، آلارم‌ها و موتور تشریح دلیل به اندازه ظرفیت فلش USB در HMI و به‌صورت نامحدود روی هارددیسک PC/AgriNexus بایگانی شده و با یک کلیک به Excel/CSV/PDF تبدیل می‌شوند."
                 }
             ],
             "unitsTitle": "تمام واحدهای گلخانه — عمق مهندسی اتوماسیون",
@@ -2196,52 +2731,62 @@ const SITE = {
                 {
                     "icon": "🪟",
                     "title": "مدیریت دریچه، باد و باران",
-                    "desc": "کنترل تناسبی دولنگه شرق/غرب؛ اولویت دریچه پشت به باد، ماتریس چندمرحله‌ای حفاظت باد و باران، قفل طوفان، رطوبت‌زدایی نقطه شبنم و تهویه پالسی کنترل‌شده در یخبندان و رطوبت بالا."
+                    "desc": "کنترل تناسبی دولنگه شرق/غرب؛ اولویت دریچه پشت به باد، ماتریس چندمرحله‌ای حفاظت باد و باران، قفل طوفان، رطوبت‌زدایی نقطه شبنم و تهویه پالسی کنترل‌شده در یخبندان و رطوبت بالا.",
+                    "unitKey": "vent"
                 },
                 {
                     "icon": "🎭",
                     "title": "سیستم‌ها و انواع پرده",
-                    "desc": "پشتیبانی از پرده حرارتی مستقل، پرده سایه‌بان یا پرده ترکیبی. سایه‌اندازی تناسبی بر اساس تابش، فاصله هوشمند ضد میعان در پرده بسته و همگام‌سازی سرمایش/یخ‌زدگی."
+                    "desc": "پشتیبانی از پرده حرارتی مستقل، پرده سایه‌بان یا پرده ترکیبی. سایه‌اندازی تناسبی بر اساس تابش، فاصله هوشمند ضد میعان در پرده بسته و همگام‌سازی سرمایش/یخ‌زدگی.",
+                    "unitKey": "screen"
                 },
                 {
                     "icon": "🌫️",
                     "title": "مه‌پاشی فشارقوی (رطوبت و سرمایش)",
-                    "desc": "حالت‌های تحریک بر اساس دما/رطوبت، کمبود رطوبت مطلق و VPD. قفل ایمنی خیسی برگ و نقطه شبنم ضد قارچ، شیر تخلیه خط ضد چکه‌کردن و هماهنگی با فن‌ها."
+                    "desc": "حالت‌های تحریک بر اساس دما/رطوبت، کمبود رطوبت مطلق و VPD. قفل ایمنی خیسی برگ و نقطه شبنم ضد قارچ، شیر تخلیه خط ضد چکه‌کردن و هماهنگی با فن‌ها.",
+                    "unitKey": "fog"
                 },
                 {
                     "icon": "🌀",
                     "title": "فن‌های سیرکولاسیون",
-                    "desc": "کنترل دور تناسبی 0–10 V با رمپ نرم برای شکستن لایه‌بندی دما و رطوبت داخل گلخانه. افزایش دور خودکار هنگام مه‌پاشی، رطوبت‌زدایی و شرایط اضطراری."
+                    "desc": "کنترل دور تناسبی 0–10 V با رمپ نرم برای شکستن لایه‌بندی دما و رطوبت داخل گلخانه. افزایش دور خودکار هنگام مه‌پاشی، رطوبت‌زدایی و شرایط اضطراری.",
+                    "unitKey": "circ"
                 },
                 {
                     "icon": "❄️",
                     "title": "پد خیس (C-Pad) و فن مکنده (Pad-Fan)",
-                    "desc": "فن‌های مکنده چندمرحله‌ای و کنترل دور 0–10 V. حفاظت آنتالپی برای عدم روشن‌شدن بی‌مورد پمپ پد در هوای مرطوب و بازشدن پیش‌هنگام دمپر جهت جلوگیری از آسیب خلاء."
+                    "desc": "فن‌های مکنده چندمرحله‌ای و کنترل دور 0–10 V. حفاظت آنتالپی برای عدم روشن‌شدن بی‌مورد پمپ پد در هوای مرطوب و بازشدن پیش‌هنگام دمپر جهت جلوگیری از آسیب خلاء.",
+                    "unitKey": "cpad"
                 },
                 {
                     "icon": "🫧",
                     "title": "تزریق CO2 و ایمنی گاز دودکش",
-                    "desc": "پشتیبانی از CO2 کپسولی/مایع، گاز دودکش بویلر و ژنراتور. هدف پویا بر اساس تابش، شیر تناسبی یا پالسی، قفل سنسور CO/اتیلن دودکش، روشن‌کردن بویلر با ذخیره حرارت و تخلیه اضطراری."
+                    "desc": "پشتیبانی از CO2 کپسولی/مایع، گاز دودکش بویلر و ژنراتور. هدف پویا بر اساس تابش، شیر تناسبی یا پالسی، قفل سنسور CO/اتیلن دودکش، روشن‌کردن بویلر با ذخیره حرارت و تخلیه اضطراری.",
+                    "unitKey": "co2"
                 },
                 {
                     "icon": "🔥",
                     "title": "بویلر، منابع حرارتی و تانک ذخیره گرما",
-                    "desc": "پشتیبانی از مشعل گاز، گازوئیل، سوخت جامد، زمین‌گرمایی با مبدل و پمپ مستقیم زمین‌گرمایی با اینورتر. دمای پویا طبق تقاضای مدار، حذف بار اولویت‌بندی‌شده و شارژ/دشارژ تانک حرارت."
+                    "desc": "پشتیبانی از مشعل گاز، گازوئیل، سوخت جامد، زمین‌گرمایی با مبدل و پمپ مستقیم زمین‌گرمایی با اینورتر. دمای پویا طبق تقاضای مدار، حذف بار اولویت‌بندی‌شده و شارژ/دشارژ تانک حرارت.",
+                    "unitKey": "boiler"
                 },
                 {
                     "icon": "🌡️",
                     "title": "مدارهای گرمایش و انواع کلکتور",
-                    "desc": "مدارهای ریل، ناحیه ریشه/گیاه و ذوب برف؛ کلکتورهای شیر سه‌راهه میکس، شیر دوراهه و پمپ مستقیم. حفاظت پمپ در برابر شیر بسته و پشتیبانی مدار کمکی."
+                    "desc": "مدارهای ریل، ناحیه ریشه/گیاه و ذوب برف؛ کلکتورهای شیر سه‌راهه میکس، شیر دوراهه و پمپ مستقیم. حفاظت پمپ در برابر شیر بسته و پشتیبانی مدار کمکی.",
+                    "unitKey": "heating"
                 },
                 {
                     "icon": "💧",
                     "title": "آبیاری، کوددهی، مخازن، زهکشی و هیدروپونیک",
-                    "desc": "فرمول‌های زمانی، حجمی و تابشی؛ PID Auto-Tune هوشمند EC/pH، تشخیص گرفتگی/ترکیدگی خط، مدیریت چند مخزن محلول و گروه پمپ/شیر پویا، بازیافت زهکشی، UV، آئروپونیک و جزرومد."
+                    "desc": "قدرت ۶۴ شیربرقی، ۶۴ پمپ، ۱۰+۱ کانال کود و ۶۴ برنامه × ۶۴ مرحله × ۶۴ فرمول مستقل؛ تا ۱۶ مخزن محلول با همزن کود (میکسر) و حفاظت کارکرد خشک در تمام مخازن، PID Auto-Tune یادگیرنده، تشخیص گرفتگی/ترکیدگی خط، گروه پمپ/شیر پویا، بازیافت زهکشی، UV، آئروپونیک و جزرومد.",
+                    "unitKey": "irrigation"
                 },
                 {
                     "icon": "💡",
                     "title": "روشنایی DLI، هواشناسی و موتور تشریح دلیل",
-                    "desc": "کنترل لامپ با هدف DLI، ایستگاه هواشناسی با میانگین‌گیری چندسنسوری، انتقال رمپ ۸ بازه‌ای، حفاظت پشتیبان بدون سنسور و موتور شفاف تشریح علت در همه صفحات."
+                    "desc": "کنترل لامپ با هدف DLI، ایستگاه هواشناسی با میانگین‌گیری چندسنسوری، انتقال رمپ ۸ بازه‌ای، حفاظت پشتیبان بدون سنسور و موتور شفاف تشریح علت در همه صفحات.",
+                    "unitKey": "dli"
                 }
             ],
             "diagram": {
@@ -2275,7 +2820,7 @@ const SITE = {
                 {
                     "icon": "💧",
                     "title": "Suvarma Aparatı Kontrolleri",
-                    "desc": "Yeni və ya mövcud suvarma-gübrələmə aparatlarının içinə beyin kimi yerləşir. 10+1 kanala qədər öyrənən EC/pH PID + Auto-Tune və 32 klapan idarəetməsi təmin edir."
+                    "desc": "Yeni və ya mövcud suvarma-gübrələmə aparatlarının içinə beyin kimi yerləşir. 64 klapan, 64 nasos, 10+1 kanala qədər öyrənən EC/pH PID + Auto-Tune və 64 Proqram × 64 Addım × 64 Resept idarəetməsi təmin edir."
                 },
                 {
                     "icon": "🌡️",
@@ -2307,7 +2852,7 @@ const SITE = {
                 {
                     "icon": "🧪",
                     "title": "Öyrənən EC/pH PID + Tək Düymə Auto-Tune",
-                    "desc": "Boru içi daşınma gecikməsini hesablayır, pH bufer reaksiyasına uyğunlaşır, kanal tutumunda gübrə nisbətini qoruyur və ideal başlanğıc sərfini yaddaşında öyrənir."
+                    "desc": "Boru içi daşınma gecikməsini hesablayır, pH bufer reaksiyasına uyğunlaşır. Set dəyəri ilə anlıq ölçüm bərabərlik müddəti sonunda ideal başlanğıc sərfini və dozaj əmsalını avtomatik yaddaşa yazır."
                 },
                 {
                     "icon": "🔍",
@@ -2328,6 +2873,11 @@ const SITE = {
                     "icon": "🔒",
                     "title": "İmzalı və Təhlükəsiz Uzaqdan Yeniləmə",
                     "desc": "Kriptoqrafik imzalı uzaqdan proqram yeniləməsi, suvarma gedərkən təhlükəsizlik kilidi və gözlənilməz halda əvvəlki təsdiqli versiyaya avtomatik qayıdış."
+                },
+                {
+                    "icon": "💾",
+                    "title": "HMI USB Flash & PC Limitsiz Məlumat Qeydiyyatı (CSV/Excel/PDF)",
+                    "desc": "Bütün suvarma, EC/pH, iqlim, xəbərdarlıq və Səbəb Mühərriki qeydləri HMI paneldə taxılan USB Flash yaddaş tutumu qədər, PC/AgriNexus üzərində sabit disk tutumu qədər limitsiz arxivlənir; tək kliklə Excel/CSV/PDF kimi ixrac olunur."
                 }
             ],
             "unitsTitle": "Bütün İstixana Bölmələri — Mühəndislik Avtomatlaşdırma Dərinliyi",
@@ -2336,52 +2886,62 @@ const SITE = {
                 {
                     "icon": "🪟",
                     "title": "Pəncərə, Külək və Yağış İdarəetməsi",
-                    "desc": "Şərq/Qərb qoşa qanad proporsional nəzarət; küləkaltı qanad üstünlüyü, çoxmərhələli külək-yağış qoruma matrisi, fırtına kilidi, şeh nöqtəsi rütubət boşaltması və şaxtada nəzarətli impulslu havalandırma."
+                    "desc": "Şərq/Qərb qoşa qanad proporsional nəzarət; küləkaltı qanad üstünlüyü, çoxmərhələli külək-yağış qoruma matrisi, fırtına kilidi, şeh nöqtəsi rütubət boşaltması və şaxtada nəzarətli impulslu havalandırma.",
+                    "unitKey": "vent"
                 },
                 {
                     "icon": "🎭",
                     "title": "Pərdə Sistemləri və Növləri",
-                    "desc": "Müstəqil Termal (İstilik) Pərdə, Kölgələmə Pərdəsi və ya tək birləşdirilmiş pərdə dəstəyi. Şüalanmaya görə proporsional kölgələmə, qapalı pərdədə kondensasiya əleyhinə ağıllı rütubət aralığı."
+                    "desc": "Müstəqil Termal (İstilik) Pərdə, Kölgələmə Pərdəsi və ya tək birləşdirilmiş pərdə dəstəyi. Şüalanmaya görə proporsional kölgələmə, qapalı pərdədə kondensasiya əleyhinə ağıllı rütubət aralığı.",
+                    "unitKey": "screen"
                 },
                 {
                     "icon": "🌫️",
                     "title": "Yüksək Təzyiqli Dumanlama (Rütubət & Soyutma)",
-                    "desc": "Temperatur/rütubət, mütləq rütubət çatışmazlığı və VPD başlatma rejimləri. Yarpaq islanması və şeh nöqtəsi kilidi ilə göbələk qorunması, damcılama əleyhinə boşaltma klapanı və fan uyğunlaşması."
+                    "desc": "Temperatur/rütubət, mütləq rütubət çatışmazlığı və VPD başlatma rejimləri. Yarpaq islanması və şeh nöqtəsi kilidi ilə göbələk qorunması, damcılama əleyhinə boşaltma klapanı və fan uyğunlaşması.",
+                    "unitKey": "fog"
                 },
                 {
                     "icon": "🌀",
                     "title": "Sirkulyasiya Fanları",
-                    "desc": "İstixana daxili temperatur və rütubət təbəqələşməsini qıran 0–10 V proporsional sürət nəzarəti və yumşaq sürətlənmə. Dumanlama, rütubət boşaltması və təcili hallarda avtomatik sürət artımı."
+                    "desc": "İstixana daxili temperatur və rütubət təbəqələşməsini qıran 0–10 V proporsional sürət nəzarəti və yumşaq sürətlənmə. Dumanlama, rütubət boşaltması və təcili hallarda avtomatik sürət artımı.",
+                    "unitKey": "circ"
                 },
                 {
                     "icon": "❄️",
                     "title": "C-Pad (Yaş Ped) və Sorma Fanı (Pad-Fan)",
-                    "desc": "Çoxmərhələli sorma fanları və 0–10 V sürət nəzarəti. Xarici hava rütubətli olduqda ped nasosunu boş yerə açmayan entalpiya qoruması, fan qalxmadan qapağı ön açaraq vakuum zədəsinin qarşısını alma."
+                    "desc": "Çoxmərhələli sorma fanları və 0–10 V sürət nəzarəti. Xarici hava rütubətli olduqda ped nasosunu boş yerə açmayan entalpiya qoruması, fan qalxmadan qapağı ön açaraq vakuum zədəsinin qarşısını alma.",
+                    "unitKey": "cpad"
                 },
                 {
                     "icon": "🫧",
                     "title": "CO2 Dozajı və Baca Qazı Təhlükəsizliyi",
-                    "desc": "Balon/maye CO2, qazan baca qazı və generator dəstəyi. Şüalanmaya görə dinamik hədəf, proporsional və ya impulslu klapan, baca qazında CO/etilen kilidi, qazanın istiliyini anbara ötürmə və təcili boşaltma."
+                    "desc": "Balon/maye CO2, qazan baca qazı və generator dəstəyi. Şüalanmaya görə dinamik hədəf, proporsional və ya impulslu klapan, baca qazında CO/etilen kilidi, qazanın istiliyini anbara ötürmə və təcili boşaltma.",
+                    "unitKey": "co2"
                 },
                 {
                     "icon": "🔥",
                     "title": "Qazanxana, İstilik Mənbələri və İstilik Anbarı",
-                    "desc": "Qaz, maye, bərk yanacaq, istilik dəyişdiricili geotermal və sürücülü birbaşa geotermal dəstəyi. Dövrə tələbinə görə dinamik qazan temperaturu, yük atma ardıcıllığı və istilik anbarı doldurma/boşaltma."
+                    "desc": "Qaz, maye, bərk yanacaq, istilik dəyişdiricili geotermal və sürücülü birbaşa geotermal dəstəyi. Dövrə tələbinə görə dinamik qazan temperaturu, yük atma ardıcıllığı və istilik anbarı doldurma/boşaltma.",
+                    "unitKey": "boiler"
                 },
                 {
                     "icon": "🌡️",
                     "title": "İstilik Dövrələri və Kollektor Növləri",
-                    "desc": "Rels, bitki/kök zonası və qar əritmə dövrələri; 3-yollu qarışım klapanı, 2-yollu klapan və birbaşa nasos kollektor növləri. Bağlı klapana qarşı nasos qorunması və köməkçi dövrə dəstəyi."
+                    "desc": "Rels, bitki/kök zonası və qar əritmə dövrələri; 3-yollu qarışım klapanı, 2-yollu klapan və birbaşa nasos kollektor növləri. Bağlı klapana qarşı nasos qorunması və köməkçi dövrə dəstəyi.",
+                    "unitKey": "heating"
                 },
                 {
                     "icon": "💧",
                     "title": "Suvarma, Gübrələmə, Çən, Drenaj və Hidroponika",
-                    "desc": "Vaxt, həcm və radiasiya reseptləri; öyrənən EC/pH PID Auto-Tune, tutulmuş/partlamış xətt diaqnostikası, çoxlu məhlul çəni və dinamik nasos/klapan qrupu, EC qorumalı drenaj, UV, Aeroponika və Qabarma-çəkilmə."
+                    "desc": "64 Klapan, 64 Nasos, 10+1 Gübrə Kanalı və 64 Proqram × 64 Addım × 64 Fərqli Resept gücü; gübrə qarışdırıcı (mikser) dəstəkli 16 ədədə qədər məhlul çəni və bütün çənlərdə susuz qoruma, öyrənən EC/pH PID Auto-Tune, tutulmuş/partlamış xətt diaqnostikası, dinamik nasos/klapan qrupu, EC qorumalı drenaj, UV, Aeroponika və Qabarma-çəkilmə.",
+                    "unitKey": "irrigation"
                 },
                 {
                     "icon": "💡",
                     "title": "DLI İşıqlandırma, Meteorologiya və Səbəb Mühərriki",
-                    "desc": "Gündəlik İşıq İnteqralı (DLI) hədəfli lampa nəzarəti, çoxsensorlu xarici meteorologiya stansiyası, 8 dövrlü keçidlər, sensorsuz ehtiyat qoruma və bütün ekranları bəsləyən şəffaf Səbəb Mühərriki."
+                    "desc": "Gündəlik İşıq İnteqralı (DLI) hədəfli lampa nəzarəti, çoxsensorlu xarici meteorologiya stansiyası, 8 dövrlü keçidlər, sensorsuz ehtiyat qoruma və bütün ekranları bəsləyən şəffaf Səbəb Mühərriki.",
+                    "unitKey": "dli"
                 }
             ],
             "diagram": {

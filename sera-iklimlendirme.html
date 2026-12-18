@@ -123,7 +123,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="stylesheet" href="styles.css?v=20261218c">
+    <link rel="stylesheet" href="visual-demos.css?v=20261218c">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -156,31 +157,35 @@
     </header>
 
     <article class="seo-page">
+        <h2>GROVIA 10 Birimli Canlı İnteraktif Sera Kesiti</h2>
+        <p>Seranızdaki pencere, rüzgâr/yağmur koruması, termal/gölge perde, yüksek basınçlı sisleme, sirkülasyon fanları, C-Pad, CO2, kazan/ısı deposu, kolektör, DLI aydınlatma ve <strong>64 vana / 64 pompa / 10+1 kanal</strong> sulama birimlerinin birbiriyle eşgüdümünü aşağıdaki canlı sahnede birim birim inceleyebilirsiniz:</p>
+        <div id="climateGroviaStage" data-grovia-stage="climateGroviaStage" style="margin:1.25rem 0 2rem;"></div>
+
         <h2>Sera İklimlendirme Kontrol Fonksiyonları</h2>
         <div class="features-grid">
             <div class="feature-card">
-                <h4>🔥 Kazan, Isı Deposu &amp; Kolektör Tipleri</h4>
+                <h4><span data-grovia-unit-mini="boiler"></span> Kazan, Isı Deposu &amp; Kolektör Tipleri</h4>
                 <p>Gaz, sıvı, katı yakıt, eşanjörlü ve sürücülü jeotermal desteği. Ray, bitki/kök bölgesi ve kar eritme devrelerinde 3 yollu karışım vanası, 2 yollu vana ve doğrudan pompa kolektör tipleri; dinamik kazan sıcaklığı ve yük atma koruması.</p>
             </div>
             <div class="feature-card">
-                <h4>❄️ C-Pad (Islak Ped) &amp; Emiş Fanı (Pad-Fan)</h4>
+                <h4><span data-grovia-unit-mini="cpad"></span> C-Pad (Islak Ped) &amp; Emiş Fanı (Pad-Fan)</h4>
                 <p>Çok kademeli fan + 0–10 V hız kontrolü. Dış hava çok nemliyse ıslak termometre (entalpi) farkından ped pompasını boşuna çalıştırmaz; fan öncesi C-pad kapağını ön açarak vakum hasarını önler.</p>
             </div>
             <div class="feature-card">
-                <h4>🌪️ Rüzgâr Altı Öncelikli Pencere Yönetimi</h4>
+                <h4><span data-grovia-unit-mini="vent"></span> Rüzgâr Altı Öncelikli Pencere Yönetimi</h4>
                 <p>Doğu/Batı çift kanat oransal açıklık; sera yön açısına göre rüzgâr altı kanat önceliği, çok kademeli rüzgâr-yağmur koruma matrisi, fırtına kilidi ve don + yüksek nemde kontrollü darbeli nem tahliyesi.</p>
             </div>
             <div class="feature-card">
-                <h4>🌫️ VPD ve Çiğ Noktası Korumalı Sisleme</h4>
+                <h4><span data-grovia-unit-mini="fog"></span> VPD ve Çiğ Noktası Korumalı Sisleme</h4>
                 <p>Buhar Basıncı Açığı (VPD), mutlak nem açığı veya sıcaklık/nem kipleriyle yüksek basınçlı sisleme; yaprak ıslaklığı/çiğ noktası kilidi, damlama kesici hat tahliye vanası ve sirkülasyon eşgüdümü.</p>
             </div>
             <div class="feature-card">
-                <h4>🎭 Perde Tipleri (Isı, Gölge &amp; Birleşik)</h4>
+                <h4><span data-grovia-unit-mini="screen"></span> Perde Tipleri (Isı, Gölge &amp; Birleşik)</h4>
                 <p>Bağımsız termal (ısı) ve gölgeleme perdeleri veya birleşik perde; ışınıma bağlı oransal gölgeleme, kapalı ısı perdesinde yoğuşma önleyici nem aralığı ve don senkronizasyonu.</p>
             </div>
             <div class="feature-card">
-                <h4>🌀 Sirkülasyon, CO2 &amp; DLI Aydınlatma</h4>
-                <p>0–10 V rampalı sirkülasyon fanları, baca gazı CO/etilen korumalı CO2 dozajı ve Günlük Işık İntegrali (DLI) tamamlanınca otomatik sönen yapay aydınlatma; Windows, Linux, Web ve Android'de gerçekçi 3B ve grafik takibi.</p>
+                <h4><span data-grovia-unit-mini="dli"></span> Sirkülasyon, CO2, DLI &amp; 64 Vana Sulama Entegrasyonu</h4>
+                <p>0–10 V rampalı sirkülasyon fanları, baca gazı CO/etilen korumalı CO2 dozajı ve DLI aydınlatma; tek çekirdekte <strong>64 vana / 64 pompa / 10+1 kanal</strong> sulama kontrolü ve HMI USB Flash + PC sınırsız kayıt desteği.</p>
             </div>
         </div>
 
@@ -233,8 +238,8 @@
         <h3>Termal Perde, Gölgeleme Perdesi ve Yoğuşma Önleme</h3>
         <p>Sisteme bağımsız ısı (termal) perdesi, gölgeleme perdesi veya birleşik perde tanımlanabilir. Gündüz yüksek güneş ışınımında yaprak yanmasını önlemek için oransal gölgeleme yapılır; gece ısı perdesi kapatıldığında içeride biriken nemi atmak üzere otomatik akıllı nem aralığı uygulanır. Sabah güneş doğduğunda ise soğuk üst havanın bitki üzerine aniden çökmesini engelleyen kademeli perde açma ve ısıtma senkronizasyonu çalışır.</p>
 
-        <h3>Sisleme, Sirkülasyon, C-Pad ve CO2 Eşgüdümü</h3>
-        <p>Yüksek basınçlı sisleme birimi VPD (Buhar Basıncı Açığı) ve mutlak nem açığına göre tetiklenir; hat tahliye vanasıyla damlama önlenir. Sirkülasyon fanları 0–10 V oransal hız kontrolüyle sera içi sıcaklık farkını ortadan kaldırır. C-Pad (ıslak ped) ve emiş fanlarında ise fan kalkmadan kapaklar ön açılır ve dış hava nemi evaporatif soğutmaya elverişli değilse ped pompası kilitlenir. <a href="/sulama-otomasyonu" style="color:#16a34a;font-weight:700;">Sulama otomasyonu</a> ve <a href="/agrinexus-sera-scada" style="color:#16a34a;font-weight:700;">AgriNexus SCADA</a> ile tam bütünleşik çalışarak tüm sera tüketim ve maliyet verilerini de kayıt altına alır.</p>
+        <h3>Sisleme, Sirkülasyon, C-Pad, CO2 ve 64 Vana Sulama Eşgüdümü</h3>
+        <p>Yüksek basınçlı sisleme birimi VPD (Buhar Basıncı Açığı) ve mutlak nem açığına göre tetiklenir; hat tahliye vanasıyla damlama önlenir. Sirkülasyon fanları 0–10 V oransal hız kontrolüyle sera içi sıcaklık farkını ortadan kaldırır. C-Pad (ıslak ped) ve emiş fanlarında ise fan kalkmadan kapaklar ön açılır ve dış hava nemi evaporatif soğutmaya elverişli değilse ped pompası kilitlenir. <a href="/sulama-otomasyonu" style="color:#16a34a;font-weight:700;">64 vana, 64 pompa ve 10+1 kanallı sulama otomasyonu</a> ile <a href="/agrinexus-sera-scada" style="color:#16a34a;font-weight:700;">AgriNexus SCADA</a> üzerinde tam bütünleşik çalışarak tüm iklim, sulama ve maliyet verilerini USB Flash ve PC diskinde sınırsız kayıt altına alır.</p>
 
         <h2>Sıkça Sorulan Sorular</h2>
         <div class="seo-faq">
@@ -297,7 +302,8 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218b"></script>
-    <script src="tracker.js?v=20261218b"></script>
+    <script src="visual-demos.js?v=20261218c"></script>
+    <script src="seo-shell.js?v=20261218c"></script>
+    <script src="tracker.js?v=20261218c"></script>
 </body>
 </html>

@@ -114,7 +114,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="stylesheet" href="styles.css?v=20261218c">
+    <link rel="stylesheet" href="visual-demos.css?v=20261218c">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -165,7 +166,7 @@
         <div class="features-grid">
             <div class="feature-card">
                 <h4>💧 1) Sulama Makinesi Kontrolcüsü</h4>
-                <p>Yeni üretilen veya sahada çalışan mevcut sulama-gübreleme makinelerinin içine kontrol beyni olarak takılır. 10+1 kanala kadar öğrenen EC/pH PID + Auto-Tune, 32 sulama reçetesi ve 32 vana yönetimi sağlar.</p>
+                <p>Yeni üretilen veya sahada çalışan mevcut sulama-gübreleme makinelerinin içine kontrol beyni olarak takılır. <strong>64 vana, 64 pompa, 10+1 gübre kanalı</strong>, <strong>64 Program × 64 Adım × 64 Farklı Reçete</strong>, gübre karıştırıcı (mikser), tüm tanklarda susuz koruma ve set=anlık eşitlikte otomatik öğrenen EC/pH PID + Auto-Tune sağlar.</p>
             </div>
             <div class="feature-card">
                 <h4>🌡️ 2) Bağımsız İklimlendirme Kontrolcüsü</h4>
@@ -177,11 +178,12 @@
             </div>
         </div>
 
-        <h2>2. Tüm Sera Birimleri — Mühendislik Otomasyon Derinliği</h2>
-        <p>GROVIA yalnızca aç-kapa röle komutu vermez; her sera biriminin fiziksel doğasını, birbirleriyle olan çapraz kilitlemelerini ve saha emniyet sınırlarını dikkate alarak çalışır:</p>
+        <h2>2. Tüm Sera Birimleri — Canlı İnteraktif Sera Kesiti &amp; Mühendislik Derinliği</h2>
+        <p>GROVIA yalnızca aç-kapa röle komutu vermez; her sera biriminin fiziksel doğasını, birbirleriyle olan çapraz kilitlemelerini ve saha emniyet sınırlarını dikkate alarak çalışır. Aşağıdaki canlı sera sinoptiğinden 10 birimi tek tek seçerek Neden Motoru kararlarını inceleyebilirsiniz:</p>
+        <div id="groviaGuideStage" data-grovia-stage="groviaGuideStage" style="margin:1.5rem 0 2rem;"></div>
         <div class="features-grid">
             <div class="feature-card">
-                <h4>🪟 Pencere, Rüzgâr &amp; Yağmur Yönetimi</h4>
+                <h4><span data-grovia-unit-mini="vent"></span> Pencere, Rüzgâr &amp; Yağmur Yönetimi</h4>
                 <ul>
                     <li>Doğu ve Batı kanat bağımsız oransal açıklık kontrolü</li>
                     <li>Sera yön açısına göre rüzgâr altı kanat öncelikli havalandırma</li>
@@ -191,7 +193,7 @@
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>🎭 Perde Sistemleri ve Tipleri</h4>
+                <h4><span data-grovia-unit-mini="screen"></span> Perde Sistemleri ve Tipleri</h4>
                 <ul>
                     <li>Bağımsız Isı (Termal) Perdesi, Gölgeleme Perdesi veya tek birleşik perde desteği</li>
                     <li>Güneş ışınımına bağlı oransal kısmi gölgeleme kontrolü</li>
@@ -200,7 +202,7 @@
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>🌫️ Yüksek Basınçlı Sisleme</h4>
+                <h4><span data-grovia-unit-mini="fog"></span> Yüksek Basınçlı Sisleme</h4>
                 <ul>
                     <li>Sıcaklık/nem eşiği, mutlak nem açığı ve VPD (Buhar Basıncı Açığı) çalışma kipleri</li>
                     <li>Yaprak ıslaklığı ve çiğ noktası kilidiyle mantar oluşumunu önleme</li>
@@ -209,7 +211,7 @@
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>🌀 Sirkülasyon Fanları</h4>
+                <h4><span data-grovia-unit-mini="circ"></span> Sirkülasyon Fanları</h4>
                 <ul>
                     <li>Sera içi sıcaklık ve nem katmanlaşmasını kıran 0–10 V oransal hız kontrolü</li>
                     <li>Mekanik ve elektriksel şoku önleyen yumuşak hız rampası</li>
@@ -218,7 +220,7 @@
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>❄️ C-Pad (Islak Ped) &amp; Emiş Fanı</h4>
+                <h4><span data-grovia-unit-mini="cpad"></span> C-Pad (Islak Ped) &amp; Emiş Fanı</h4>
                 <ul>
                     <li>Çok kademeli emiş fanları ve 0–10 V değişken hız kontrolü</li>
                     <li>Dış hava aşırı nemliyken ped pompasını boşuna çalıştırmayan akıllı entalpi (ıslak termometre) kilidi</li>
@@ -227,7 +229,7 @@
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>🫧 CO2 Dozajı &amp; Baca Gazı Güvenliği</h4>
+                <h4><span data-grovia-unit-mini="co2"></span> CO2 Dozajı &amp; Baca Gazı Güvenliği</h4>
                 <ul>
                     <li>Tüp/sıvı CO2, kazan baca gazı ve jeneratör kaynak desteği</li>
                     <li>Güneş ışınımı eğrisine göre gece-gündüz dinamik ppm hedef yönetimi</li>
@@ -236,7 +238,7 @@
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>🔥 Kazan, Isı Kaynakları &amp; Isı Deposu</h4>
+                <h4><span data-grovia-unit-mini="boiler"></span> Kazan, Isı Kaynakları &amp; Isı Deposu</h4>
                 <ul>
                     <li>Gaz, sıvı yakıt, katı yakıt, eşanjörlü jeotermal ve sürücülü direkt jeotermal uyumu</li>
                     <li>Devrelerin anlık talebine göre dinamik kazan suyu hedefiyle yakıt tasarrufu</li>
@@ -245,7 +247,7 @@
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>🌡️ Isıtma Devreleri &amp; Kolektör Tipleri</h4>
+                <h4><span data-grovia-unit-mini="heating"></span> Isıtma Devreleri &amp; Kolektör Tipleri</h4>
                 <ul>
                     <li>Ray ısıtma, bitki/kök bölgesi ısıtma ve çatı kar eritme devreleri</li>
                     <li>3 yollu karışım vanası, 2 yollu aç/kapa vana ve doğrudan pompa kolektör tipleri</li>
@@ -254,16 +256,16 @@
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>💧 Sulama, Gübreleme, Tank &amp; Hidroponik</h4>
+                <h4><span data-grovia-unit-mini="irrigation"></span> Sulama, 64 Vana / 64 Pompa / 10+1 Kanal &amp; Hidroponik</h4>
                 <ul>
-                    <li>Zaman, hacim (debimetre) ve güneş ışınımı (radyasyon) tetiklemeli çoklu reçeteler</li>
-                    <li>Boru gecikmesini hesaba katan, kendi kendini öğrenen ve oran korumalı EC/pH PID + Auto-Tune</li>
-                    <li>Otomatik filtre ters yıkama, tıkalı vana ve patlak hat teşhisi, 16 solüsyon tankına kadar yönetim</li>
-                    <li>EC korumalı drenaj geri dönüşü, UV dezenfeksiyon, Aeroponik ve Medcezir hatları</li>
+                    <li><strong>64 Vana, 64 Pompa, 10+1 Gübre Kanalı</strong> ve <strong>64 Program × 64 Adım × 64 Farklı Reçete</strong> kapasitesi</li>
+                    <li><strong>Gübre karıştırıcı (mikser)</strong> + 16 solüsyon tankına kadar ham su/EC-pH dolumu ve tüm tanklarda <strong>susuz çalışma koruması</strong></li>
+                    <li>Set = anlık eşitlik bekleme süresi sonunda ideal debi ve katsayıyı otomatik kaydeden öğrenen EC/pH PID + Auto-Tune</li>
+                    <li>Zaman, hacim ve radyasyon tetikleme; EC korumalı drenaj geri dönüşü, UV, Aeroponik ve Medcezir hatları</li>
                 </ul>
             </div>
             <div class="feature-card">
-                <h4>💡 DLI Aydınlatma, Meteoroloji &amp; Neden Motoru</h4>
+                <h4><span data-grovia-unit-mini="dli"></span> DLI Aydınlatma, Meteoroloji &amp; Neden Motoru</h4>
                 <ul>
                     <li>Doğal ışınım + lamba toplamıyla Günlük Işık İntegrali (DLI) hedef takibi ve yüksek sıcaklık koruması</li>
                     <li>Çoklu sensör ortalamalı dış meteoroloji istasyonu ve sensör kaybında güvenli yedek davranış</li>
@@ -276,7 +278,7 @@
         <h2>3. Tüm Platformlarda Gerçekçi Görsel &amp; Grafik Takibi</h2>
         <div class="seo-banner-dark">
             <h3>🖥️ Windows • Linux • Web Tarayıcı • Android (Telefon, Tablet &amp; TV)</h3>
-            <p>GROVIA kontrol hücresi ister bilgisayar açık olsun ister kapalı olsun otonom çalışır; bağlandığınız anda ise size modern bir izleme deneyimi sunar: <strong>gerçekçi 3B sera, makine dairesi ve kazan dairesi görünümleri</strong> üzerinden hangi pencerenin, perdenin, fanın, vananın veya pompanın çalıştığını görsel olarak izler; saatlik ve günlük <strong>canlı trend grafikleri</strong>, çoklu monitör bölünmüş ekranlar ve aboneliksiz şifreli uzaktan erişim ile her platformdan tam hâkimiyet sağlarsınız.</p>
+            <p>GROVIA kontrol hücresi ister bilgisayar açık olsun ister kapalı olsun otonom çalışır; bağlandığınız anda ise size modern bir izleme deneyimi sunar: <strong>gerçekçi 3B sera, makine dairesi ve kazan dairesi görünümleri</strong> üzerinden hangi pencerenin, perdenin, fanın, vananın veya pompanın çalıştığını görsel olarak izler; saatlik ve günlük <strong>canlı trend grafikleri</strong>, <strong>HMI USB Flash + PC sınırsız veri arşivi (Excel/CSV/PDF dışa aktarım)</strong> ve aboneliksiz şifreli uzaktan erişim ile her platformdan tam hâkimiyet sağlarsınız.</p>
         </div>
 
         <h2>4. Donanım Güvenliği, Dağınık I/O ve Çoklu CPU Ölçeklenme</h2>
@@ -371,7 +373,8 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218b"></script>
-    <script src="tracker.js?v=20261218b"></script>
+    <script src="visual-demos.js?v=20261218c"></script>
+    <script src="seo-shell.js?v=20261218c"></script>
+    <script src="tracker.js?v=20261218c"></script>
 </body>
 </html>

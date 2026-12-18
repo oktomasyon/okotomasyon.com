@@ -132,33 +132,33 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "MİNİMİX, PROMİX, PROMAX ve ALP 2017 makinelerinde standart özellikler nelerdir?",
-              "acceptedAnswer": { "@type": "Answer", "text": "MİNİMİX ve PROMİX modellerinde 2+1 kanal, PROMAX modelinde 4+1 kanal ile birlikte 8 sulama vanası, 1 sulama pompası ve 1 dozaj pompası standarttır. ALP 2017 Inline hat üstü yapıda olduğu için 4+1 kanal ile birlikte çift sulama pompası (2 pompa), 1 dozaj pompası ve 8 vana standart olarak sunulur." }
+              "name": "MİNİMİX, PROMİX, PROMAX ve ALP 2017 makinelerinde standart özellikler ve maksimum kapasite sınırları nelerdir?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Standart başlangıç paketlerinde MİNİMİX ve PROMİX 2+1 kanal, PROMAX ve ALP 2017 4+1 kanal ile 8 sulama vanası ve 1+1 pompa (ALP 2017 Inline yapıda 2+1 çift sulama pompası + 1 dozaj) ile gelir. Aynı kontrol mimarisi projeye göre maksimum 64 Vana, 64 Pompa, 10+1 Gübre Kanalı ve 64 Program × 64 Adım × 64 Farklı Reçete kapasitesine ölçeklenir." }
             },
             {
               "@type": "Question",
-              "name": "Tüm makinelerde yazılım kabiliyeti aynı mı?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Evet. Hidrolik yapı ve debi kapasitesi değişse bile yazılım tüm modellerimizde aynı üst düzey kabiliyete sahiptir. PID + Otomatik Ayarlama (Auto-Tune), HMI VNC, Windows PC yazılımı ve Android APK kontrolü hiçbir makinede kısıtlanmaz." }
+              "name": "Tüm makinelerde yazılım ve otomatik öğrenen EC/pH PID kabiliyeti aynı mı?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Evet. MİNİMİX'ten ALP 2017'ye kadar tüm modellerde PID + Otomatik Ayarlama (Auto-Tune), HMI VNC, Windows PC yazılımı ve Android APK aboneliksiz standarttır. EC/pH PID algoritması hedef set değeri ile anlık ölçüm eşitlendiğinde belirlenen bekleme süresi sonunda ideal başlama debisini ve dozaj katsayısını otomatik hafızaya kaydederek sonraki sulamalarda doğrudan hedefe oturur." }
             },
             {
               "@type": "Question",
-              "name": "Hangi özellikler opsiyoneldir ve fiyatı etkiler?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Radyasyon bazlı sulama, VPD analizi, DLI takibi, drenaj ölçümü ve geri dönüşü, gübre tankı boş alarmı, ham su tankı boş alarmı, maksimum 16 tanka kadar solüsyon tankı tam/boş alarmı, bağımsız reçete/temiz su yönetimi ve dinamik tank başına pompa/vana grubu oluşturma opsiyoneldir; proje kapsamına göre ayrıca fiyatlandırılır." }
+              "name": "Gübre karıştırıcı (mikser), 16 solüsyon tankı dolumu ve susuz çalışma koruması nasıl işler?",
+              "acceptedAnswer": { "@type": "Answer", "text": "16 adede kadar solüsyon tankında her tank için reçete seçilir; dolum öncesi ve dolum sırasında gübre karıştırıcı (mikser) pompa çalıştırılır, ham su ve hedef EC/pH değerinde otomatik dolum ile kesintisiz karıştırma yapılır. Ana ham su deposu, gübre tankları ve tüm solüsyon tankları susuz çalışma koruması altındadır." }
+            },
+            {
+              "@type": "Question",
+              "name": "Veri kaydı ve geçmiş raporlama kapasitesi ne kadardır?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Tüm sulama, EC/pH, iklim ve alarm kayıtları HMI panelde takılan USB Flash bellek kapasitesi kadar, PC/AgriNexus üzerinde ise sabit disk kapasitesi kadar sınırsız arşivlenir; tek tıkla Excel, CSV ve PDF olarak dışa aktarılır." }
             },
             {
               "@type": "Question",
               "name": "Tek makinede hem solüsyon tanklarını hem temiz su hattını yönetebilir miyim?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Evet. Maksimum 16 solüsyon tankı yönetimi ile her tank için dinamik pompa/vana grubu tanımlayabilir, birbirinden bağımsız reçeteler ve gübresiz temiz su hatları çalıştırabilirsiniz." }
-            },
-            {
-              "@type": "Question",
-              "name": "Ekonomik modellerle büyük modellerde uzaktan erişim farkı var mı?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Hayır. MİNİMİX'ten ALP 2017'ye kadar tüm modellerde dokunmatik HMI VNC, Windows PC yazılımı ve Android APK kontrolü abonelik ücreti olmadan sunulur." }
+              "acceptedAnswer": { "@type": "Answer", "text": "Evet. 64 vana, 64 pompa ve 64×64×64 program-adım-reçete derinliğiyle maksimum 16 solüsyon tankı için dinamik pompa/vana grubu tanımlayabilir, birbirinden bağımsız reçeteler ve gübresiz temiz su hatları çalıştırabilirsiniz." }
             },
             {
               "@type": "Question",
               "name": "Mevcut eski bir sulama makinesinin kontrolcüsünü GROVIA ile yenileyebilir miyim?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Evet. GROVIA otomasyon hücresi yeni makinelerde olduğu gibi mevcut eski sulama-gübreleme makinelerinin içine kontrolcü olarak da kurulabilir." }
+              "acceptedAnswer": { "@type": "Answer", "text": "Evet. GROVIA otomasyon hücresi yeni makinelerde olduğu gibi mevcut eski sulama-gübreleme makinelerinin içine kontrolcü olarak da kurulabilir ve 64 vana / 64 pompa / 10+1 kanal ölçeğine çıkarılabilir." }
             }
           ]
         }
@@ -169,7 +169,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="stylesheet" href="styles.css?v=20261218c">
+    <link rel="stylesheet" href="visual-demos.css?v=20261218c">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -322,6 +323,26 @@
             </div>
         </div>
 
+        <h2>Donanım Maksimum Kapasite &amp; Program Derinliği (64 Vana · 64 Pompa · 10+1 Kanal · 64×64×64)</h2>
+        <p>Her makinemiz şeffaf standart başlangıç paketiyle (<strong>8 vana</strong>, <strong>1+1 pompa</strong> veya ALP 2017'de <strong>2+1 inline çift sulama + 1 dozaj</strong>, <strong>2+1 / 4+1 gübre kanalı</strong>) teslim edilir; ancak aynı endüstriyel kontrol çekirdeği seranız büyüdükçe <strong>64 Sulama Vanası, 64 Pompa Çıkışı, 10+1 Gübre Kanalı</strong> ve <strong>64 Otomatik Program × Her Programda 64 Adım × Her Adımda 64 Farklı Reçete</strong> kapasitesine kadar kesintisiz ölçeklenir:</p>
+        <div data-capacity-matrix></div>
+
+        <h2>İleri Mühendislik Mekanizmaları: Karıştırıcı, Öğrenen PID ve Sınırsız Kayıt</h2>
+        <div class="features-grid" style="margin:1.25rem 0 2rem;">
+            <div class="feature-card">
+                <h4>🧪 Gübre Karıştırıcı (Mikser) + 16 Tank &amp; Susuz Koruma</h4>
+                <p>16 adede kadar hazır solüsyon tankında her tank için reçete seçilir; dolum öncesi ve dolum sırasında <strong>gübre karıştırıcı (mikser) pompa</strong> çalışır. Ham su ve hedef EC/pH değeriyle otomatik dolum ve kesintisiz karıştırma yapılır. Ham su deposu, gübre stok bidonları ve tüm solüsyon tankları <strong>susuz çalışma koruması</strong> ile kilitlenir.</p>
+            </div>
+            <div class="feature-card">
+                <h4>🎯 Otomatik Öğrenen EC / pH PID Kontrolü</h4>
+                <p>Sistem hedef set değeri ile anlık EC/pH ölçümü eşitlendiğinde belirlenen <strong>eşitlik bekleme süresi sonunda</strong> ideal başlama debisini ve dozaj katsayısını <strong>otomatik olarak hafızaya kaydeder</strong>. Bir sonraki sulamada beklemeye veya aşım yapmaya gerek kalmadan doğrudan hedefe oturur.</p>
+            </div>
+            <div class="feature-card">
+                <h4>💾 HMI USB Flash + PC Sınırsız Veri Kaydı &amp; Dışa Aktarım</h4>
+                <p>Tüm sulama çevrimleri, EC/pH eğrileri, alarm ve Neden Motoru kayıtları HMI panelde <strong>takılan USB Flash bellek kapasitesi kadar</strong>, PC/AgriNexus üzerinde ise <strong>sabit disk kapasitesi kadar sınırsız</strong> tutulur; tek tıkla <strong>Excel, CSV ve PDF</strong> olarak dışa aktarılır.</p>
+            </div>
+        </div>
+
         <h2>İleri Otomasyon Yetenekleri &amp; Opsiyonel Modüller (Nedir, Ne Yapar, Ne Kazandırır?)</h2>
         <p>Standart makinenizi yalnızca ihtiyacınız olan ileri modüllerle genişleterek gereksiz maliyet ödemezsiniz. Aşağıdaki opsiyonlar sensör ve proje donanımına göre ayrıca fiyatlandırılır:</p>
         <div class="shared-options-grid" style="margin:1.5rem 0;">
@@ -330,14 +351,15 @@
                     <div class="opt-mod-title-wrap">
                         <span class="opt-mod-icon">🎯</span>
                         <div>
-                            <h4>PID + Auto-Tune (Otomatik Ayarlama)</h4>
-                            <p class="opt-mod-fullname">Oransal–İntegral–Türev Kontrol + Tek Tuşla Sistem Tanıma</p>
+                            <h4>PID + Auto-Tune (Otomatik Ayarlama &amp; Öğrenen Hafıza)</h4>
+                            <p class="opt-mod-fullname">Oransal–İntegral–Türev Kontrol + Set=Anlık Eşitlik Süresi Sonu Otomatik Kaydetme</p>
                         </div>
                     </div>
                     <span class="opt-badge-std">✓ Tüm Makinelerde Standart Yazılım</span>
                 </div>
-                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Klasik aç-kapa vanalar gübreyi ya eksik verir ya da aşırı yükseltip dalgalanma yapar. PID, hedef EC (tuzluluk) ve pH değerine yaklaşırken dozaj hızını milimetrik yavaşlatır; borudaki suyun sensöre varış gecikmesini bile hesaba katar. Auto-Tune ise makine kurulduğunda tek tuşla tesisatınızın tepkisini kendisi ölçüp ideal ayarları otomatik çıkarır.</div>
-                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Asit ve gübre aşımı yaşanmaz, bitki kökleri yanmaz; her sulamada birebir aynı besin reçetesi verilir.</div>
+                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Klasik aç-kapa vanalar gübreyi ya eksik verir ya da aşırı yükseltip dalgalanma yapar. PID, hedef EC (tuzluluk) ve pH değerine yaklaşırken dozaj hızını milimetrik yavaşlatır; borudaki suyun sensöre varış gecikmesini bile hesaba katar. Set ile anlık ölçüm eşitlendiğinde bekleme süresi sonunda ideal başlama debisi otomatik hafızaya kaydedilir.</div>
+                <div data-demo-anim="pid"></div>
+                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Asit ve gübre aşımı yaşanmaz, bitki kökleri yanmaz; sonraki sulamalarda hafızadaki değerle doğrudan hedefe oturur.</div>
             </div>
             <div class="opt-mod-card">
                 <div class="opt-mod-top">
@@ -351,6 +373,7 @@
                     <span class="opt-badge-opt">➕ Opsiyonel — Projeye Göre Fiyatlandırılır</span>
                 </div>
                 <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Sabit saatle sulama yapmak bulutlu günde serayı çamura çevirir, kavurucu güneşte bitkiyi susuz bırakır. Radyasyon sensörü seraya düşen gerçek güneş enerjisini anlık toplar; güneş kuvvetliyken sulamayı otomatik sıklaştırır, hava kapalıyken bekler.</div>
+                <div data-demo-anim="radiation"></div>
                 <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Kök çürüklüğü biter, su ve gübre israfı ortadan kalkar, meyve kalitesi ve tonaj belirgin biçimde artar.</div>
             </div>
             <div class="opt-mod-card">
@@ -365,6 +388,7 @@
                     <span class="opt-badge-opt">➕ Opsiyonel — Projeye Göre Fiyatlandırılır</span>
                 </div>
                 <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> VPD (Vapor Pressure Deficit), sera içindeki hava sıcaklığı ile bağıl nemin bitki üzerindeki gerçek çekim gücünü hesaplar. Sıcaklık normal görünse bile VPD bozuksa bitki gözeneklerini kapatıp besin çekemez; sistem sisleme ve havalandırmayı VPD hedefine göre dengeler.</div>
+                <div data-demo-anim="vpd"></div>
                 <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Çiçek burnu çürüklüğü, yaprak kenarı yanıklığı ve mantar hastalıkları azalır; bitki kesintisiz fotosentez yapar.</div>
             </div>
             <div class="opt-mod-card">
@@ -379,6 +403,7 @@
                     <span class="opt-badge-opt">➕ Opsiyonel — Projeye Göre Fiyatlandırılır</span>
                 </div>
                 <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> DLI (Daily Light Integral), bitkinin gün boyunca aldığı toplam faydalı ışık miktarıdır. Sistem doğal güneş ışığını anlık biriktirir; hedef tamamlandığında yapay lambaları kapatır, aşırı güneşte gölge perdesini devreye alır.</div>
+                <div data-demo-anim="dli"></div>
                 <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Gereksiz yanan lambaların elektrik faturasını ciddi oranda düşürür, yıl boyu standart büyüme sağlar.</div>
             </div>
             <div class="opt-mod-card">
@@ -393,6 +418,7 @@
                     <span class="opt-badge-opt">➕ Opsiyonel — Projeye Göre Fiyatlandırılır</span>
                 </div>
                 <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Bitki altından süzülen fazla gübreli suyun miktarını ve EC değerini ölçer. Drenaj oranı azalırsa bir sonraki radyasyon sulama eşiğini sıklaştırır; süzülen suyu ise EC güvenlik sınırını aşmadan sisteme geri karıştırır.</div>
+                <div data-demo-anim="drainage"></div>
                 <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Gübre ve suda %30'a varan tasarruf sağlar, kök bölgesinde tuz birikmesini önler.</div>
             </div>
             <div class="opt-mod-card">
@@ -400,27 +426,29 @@
                     <div class="opt-mod-title-wrap">
                         <span class="opt-mod-icon">🛢️</span>
                         <div>
-                            <h4>Solüsyon Tankı Yönetimi (Maks. 16 Tank)</h4>
-                            <p class="opt-mod-fullname">Çoklu Çözelti Tankı Tam/Boş Alarmı ve Sıralı Otomatik Dolum</p>
+                            <h4>Solüsyon Tankı Yönetimi (Maks. 16 Tank + Mikser)</h4>
+                            <p class="opt-mod-fullname">Gübre Karıştırıcı, Tam/Boş Alarmı &amp; Susuz Koruma</p>
                         </div>
                     </div>
                     <span class="opt-badge-opt">➕ Opsiyonel — Projeye Göre Fiyatlandırılır</span>
                 </div>
-                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Fide, sebze veya farklı ürün dönemleri için 16 adede kadar ayrı hazır solüsyon tankı yönetir. Her tankın tam/boş seviyesini izler; azalan tankları tek makine üzerinden sıraya koyup gübreli ve pH dengeli otomatik doldurup karıştırır.</div>
-                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> 7/24 insan hatası olmadan farklı bitki gruplarına özel hazır besin tankları oluşturur.</div>
+                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> 16 adede kadar hazır solüsyon tankını yönetir. Her tank için reçete seçilir; dolum öncesi ve dolum sırasında gübre karıştırıcı (mikser) pompa çalıştırılır, ham su ve hedef EC/pH ile otomatik dolum yapılır. Tüm tanklarda susuz çalışma koruması bulunur.</div>
+                <div data-demo-anim="solutionTank"></div>
+                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> 7/24 insan hatası olmadan farklı bitki gruplarına özel homojen hazır besin tankları oluşturur.</div>
             </div>
             <div class="opt-mod-card">
                 <div class="opt-mod-top">
                     <div class="opt-mod-title-wrap">
                         <span class="opt-mod-icon">⚙️</span>
                         <div>
-                            <h4>Dinamik Tank Başına Pompa &amp; Vana Grubu</h4>
-                            <p class="opt-mod-fullname">Esnek Hidrolik Eşleştirme, Bağımsız Reçete &amp; Temiz Su</p>
+                            <h4>Dinamik Tank Başına Pompa &amp; Vana Grubu (64×64×64)</h4>
+                            <p class="opt-mod-fullname">64 Program × 64 Adım × 64 Farklı Reçete &amp; Temiz Su</p>
                         </div>
                     </div>
                     <span class="opt-badge-opt">➕ Opsiyonel — Projeye Göre Fiyatlandırılır</span>
                 </div>
-                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Her solüsyon tankı için ayrı sulama pompası ve ayrı vana grupları dinamik olarak atanabilir. Ayrıca gübresiz bağımsız temiz su yıkama hatları ve bağımsız sulama reçeteleri yönetilir.</div>
+                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> 64 vana, 64 pompa ve 64 Program × 64 Adım × 64 Farklı Reçete mimarisiyle her solüsyon tankına ayrı pompa ve vana grubu dinamik atanabilir; gübresiz bağımsız temiz su yıkama hatları ve bağımsız reçeteler yürütülür.</div>
+                <div data-demo-anim="dynamicGroup"></div>
                 <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Farklı seralar için ek makine alma maliyetini ortadan kaldırır; tek merkezden her hat bağımsız sulanır.</div>
             </div>
             <div class="opt-mod-card">
@@ -428,48 +456,65 @@
                     <div class="opt-mod-title-wrap">
                         <span class="opt-mod-icon">🚨</span>
                         <div>
-                            <h4>Gübre &amp; Ham Su Tankı Boş Alarmları</h4>
-                            <p class="opt-mod-fullname">Anlık Stok Seviyesi İzleme ve Kuru Çalışma Emniyeti</p>
+                            <h4>Gübre, Ham Su &amp; Solüsyon Tankı Susuz Koruma</h4>
+                            <p class="opt-mod-fullname">Tüm Tanklarda Seviye İzleme ve Kuru Çalışma Emniyeti</p>
                         </div>
                     </div>
                     <span class="opt-badge-opt">➕ Opsiyonel — Projeye Göre Fiyatlandırılır</span>
                 </div>
-                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Ham su deposu ile A/B/C gübre ve asit tanklarındaki seviye sensörlerini sürekli izler. Su veya gübre bitmek üzereyken telefon/ekran uyarısı verir; kuru çalışma ve eksik dozaj riskini kilitler.</div>
-                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Susuz çalışan pompa yanmasını ve fark edilmeyen boş gübre bidonu kaynaklı verim kayıplarını önler.</div>
+                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Ham su deposu, A/B/C gübre/asit tankları ve tüm 16 solüsyon tankındaki seviye sensörlerini sürekli izler. Su veya gübre bitmek üzereyken telefon/ekran uyarısı verir; tüm tanklarda susuz çalışma ve eksik dozaj riskini kilitler.</div>
+                <div data-demo-anim="dryRunAlarm"></div>
+                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Susuz çalışan pompa yanmasını ve fark edilmeyen boş tank kaynaklı verim kayıplarını tamamen önler.</div>
             </div>
             <div class="opt-mod-card">
                 <div class="opt-mod-top">
                     <div class="opt-mod-title-wrap">
                         <span class="opt-mod-icon">➕</span>
                         <div>
-                            <h4>Kapasite, Vana &amp; Kanal Genişletmeleri</h4>
-                            <p class="opt-mod-fullname">Standart Donanım Üzerine Projeye Özel Ölçeklendirme</p>
+                            <h4>Kapasite, Vana, Pompa &amp; Kanal Genişletmeleri</h4>
+                            <p class="opt-mod-fullname">Standart 8 Vanadan Maks. 64 Vana / 64 Pompa / 10+1 Kanala</p>
                         </div>
                     </div>
                     <span class="opt-badge-opt">➕ Opsiyonel — Projeye Göre Fiyatlandırılır</span>
                 </div>
-                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Standart 8 vana, 1 sulama pompası (ALP 2017'de çift pompa) ve 2+1 / 4+1 gübre kanalı üzerine ek vana çıkışları, yardımcı pompalar ve ek gübre/iz element kanalları eklenir. Mevcut makinelere <a href="/grovia-sera-otomasyon" style="color:#16a34a;font-weight:700;">GROVIA kontrol hücresi</a> de entegre edilebilir.</div>
-                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Bugün standart paketle başlayıp, seranız büyüdükçe makineyi değiştirmeden kapasiteyi kolayca artırırsınız.</div>
+                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Standart 8 vana, 1+1 pompa (ALP 2017'de 2+1 inline çift sulama + 1 dozaj) ve 2+1 / 4+1 kanal üzerine maksimum 64 vana, 64 pompa ve 10+1 gübre kanalına kadar genişletme yapılır. Mevcut makinelere <a href="/grovia-sera-otomasyon" style="color:#16a34a;font-weight:700;">GROVIA kontrol hücresi</a> de entegre edilebilir.</div>
+                <div data-demo-anim="hwScale"></div>
+                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Bugün standart paketle başlayıp, seranız büyüdükçe aynı kontrol sisteminde 64 vana ve 64 pompaya kadar kolayca ölçeklenirsiniz.</div>
+            </div>
+            <div class="opt-mod-card opt-mod-card-wide">
+                <div class="opt-mod-top">
+                    <div class="opt-mod-title-wrap">
+                        <span class="opt-mod-icon">💾</span>
+                        <div>
+                            <h4>HMI USB Flash &amp; PC Sınırsız Veri Kaydı + Dışa Aktarım</h4>
+                            <p class="opt-mod-fullname">Sınırsız Arşiv ve Tek Tıkla CSV / Excel / PDF Raporlama</p>
+                        </div>
+                    </div>
+                    <span class="opt-badge-std">✓ Tüm Makinelerde Standart Yazılım</span>
+                </div>
+                <div class="opt-mod-what"><strong>Nedir ve Ne Yapar?:</strong> Tüm sulama çevrimleri, EC/pH eğrileri, iklim değerleri, alarmlar ve Neden Motoru kayıtları kesintisiz arşivlenir. HMI panelde takılan USB Flash bellek kapasitesi kadar, PC/AgriNexus üzerinde ise sabit disk kapasitesi kadar sınırsız kayıt tutulur ve tek tıkla CSV, Excel veya PDF olarak dışa aktarılır.</div>
+                <div data-demo-anim="dataLogging"></div>
+                <div class="opt-mod-benefit"><strong>✓ Seranıza Kazancı:</strong> Sezonlar boyu tüm sulama ve besleme geçmişini kanıtlı arşiv olarak saklar, ziraat raporlarını saniyeler içinde alırsınız.</div>
             </div>
         </div>
 
         <h2>Sıkça Sorulan Sorular</h2>
         <div class="seo-faq">
             <div class="seo-faq-item">
-                <h4>PROMİX modelinde kaç gübre kanalı standarttır?</h4>
-                <p>PROMİX modelimizde 2+1 gübre/asit kanalı, mix tankı, 8 vana, 1 sulama pompası ve 1 dozaj pompası standart pakete dahildir. 4+1 kanal standart olarak PROMAX ve ALP 2017 modellerinde yer alır.</p>
+                <h4>Standart donanım ile maksimum 64 vana / 64 pompa / 10+1 kanal arasındaki fark nedir?</h4>
+                <p>MİNİMİX ve PROMİX'te 2+1 kanal, PROMAX'ta 4+1 kanal, 8 vana ve 1+1 pompa (ALP 2017'de 2+1 inline çift sulama + 1 dozaj) standarttır. Aynı kontrol mimarisi projeye göre maksimum 64 vana, 64 pompa, 10+1 gübre kanalı ve 64 Program × 64 Adım × 64 Farklı Reçete kapasitesine ölçeklenir.</p>
             </div>
             <div class="seo-faq-item">
-                <h4>ALP 2017 neden çift sulama pompalıdır?</h4>
-                <p>ALP 2017 Inline (hat üstü) hidrolik yapıda üretildiği için standart paketinde çift sulama pompası (2 adet sulama pompası), 1 dozaj pompası, 4+1 kanal ve 8 vana ile gelir.</p>
+                <h4>Gübre karıştırıcı (mikser) ve tüm tanklarda susuz koruma nasıl çalışır?</h4>
+                <p>16 adede kadar solüsyon tankında reçete seçilir; dolum öncesi ve sırasında karıştırıcı mikser pompa çalışır, ham su + EC/pH hedefiyle dolum yapılır. Ham su, gübre ve tüm solüsyon tankları susuz çalışma koruması altındadır.</p>
             </div>
             <div class="seo-faq-item">
-                <h4>Radyasyon, VPD, DLI ve tank alarmları standart fiyata dahil mi?</h4>
-                <p>Hayır. Bu ileri modüller proje saha gereksinimine ve seçilen sensör/şamandıra sayısına bağlı olduğu için opsiyoneldir ve standart makine liste fiyatının dışındadır.</p>
+                <h4>Otomatik öğrenen EC ve pH PID özelliği nasıl çalışır?</h4>
+                <p>Hedef set değeri ile anlık EC/pH ölçümü eşitlendiğinde belirlenen bekleme süresi sonunda ideal başlama debisi ve dozaj katsayısı otomatik hafızaya kaydedilir; sonraki sulamalarda doğrudan hedefe oturur.</p>
             </div>
             <div class="seo-faq-item">
-                <h4>Tek makinede hem solüsyon tanklarını hem temiz su hattını yönetebilir miyim?</h4>
-                <p>Evet. Maksimum 16 solüsyon tankına kadar her tank için dinamik pompa/vana grubu, bağımsız reçete ve gübresiz temiz su hatları oluşturabilirsiniz.</p>
+                <h4>Veri kaydı ve Excel/CSV/PDF dışa aktarımı sınırsız mıdır?</h4>
+                <p>Evet. HMI panelde takılan USB Flash bellek kapasitesi kadar, PC/AgriNexus üzerinde sabit disk kapasitesi kadar sınırsız veri kaydı yapılır ve tek tıkla Excel, CSV ve PDF formatında dışa aktarılır.</p>
             </div>
             <div class="seo-faq-item">
                 <h4>Ekonomik modellerle büyük modellerde uzaktan erişim farkı var mı?</h4>
@@ -514,7 +559,8 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218b"></script>
-    <script src="tracker.js?v=20261218b"></script>
+    <script src="visual-demos.js?v=20261218c"></script>
+    <script src="seo-shell.js?v=20261218c"></script>
+    <script src="tracker.js?v=20261218c"></script>
 </body>
 </html>

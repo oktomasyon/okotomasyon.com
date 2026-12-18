@@ -112,7 +112,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="stylesheet" href="styles.css?v=20261218c">
+    <link rel="stylesheet" href="visual-demos.css?v=20261218c">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -145,31 +146,39 @@
     </header>
 
     <article class="seo-page">
-        <h2>Fizyoloji Tabanlı İleri Kontrol Parametreleri</h2>
+        <h2>Fizyoloji Tabanlı İleri Kontrol Parametreleri &amp; Canlı Sinoptikler</h2>
         <div class="features-grid">
             <div class="feature-card">
                 <span class="seo-opt-tag">Opsiyonel Modül</span>
                 <h4>☀️ Radyasyon Bazlı Sulama &amp; Drenaj Geri Bildirimi</h4>
                 <p>Güneş ışınımını (J/cm²) anlık biriktirir; belirlenen en kısa ve en uzun bekleme pencereleri içinde bitki su tükettikçe sular. Drenaj yüzdesine göre ertesi sulamaların ışınım eşiğini dinamik aralıkta otomatik sıklaştırıp seyrekleştirir.</p>
+                <div data-demo-anim="radiation" style="margin-top:0.85rem;"></div>
             </div>
             <div class="feature-card">
                 <span class="seo-opt-tag">Opsiyonel Modül</span>
                 <h4>💨 VPD (Buhar Basıncı Açığı) Kontrolü</h4>
                 <p>İç sıcaklık ve bağıl nemden kPa cinsinden VPD ve çiğ noktası hesaplanır. Sisleme, havalandırma ve nem alma bu fizyolojik dengeye göre yönetilerek stoma kapanması ve mantar riski önlenir.</p>
+                <div data-demo-anim="vpd" style="margin-top:0.85rem;"></div>
             </div>
             <div class="feature-card">
                 <span class="seo-opt-tag">Opsiyonel Modül</span>
                 <h4>💡 DLI (Günlük Işık İntegrali) Yönetimi</h4>
                 <p>Doğal güneş ışığı ve yapay bitki lambalarından gelen toplam ışığı mol/m² cinsinden toplar; günlük DLI hedefi tamamlandığında lambaları otomatik kapatarak ciddi elektrik tasarrufu sağlar.</p>
+                <div data-demo-anim="dli" style="margin-top:0.85rem;"></div>
             </div>
             <div class="feature-card">
                 <span class="seo-opt-tag">Opsiyonel Modül</span>
-                <h4>🛢️ 16 Solüsyon Tankı &amp; Dinamik Pompa/Vana Grubu</h4>
-                <p>Gübre tankı boş alarmı, ham su tankı boş alarmı, 16 solüsyon tankına kadar tam/boş seviye kontrolü, bağımsız reçete &amp; temiz su hatları ve dinamik tank başına pompa + vana grubu oluşturma.</p>
+                <h4>🛢️ 16 Solüsyon Tankı + Gübre Karıştırıcı &amp; Susuz Koruma</h4>
+                <p>16 solüsyon tankına kadar her tank için reçete seçilir; dolum öncesi ve sırasında <strong>gübre karıştırıcı (mikser) pompa</strong> çalışır. Ham su, gübre ve tüm solüsyon tanklarında <strong>susuz çalışma koruması</strong>, bağımsız reçete, temiz su hatları ve dinamik pompa/vana grupları çalışır.</p>
+                <div data-demo-anim="solutionTank" style="margin-top:0.85rem;"></div>
             </div>
         </div>
 
-        <h2>Topraksız Tarım ve Hidroponik Hat Otomasyonu</h2>
+        <h2>Drenaj Ölçümü, EC Korumalı Geri Kazanım &amp; Topraksız Tarım</h2>
+        <p>Kök altından dönen drenaj suyunun oranı ve EC kalitesi canlı izlenir; EC güvenlik kilidiyle taze suyla karıştırılarak su ve gübrede %30'a kadar tasarruf sağlanır:</p>
+        <div data-demo-anim="drainage" style="margin:1rem 0 1.75rem;"></div>
+
+        <h3>Topraksız Tarım ve Hidroponik Hat Otomasyonu</h3>
         <p>Cocopeat, kaya yünü, perlit, NFT, DWC, Aeroponik ve Medcezir (Ebb-Flow) sistemlerinde yüksek verim için özelleştirilmiş otomasyon modülleri (<a href="/grovia-sera-otomasyon" style="color:#16a34a;font-weight:700;">GROVIA Otomasyon Hücresi</a> ve sulama makinelerimizle tam uyumlu):</p>
         <ul>
             <li><strong>UV Dezenfeksiyon Yönetimi:</strong> Drenaj geri dönüşü ve hidroponik hatlar akarken otomatik lamba açma, ısınma fazı, sık aç-kapa koruması ve lamba çalışma ömür sayacı.</li>
@@ -248,7 +257,8 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218b"></script>
-    <script src="tracker.js?v=20261218b"></script>
+    <script src="visual-demos.js?v=20261218c"></script>
+    <script src="seo-shell.js?v=20261218c"></script>
+    <script src="tracker.js?v=20261218c"></script>
 </body>
 </html>

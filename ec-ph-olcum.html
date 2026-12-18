@@ -123,7 +123,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="stylesheet" href="styles.css?v=20261218c">
+    <link rel="stylesheet" href="visual-demos.css?v=20261218c">
 </head>
 <body>
     <nav id="mainNav" class="scrolled">
@@ -156,9 +157,13 @@
 
     <article class="seo-page">
         <div class="seo-banner-dark">
-            <h3>🧪 Ölçümden Dozaja: 7 Katmanlı Akıllı EC / pH Kontrolü</h3>
-            <p>Sensörden okunan değer tek başına yeterli değildir; enjeksiyon noktası ile sensör arasındaki boru hacmini anlık debiye bölerek <strong>ölü zamanı</strong> hesaplayan yazılımımız, yoldaki gübreyi öngörüp aşım yapmaz. <strong>Tek tuşla Auto-Tune</strong> proses tepkisini çıkarır, <strong>pH tampon bölgesinde</strong> kazancı otomatik uyarlar ve gübre verilmesine rağmen EC yükselmezse boş tank/tıkalı hat uyarısı verir.</p>
+            <h3>🧪 Ölçümden Dozaja: Otomatik Öğrenen EC / pH PID Kontrolü</h3>
+            <p>Sensörden okunan değer tek başına yeterli değildir; enjeksiyon noktası ile sensör arasındaki boru hacmini anlık debiye bölerek <strong>ölü zamanı</strong> hesaplayan yazılımımız, yoldaki gübreyi öngörüp aşım yapmaz. <strong>Set değeri ile anlık EC/pH ölçümü eşitlendiğinde belirlenen bekleme süresi sonunda ideal başlama debisi ve dozaj katsayısı otomatik olarak hafızaya kaydedilir</strong>; böylece sonraki sulamalarda beklemeye veya dalgalanmaya yer bırakmadan doğrudan hedefe oturur.</p>
         </div>
+
+        <h2>Canlı Sinoptik: Otomatik Öğrenen EC / pH PID (Set = Anlık Eşitlik Kaydı)</h2>
+        <p>Klasik aç-kapa dozlamanın oluşturduğu salınıma karşı öğrenen PID motorunun hedef eşitlik noktasında kararlılık katsayısını otomatik kaydetme akışını canlı olarak inceleyin:</p>
+        <div data-demo-anim="pid" style="margin:1rem 0 2rem;"></div>
 
         <h2>EC Ölçüm ve Dozlama Ekipmanları</h2>
 
@@ -308,7 +313,8 @@
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-    <script src="seo-shell.js?v=20261218b"></script>
-    <script src="tracker.js?v=20261218b"></script>
+    <script src="visual-demos.js?v=20261218c"></script>
+    <script src="seo-shell.js?v=20261218c"></script>
+    <script src="tracker.js?v=20261218c"></script>
 </body>
 </html>
